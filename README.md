@@ -1,21 +1,88 @@
-# Vocaber 词库数据
+# Vocaber
 
-来源：<https://cice.ruituschool.com/>（词测助手 · 托福进阶词汇3.0）
-范围：List01 – List05，共 **250** 词，每 List 50 词。
-导出字段：单词、词性、中文释义、英文释义、例句、发音音频。
+一个用来背单词的 iPhone App 原型。词表按 List 分类，支持两种查看方式：
 
-## 目录结构
+- **列表**：一次看到整表，包含词性、中英文释义、例句和发音。
+- **卡片**：一次只出现一个单词，轻点翻面看释义，左右滑动切换。
+
+词表由 App 启动时自动扫描 `data/List*.json` 得到，所以以后新增 List 不需要改代码。
+
+## 快速开始
+
+环境：Xcode 15+、iOS 17+（当前用 Xcode 26.5 验证）。
+
+1. 双击打开 `Vocaber.xcodeproj`。
+2. 左侧选中 **Vocaber** target → **Signing & Capabilities** → 选择你的 **Team**（个人 Apple ID 也可以）。
+3. 在 Xcode 顶部选择你的 iPhone，点击 Run。
+
+没有开发者账号时，免费签名安装的 App 需要每 7 天重新运行一次，这是 iOS 的限制。
+
+### 命令行构建（模拟器）
+
+```bash
+xcodebuild -project Vocaber.xcodeproj -scheme Vocaber \
+  -destination 'platform=iOS Simulator,name=iPhone 17 Pro' \
+  -derivedDataPath .build build CODE_SIGNING_ALLOWED=NO
+```
+
+## 添加新词表
+
+1. 在 `data/` 放入新的词表文件，例如 `List06.json`，格式与 `List01.json` 一致（字段说明见文末）。
+2. 把对应音频放进 `audio/`，并让 JSON 的 `audio` 字段保持相对路径，例如 `audio/List06-01-word.mp3`。
+3. 在 Xcode 里重新编译运行。首页会自动出现 `List06`，并按编号排序。
+
+`data/` 和 `audio/` 在 Xcode 里是 **folder reference**，新增文件会被整个文件夹带进 App 资源，不需要往项目里拖文件。
+
+### 代码里的词表接口
+
+UI 只依赖这个协议，不关心数据来自哪里：
+
+```swift
+protocol WordListProviding {
+    func fetchLists() throws -> [WordList]
+}
+```
+
+`BundledWordListRepository` 会：
+
+1. 扫描 App 资源里 `data/` 下的 `List*.json`，按文件名自然排序；
+2. 如果没有任何分表文件，则回退读取 `data/toefl_advanced.json`；
+3. 返回给 `VocabularyStore`，首页据此生成词表卡片。
+
+要换数据源（例如以后从网络或 App 文档目录读取），实现一个新的 `WordListProviding` 即可。
+
+## 项目结构
 
 ```
 Vocaber/
+├── Vocaber.xcodeproj/          # 直接用 Xcode 打开
+├── project.yml                 # XcodeGen 配置（可选，用于重新生成项目）
+├── Vocaber/
+│   ├── App/                    # App 入口
+│   ├── Models/                 # Word / WordList
+│   ├── Services/               # 词表发现、状态、音频播放
+│   ├── Theme/                  # 颜色与字体
+│   ├── Views/                  # 首页、列表模式、卡片模式
+│   └── Assets.xcassets/        # App 图标与强调色
 ├── data/
-│   ├── toefl_advanced.json   # 总表：5 个 List 全部单词（程序读这个即可）
-│   ├── List01.json … List05.json
+│   ├── toefl_advanced.json     # 总表：全部 List
+│   └── List01.json … List05.json
+├── audio/
+│   └── List01-01-replica.mp3 … # 文件名规则：<List>-<序号>-<单词小写>.mp3
 ├── markdown/
-│   ├── List01.md … List05.md  # 人类阅读用的表格版
-└── audio/
-    └── List01-01-replica.mp3 … # 文件名规则：<List>-<序号>-<单词小写>.mp3
+│   └── List01.md … List05.md   # 人类阅读用的表格版
+└── tools/make_icon.swift       # 重新生成 App 图标
 ```
+
+项目文件由 [XcodeGen](https://github.com/yonaskolb/XcodeGen) 生成。只有修改 `project.yml` 时才需要重新运行 `xcodegen generate`；平时直接改 Swift 文件即可。
+
+---
+
+# 词库数据
+
+来源：<https://cice.ruituschool.com/>（词测助手 · 托福进阶词汇3.0）
+当前词表：List01 – List05，共 **250** 词，每 List 50 词。
+导出字段：单词、词性、中文释义、英文释义、例句、发音音频。
 
 ## JSON 结构（data/toefl_advanced.json）
 
@@ -57,7 +124,7 @@ Vocaber/
 | `definition_cn_raw` | 中文释义原始文本，如 `(n.) 仿制品` |
 | `definition_en` | 英文释义 |
 | `example` | 例句 |
-| `audio` | 音频相对路径（相对项目根目录），无音频时为 `null` |
+| `audio` | 音频相对路径（相对 App 资源根目录），无音频时为 `null` |
 
 ## 音频
 
@@ -67,5 +134,5 @@ Vocaber/
 
 ## 备注
 
-- 词性沿用原站缩写：`n.` 名词、`v.` 动词、`j.` 形容词、`a.` 副词、`prep.` 介词、`i.` 不及物动词、`phr v.` 短语动词。
+- 词性沿用原站缩写：`n.` 名词、`v.` 动词、`j.` 形容词、`a.` 副词、`prep.` 介词、`i.` 不及物动词、`phr v.` 短语动词。App 里会转换成中文词性显示。
 - 本批 250 词的释义、例句、音频均无缺失；JSON 与 `audio/` 目录已逐一核对，路径全部有效。
