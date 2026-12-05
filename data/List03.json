@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List03",
+  "words": [
+    {
+      "index": 1,
+      "word": "atypical",
+      "pos": "j.",
+      "definition_cn": "不典型的",
+      "definition_cn_raw": "(j.) 不典型的",
+      "definition_en": "not typical or usual",
+      "example": "The weather is highly atypical for this time of year.",
+      "audio": "audio/List03-01-atypical.mp3"
+    },
+    {
+      "index": 2,
+      "word": "defiance",
+      "pos": "n.",
+      "definition_cn": "违抗",
+      "definition_cn_raw": "(n.) 违抗",
+      "definition_en": "the act of openly refusing to obey somebody/something",
+      "example": "He acted in open defiance of the rules.",
+      "audio": "audio/List03-02-defiance.mp3"
+    },
+    {
+      "index": 3,
+      "word": "amenities",
+      "pos": "n.",
+      "definition_cn": "便利设施",
+      "definition_cn_raw": "(n.) 便利设施",
+      "definition_en": "features that make a place pleasant, comfortable or easy to live in",
+      "example": "The hotel has excellent amenities.",
+      "audio": "audio/List03-03-amenities.mp3"
+    },
+    {
+      "index": 4,
+      "word": "clamp down",
+      "pos": "phr v.",
+      "definition_cn": "严厉打击",
+      "definition_cn_raw": "(phr v.) 严厉打击",
+      "definition_en": "to take strict action in order to prevent something, especially crime",
+      "example": "The police are clamping down on drunk driving.",
+      "audio": "audio/List03-04-clamp-down.mp3"
+    },
+    {
+      "index": 5,
+      "word": "allegiance",
+      "pos": "n.",
+      "definition_cn": "效忠",
+      "definition_cn_raw": "(n.) 效忠",
+      "definition_en": "a person's continued support for a political party, religion, ruler, etc.",
+      "example": "The soldiers pledged allegiance to their country.",
+      "audio": "audio/List03-05-allegiance.mp3"
+    },
+    {
+      "index": 6,
+      "word": "eject",
+      "pos": "v.",
+      "definition_cn": "驱逐",
+      "definition_cn_raw": "(v.) 驱逐",
+      "definition_en": "to force somebody to leave a place",
+      "example": "Two fans were ejected from the stadium for fighting.",
+      "audio": "audio/List03-06-eject.mp3"
+    },
+    {
+      "index": 7,
+      "word": "seduce",
+      "pos": "v.",
+      "definition_cn": "诱骗",
+      "definition_cn_raw": "(v.) 诱骗",
+      "definition_en": "to persuade somebody to do something that they would not usually agree to do by making it seem very attractive",
+      "example": "The bright lights seduced him into moving to the city.",
+      "audio": "audio/List03-07-seduce.mp3"
+    },
+    {
+      "index": 8,
+      "word": "temporal",
+      "pos": "j.",
+      "definition_cn": "世俗的",
+      "definition_cn_raw": "(j.) 世俗的",
+      "definition_en": "connected with the real physical world, not spiritual matters",
+      "example": "The Pope is the spiritual, but not the temporal, leader of the church.",
+      "audio": "audio/List03-08-temporal.mp3"
+    },
+    {
+      "index": 9,
+      "word": "gracious",
+      "pos": "j.",
+      "definition_cn": "有礼貌的",
+      "definition_cn_raw": "(j.) 有礼貌的",
+      "definition_en": "kind, polite and generous, especially to somebody of a lower social position",
+      "example": "She was a very gracious hostess.",
+      "audio": "audio/List03-09-gracious.mp3"
+    },
+    {
+      "index": 10,
+      "word": "ample",
+      "pos": "j.",
+      "definition_cn": "充足的",
+      "definition_cn_raw": "(j.) 充足的",
+      "definition_en": "enough or more than enough",
+      "example": "There was ample time to get to the airport.",
+      "audio": "audio/List03-10-ample.mp3"
+    },
+    {
+      "index": 11,
+      "word": "bliss",
+      "pos": "n.",
+      "definition_cn": "幸福",
+      "definition_cn_raw": "(n.) 幸福",
+      "definition_en": "extreme happiness",
+      "example": "Relaxing on the beach was pure bliss.",
+      "audio": "audio/List03-11-bliss.mp3"
+    },
+    {
+      "index": 12,
+      "word": "beneficent",
+      "pos": "j.",
+      "definition_cn": "慈善的",
+      "definition_cn_raw": "(j.) 慈善的",
+      "definition_en": "giving help; showing kindness",
+      "example": "He was known as a beneficent ruler.",
+      "audio": "audio/List03-12-beneficent.mp3"
+    },
+    {
+      "index": 13,
+      "word": "howl",
+      "pos": "v.",
+      "definition_cn": "嚎叫",
+      "definition_cn_raw": "(v.) 嚎叫",
+      "definition_en": "to make a long, loud cry",
+      "example": "The wolves were howling at the moon.",
+      "audio": "audio/List03-13-howl.mp3"
+    },
+    {
+      "index": 14,
+      "word": "amid",
+      "pos": "prep.",
+      "definition_cn": "在某个过程中",
+      "definition_cn_raw": "(prep.) 在某个过程中",
+      "definition_en": "in the middle of or during something",
+      "example": "He finished his speech amid tremendous applause.",
+      "audio": "audio/List03-14-amid.mp3"
+    },
+    {
+      "index": 15,
+      "word": "at issue",
+      "pos": "i.",
+      "definition_cn": "讨论中的",
+      "definition_cn_raw": "(i.) 讨论中的",
+      "definition_en": "being discussed or argued about",
+      "example": "The point at issue is what is best for the child.",
+      "audio": "audio/List03-15-at-issue.mp3"
+    },
+    {
+      "index": 16,
+      "word": "eternal",
+      "pos": "j.",
+      "definition_cn": "永久的",
+      "definition_cn_raw": "(j.) 永久的",
+      "definition_en": "without an end; existing or continuing forever",
+      "example": "She promised him her eternal love.",
+      "audio": "audio/List03-16-eternal.mp3"
+    },
+    {
+      "index": 17,
+      "word": "dispense",
+      "pos": "v.",
+      "definition_cn": "分发",
+      "definition_cn_raw": "(v.) 分发",
+      "definition_en": "to give out something to people",
+      "example": "The machine dispenses hot and cold drinks.",
+      "audio": "audio/List03-17-dispense.mp3"
+    },
+    {
+      "index": 18,
+      "word": "predispose",
+      "pos": "v.",
+      "definition_cn": "使倾向于",
+      "definition_cn_raw": "(v.) 使倾向于",
+      "definition_en": "to influence somebody so that they are likely to think or behave in a particular way",
+      "example": "His upbringing predisposed him to strict discipline.",
+      "audio": "audio/List03-18-predispose.mp3"
+    },
+    {
+      "index": 19,
+      "word": "evoke",
+      "pos": "v.",
+      "definition_cn": "产生",
+      "definition_cn_raw": "(v.) 产生",
+      "definition_en": "to produce a reaction",
+      "example": "The proposal evoked strong opposition from the public.",
+      "audio": "audio/List03-19-evoke.mp3"
+    },
+    {
+      "index": 20,
+      "word": "make ... out",
+      "pos": "phr v.",
+      "definition_cn": "辨认",
+      "definition_cn_raw": "(phr v.) 辨认",
+      "definition_en": "to manage to see somebody/something or read or hear something",
+      "example": "I could just make out a figure in the darkness.",
+      "audio": "audio/List03-20-make-out.mp3"
+    },
+    {
+      "index": 21,
+      "word": "seclude",
+      "pos": "v.",
+      "definition_cn": "使隔离",
+      "definition_cn_raw": "(v.) 使隔离",
+      "definition_en": "to keep yourself/somebody away from contact with other people",
+      "example": "The monks secluded themselves from the rest of the world.",
+      "audio": "audio/List03-21-seclude.mp3"
+    },
+    {
+      "index": 22,
+      "word": "perish",
+      "pos": "v.",
+      "definition_cn": "灭亡",
+      "definition_cn_raw": "(v.) 灭亡",
+      "definition_en": "to die, especially in a sudden violent way",
+      "example": "Hundreds of people perished in the earthquake.",
+      "audio": "audio/List03-22-perish.mp3"
+    },
+    {
+      "index": 23,
+      "word": "bound",
+      "pos": "j.",
+      "definition_cn": "受约束",
+      "definition_cn_raw": "(j.) 受约束",
+      "definition_en": "forced to do something by law, duty or a particular situation",
+      "example": "We are not bound by this agreement.",
+      "audio": "audio/List03-23-bound.mp3"
+    },
+    {
+      "index": 24,
+      "word": "coalition",
+      "pos": "n.",
+      "definition_cn": "联合",
+      "definition_cn_raw": "(n.) 联合",
+      "definition_en": "a government formed by two or more political parties working together",
+      "example": "The two parties agreed to form a coalition government.",
+      "audio": "audio/List03-24-coalition.mp3"
+    },
+    {
+      "index": 25,
+      "word": "evict",
+      "pos": "v.",
+      "definition_cn": "驱逐",
+      "definition_cn_raw": "(v.) 驱逐",
+      "definition_en": "to force somebody to leave a house or land, especially when you have the legal right to do so",
+      "example": "The tenants were evicted for not paying rent.",
+      "audio": "audio/List03-25-evict.mp3"
+    },
+    {
+      "index": 26,
+      "word": "indulge",
+      "pos": "v.",
+      "definition_cn": "纵容",
+      "definition_cn_raw": "(v.) 纵容",
+      "definition_en": "to satisfy a particular desire, interest, etc.",
+      "example": "She did not believe in indulging her children.",
+      "audio": "audio/List03-26-indulge.mp3"
+    },
+    {
+      "index": 27,
+      "word": "bash",
+      "pos": "v.",
+      "definition_cn": "严厉批评",
+      "definition_cn_raw": "(v.) 严厉批评",
+      "definition_en": "to criticize somebody/something strongly",
+      "example": "The movie was heavily bashed by the critics.",
+      "audio": "audio/List03-27-bash.mp3"
+    },
+    {
+      "index": 28,
+      "word": "affirm",
+      "pos": "v.",
+      "definition_cn": "断言",
+      "definition_cn_raw": "(v.) 断言",
+      "definition_en": "to state publicly that something is true",
+      "example": "The spokesperson affirmed the company's commitment to net-zero emissions.",
+      "audio": "audio/List03-28-affirm.mp3"
+    },
+    {
+      "index": 29,
+      "word": "far-reaching",
+      "pos": "j.",
+      "definition_cn": "影响深远的",
+      "definition_cn_raw": "(j.) 影响深远的",
+      "definition_en": "likely to have a lot of influence or many effects",
+      "example": "The decision will have far-reaching consequences.",
+      "audio": "audio/List03-29-far-reaching.mp3"
+    },
+    {
+      "index": 30,
+      "word": "crunch",
+      "pos": "v.",
+      "definition_cn": "发出碎裂声",
+      "definition_cn_raw": "(v.) 发出碎裂声",
+      "definition_en": "to bite something noisily between your teeth when you are eating",
+      "example": "She was crunching on an apple.",
+      "audio": "audio/List03-30-crunch.mp3"
+    },
+    {
+      "index": 31,
+      "word": "snag",
+      "pos": "v.",
+      "definition_cn": "勾住",
+      "definition_cn_raw": "(v.) 勾住",
+      "definition_en": "to catch or tear something on something rough or sharp",
+      "example": "I snagged my sweater on a nail.",
+      "audio": "audio/List03-31-snag.mp3"
+    },
+    {
+      "index": 32,
+      "word": "kinship",
+      "pos": "n.",
+      "definition_cn": "亲切感",
+      "definition_cn_raw": "(n.) 亲切感",
+      "definition_en": "a feeling of being close to somebody because you have similar origins or attitudes",
+      "example": "We felt a deep sense of kinship with the local people.",
+      "audio": "audio/List03-32-kinship.mp3"
+    },
+    {
+      "index": 33,
+      "word": "saturate",
+      "pos": "v.",
+      "definition_cn": "使浸透",
+      "definition_cn_raw": "(v.) 使浸透",
+      "definition_en": "to make something completely wet",
+      "example": "The heavy rain had saturated the ground.",
+      "audio": "audio/List03-33-saturate.mp3"
+    },
+    {
+      "index": 34,
+      "word": "buffer",
+      "pos": "n.",
+      "definition_cn": "缓冲物",
+      "definition_cn_raw": "(n.) 缓冲物",
+      "definition_en": "a thing or person that reduces a shock or protects somebody/something against difficulties",
+      "example": "Support from family acts as a buffer against stress.",
+      "audio": "audio/List03-34-buffer.mp3"
+    },
+    {
+      "index": 35,
+      "word": "inclusive",
+      "pos": "j.",
+      "definition_cn": "包括在内的",
+      "definition_cn_raw": "(j.) 包括在内的",
+      "definition_en": "having the total cost, or all of the items that are mentioned, contained in the price",
+      "example": "The rent is $500, inclusive of heating.",
+      "audio": "audio/List03-35-inclusive.mp3"
+    },
+    {
+      "index": 36,
+      "word": "fan out",
+      "pos": "phr v.",
+      "definition_cn": "成扇形散开",
+      "definition_cn_raw": "(phr v.) 成扇形散开",
+      "definition_en": "to spread out into a shape like a fan",
+      "example": "The police fanned out across the field to search for the weapon.",
+      "audio": "audio/List03-36-fan-out.mp3"
+    },
+    {
+      "index": 37,
+      "word": "shred",
+      "pos": "v.",
+      "definition_cn": "切碎",
+      "definition_cn_raw": "(v.) 切碎",
+      "definition_en": "to cut or tear something into small pieces",
+      "example": "She shredded the documents to hide the evidence.",
+      "audio": "audio/List03-37-shred.mp3"
+    },
+    {
+      "index": 38,
+      "word": "simplistic",
+      "pos": "j.",
+      "definition_cn": "过度简化的",
+      "definition_cn_raw": "(j.) 过度简化的",
+      "definition_en": "making a problem, situation, etc. seem less difficult or complicated than it really is",
+      "example": "His analysis of the situation was highly simplistic.",
+      "audio": "audio/List03-38-simplistic.mp3"
+    },
+    {
+      "index": 39,
+      "word": "heterogeneous",
+      "pos": "j.",
+      "definition_cn": "成分混杂的",
+      "definition_cn_raw": "(j.) 成分混杂的",
+      "definition_en": "consisting of many different kinds of people or things",
+      "example": "The city has a highly heterogeneous population.",
+      "audio": "audio/List03-39-heterogeneous.mp3"
+    },
+    {
+      "index": 40,
+      "word": "survey",
+      "pos": "n.",
+      "definition_cn": "勘测",
+      "definition_cn_raw": "(n.) 勘测",
+      "definition_en": "the act of examining and recording the measurements, features, etc. of an area of land in order to make a map or plan of it",
+      "example": "They carried out a detailed geological survey of the area.",
+      "audio": "audio/List03-40-survey.mp3"
+    },
+    {
+      "index": 41,
+      "word": "beware",
+      "pos": "v.",
+      "definition_cn": "当心",
+      "definition_cn_raw": "(v.) 当心",
+      "definition_en": "to warn somebody that something is dangerous and they should be careful",
+      "example": "Beware of the dog!",
+      "audio": "audio/List03-41-beware.mp3"
+    },
+    {
+      "index": 42,
+      "word": "surpass",
+      "pos": "v.",
+      "definition_cn": "超越",
+      "definition_cn_raw": "(v.) 超越",
+      "definition_en": "to do or be better than somebody/something",
+      "example": "The film's success far surpassed everyone's expectations.",
+      "audio": "audio/List03-42-surpass.mp3"
+    },
+    {
+      "index": 43,
+      "word": "benchmark",
+      "pos": "n.",
+      "definition_cn": "基准",
+      "definition_cn_raw": "(n.) 基准",
+      "definition_en": "something that can be measured and used as a standard",
+      "example": "The company's products are the benchmark for quality in the industry.",
+      "audio": "audio/List03-43-benchmark.mp3"
+    },
+    {
+      "index": 44,
+      "word": "take ... on",
+      "pos": "phr v.",
+      "definition_cn": "呈现",
+      "definition_cn_raw": "(phr v.) 呈现",
+      "definition_en": "to begin to have a particular quality, appearance, etc.",
+      "example": "The chameleon takes on the color of its surroundings.",
+      "audio": "audio/List03-44-take-on.mp3"
+    },
+    {
+      "index": 45,
+      "word": "salvation",
+      "pos": "n.",
+      "definition_cn": "解救途径",
+      "definition_cn_raw": "(n.) 解救途径",
+      "definition_en": "a way of protecting or saving somebody/something from danger, loss, etc.",
+      "example": "The loan was the company's only salvation.",
+      "audio": "audio/List03-45-salvation.mp3"
+    },
+    {
+      "index": 46,
+      "word": "stark",
+      "pos": "j.",
+      "definition_cn": "荒凉的",
+      "definition_cn_raw": "(j.) 荒凉的",
+      "definition_en": "looking severe and without color or decoration",
+      "example": "The landscape is stark and empty.",
+      "audio": "audio/List03-46-stark.mp3"
+    },
+    {
+      "index": 47,
+      "word": "sustenance",
+      "pos": "n.",
+      "definition_cn": "营养",
+      "definition_cn_raw": "(n.) 营养",
+      "definition_en": "the food and drink that people, animals and plants need to live and stay healthy",
+      "example": "There is not much sustenance in a bowl of soup.",
+      "audio": "audio/List03-47-sustenance.mp3"
+    },
+    {
+      "index": 48,
+      "word": "prod",
+      "pos": "v.",
+      "definition_cn": "促使",
+      "definition_cn_raw": "(v.) 促使",
+      "definition_en": "to try to make somebody do something, especially when they are unwilling",
+      "example": "He needed a lot of prodding into making a decision.",
+      "audio": "audio/List03-48-prod.mp3"
+    },
+    {
+      "index": 49,
+      "word": "tangible",
+      "pos": "j.",
+      "definition_cn": "切实存在的",
+      "definition_cn_raw": "(j.) 切实存在的",
+      "definition_en": "that you can touch and feel",
+      "example": "The tension in the room was almost tangible.",
+      "audio": "audio/List03-49-tangible.mp3"
+    },
+    {
+      "index": 50,
+      "word": "trail-blazing",
+      "pos": "n.",
+      "definition_cn": "开创性的",
+      "definition_cn_raw": "(n.) 开创性的",
+      "definition_en": "doing something that has never been done before",
+      "example": "It was a trail-blazing discovery in medical science.",
+      "audio": "audio/List03-50-trail-blazing.mp3"
+    }
+  ]
+}

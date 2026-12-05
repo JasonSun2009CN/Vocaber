@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List02",
+  "words": [
+    {
+      "index": 1,
+      "word": "ironic",
+      "pos": "j.",
+      "definition_cn": "讽刺的",
+      "definition_cn_raw": "(j.) 讽刺的",
+      "definition_en": "showing that you really mean the opposite of what you are saying",
+      "example": "It's ironic that she became a teacher, considering she hated school.",
+      "audio": "audio/List02-01-ironic.mp3"
+    },
+    {
+      "index": 2,
+      "word": "primitive",
+      "pos": "j.",
+      "definition_cn": "原始的",
+      "definition_cn_raw": "(j.) 原始的",
+      "definition_en": "belonging to a very simple society with no industry, etc.",
+      "example": "The tribe lived in primitive conditions.",
+      "audio": "audio/List02-02-primitive.mp3"
+    },
+    {
+      "index": 3,
+      "word": "freelance",
+      "pos": "j.",
+      "definition_cn": "自由职业的",
+      "definition_cn_raw": "(j.) 自由职业的",
+      "definition_en": "earning money by selling your work or services to several different organizations rather than being employed by one particular organization",
+      "example": "She works as a freelance journalist.",
+      "audio": "audio/List02-03-freelance.mp3"
+    },
+    {
+      "index": 4,
+      "word": "potent",
+      "pos": "j.",
+      "definition_cn": "有效的",
+      "definition_cn_raw": "(j.) 有效的",
+      "definition_en": "having a strong effect on your body or mind",
+      "example": "This is a highly potent drug.",
+      "audio": "audio/List02-04-potent.mp3"
+    },
+    {
+      "index": 5,
+      "word": "moan",
+      "pos": "v.",
+      "definition_cn": "抱怨",
+      "definition_cn_raw": "(v.) 抱怨",
+      "definition_en": "to complain about something in a way that other people find annoying",
+      "example": "She's always moaning about the weather.",
+      "audio": "audio/List02-05-moan.mp3"
+    },
+    {
+      "index": 6,
+      "word": "leverage",
+      "pos": "n.",
+      "definition_cn": "影响力",
+      "definition_cn_raw": "(n.) 影响力",
+      "definition_en": "the ability to influence what people do",
+      "example": "The US has significant diplomatic leverage in the region.",
+      "audio": "audio/List02-06-leverage.mp3"
+    },
+    {
+      "index": 7,
+      "word": "repress",
+      "pos": "v.",
+      "definition_cn": "抑制",
+      "definition_cn_raw": "(v.) 抑制",
+      "definition_en": "to try not to have or show an emotion, a feeling, etc.",
+      "example": "He managed to repress a sigh of frustration.",
+      "audio": "audio/List02-07-repress.mp3"
+    },
+    {
+      "index": 8,
+      "word": "bracket",
+      "pos": "n.",
+      "definition_cn": "组别",
+      "definition_cn_raw": "(n.) 组别",
+      "definition_en": "a category of people or things that are similar or fall between two limits",
+      "example": "He falls into a higher tax bracket now.",
+      "audio": "audio/List02-08-bracket.mp3"
+    },
+    {
+      "index": 9,
+      "word": "imaginative",
+      "pos": "j.",
+      "definition_cn": "创新的",
+      "definition_cn_raw": "(j.) 创新的",
+      "definition_en": "having or showing new and exciting ideas",
+      "example": "He is a highly imaginative designer.",
+      "audio": "audio/List02-09-imaginative.mp3"
+    },
+    {
+      "index": 10,
+      "word": "bar",
+      "pos": "v.",
+      "definition_cn": "阻止",
+      "definition_cn_raw": "(v.) 阻止",
+      "definition_en": "to ban or prevent somebody from doing something",
+      "example": "He was barred from attending the meetings.",
+      "audio": "audio/List02-10-bar.mp3"
+    },
+    {
+      "index": 11,
+      "word": "liken ... to",
+      "pos": "phr v.",
+      "definition_cn": "把某物比作",
+      "definition_cn_raw": "(phr v.) 把某物比作",
+      "definition_en": "to compare one thing or person to another and say they are similar",
+      "example": "Life is often likened to a journey.",
+      "audio": "audio/List02-11-liken-to.mp3"
+    },
+    {
+      "index": 12,
+      "word": "subsidiary",
+      "pos": "n.",
+      "definition_cn": "子公司",
+      "definition_cn_raw": "(n.) 子公司",
+      "definition_en": "a business company that is owned or controlled by another larger company",
+      "example": "The firm is a wholly owned subsidiary of a major corporation.",
+      "audio": "audio/List02-12-subsidiary.mp3"
+    },
+    {
+      "index": 13,
+      "word": "lie",
+      "pos": "v.",
+      "definition_cn": "在于",
+      "definition_cn_raw": "(v.) 在于",
+      "definition_en": "to exist or be found",
+      "example": "The problem lies in the fact that we have no money.",
+      "audio": "audio/List02-13-lie.mp3"
+    },
+    {
+      "index": 14,
+      "word": "coerce",
+      "pos": "v.",
+      "definition_cn": "强迫",
+      "definition_cn_raw": "(v.) 强迫",
+      "definition_en": "to force somebody to do something by using threats",
+      "example": "They were coerced into signing the confession.",
+      "audio": "audio/List02-14-coerce.mp3"
+    },
+    {
+      "index": 15,
+      "word": "cherish",
+      "pos": "v.",
+      "definition_cn": "珍爱",
+      "definition_cn_raw": "(v.) 珍爱",
+      "definition_en": "to love somebody/something very much and want to protect them or it",
+      "example": "I will always cherish the memories of our holiday.",
+      "audio": "audio/List02-15-cherish.mp3"
+    },
+    {
+      "index": 16,
+      "word": "impetus",
+      "pos": "n.",
+      "definition_cn": "推动力",
+      "definition_cn_raw": "(n.) 推动力",
+      "definition_en": "something that encourages a process or activity to develop more quickly",
+      "example": "The debate gave fresh impetus to the campaign.",
+      "audio": "audio/List02-16-impetus.mp3"
+    },
+    {
+      "index": 17,
+      "word": "alarming",
+      "pos": "j.",
+      "definition_cn": "令人恐慌的",
+      "definition_cn_raw": "(j.) 令人恐慌的",
+      "definition_en": "causing worry and fear",
+      "example": "The rainforest is disappearing at an alarming rate.",
+      "audio": "audio/List02-17-alarming.mp3"
+    },
+    {
+      "index": 18,
+      "word": "hygiene",
+      "pos": "n.",
+      "definition_cn": "卫生",
+      "definition_cn_raw": "(n.) 卫生",
+      "definition_en": "the practice of keeping yourself and your living and working areas clean",
+      "example": "Good dental hygiene is important for healthy teeth.",
+      "audio": "audio/List02-18-hygiene.mp3"
+    },
+    {
+      "index": 19,
+      "word": "beckon",
+      "pos": "v.",
+      "definition_cn": "招手示意",
+      "definition_cn_raw": "(v.) 招手示意",
+      "definition_en": "to give a signal using your finger or hand to tell somebody to move nearer",
+      "example": "He beckoned to the waiter to bring the check.",
+      "audio": "audio/List02-19-beckon.mp3"
+    },
+    {
+      "index": 20,
+      "word": "festive",
+      "pos": "j.",
+      "definition_cn": "喜庆的",
+      "definition_cn_raw": "(j.) 喜庆的",
+      "definition_en": "typical of a holiday or a celebration",
+      "example": "The town has a wonderful festive atmosphere right now.",
+      "audio": "audio/List02-20-festive.mp3"
+    },
+    {
+      "index": 21,
+      "word": "porous",
+      "pos": "j.",
+      "definition_cn": "能渗透的",
+      "definition_cn_raw": "(j.) 能渗透的",
+      "definition_en": "having many small holes that allow water or air to pass through slowly",
+      "example": "The soil is loose and highly porous.",
+      "audio": "audio/List02-21-porous.mp3"
+    },
+    {
+      "index": 22,
+      "word": "foresee",
+      "pos": "v.",
+      "definition_cn": "预料",
+      "definition_cn_raw": "(v.) 预料",
+      "definition_en": "to think something is going to happen in the future",
+      "example": "We do not foresee any major problems.",
+      "audio": "audio/List02-22-foresee.mp3"
+    },
+    {
+      "index": 23,
+      "word": "be torn",
+      "pos": "i.",
+      "definition_cn": "左右为难",
+      "definition_cn_raw": "(i.) 左右为难",
+      "definition_en": "to be unable to decide or choose between two people, things or feelings",
+      "example": "She is torn between her career and her family.",
+      "audio": "audio/List02-23-be-torn.mp3"
+    },
+    {
+      "index": 24,
+      "word": "daunting",
+      "pos": "j.",
+      "definition_cn": "令人胆怯的",
+      "definition_cn_raw": "(j.) 令人胆怯的",
+      "definition_en": "making somebody feel nervous and less confident about doing something",
+      "example": "Starting a new job can be a daunting prospect.",
+      "audio": "audio/List02-24-daunting.mp3"
+    },
+    {
+      "index": 25,
+      "word": "forebear",
+      "pos": "n.",
+      "definition_cn": "祖先",
+      "definition_cn_raw": "(n.) 祖先",
+      "definition_en": "a person in your family who lived a long time ago",
+      "example": "His forebears came to America in the 17th century.",
+      "audio": "audio/List02-25-forebear.mp3"
+    },
+    {
+      "index": 26,
+      "word": "vow",
+      "pos": "v.",
+      "definition_cn": "发誓",
+      "definition_cn_raw": "(v.) 发誓",
+      "definition_en": "to make a formal and serious promise to do something or a formal statement that is true",
+      "example": "He vowed that he would never return.",
+      "audio": "audio/List02-26-vow.mp3"
+    },
+    {
+      "index": 27,
+      "word": "blemish",
+      "pos": "n.",
+      "definition_cn": "污点",
+      "definition_cn_raw": "(n.) 污点",
+      "definition_en": "a mark on something that spoils its appearance",
+      "example": "One bad mistake can be a blemish on a person's record.",
+      "audio": "audio/List02-27-blemish.mp3"
+    },
+    {
+      "index": 28,
+      "word": "chilling",
+      "pos": "j.",
+      "definition_cn": "令人恐惧的",
+      "definition_cn_raw": "(j.) 令人恐惧的",
+      "definition_en": "frightening, usually because it is connected with something violent or cruel",
+      "example": "The movie tells a chilling tale of murder.",
+      "audio": "audio/List02-28-chilling.mp3"
+    },
+    {
+      "index": 29,
+      "word": "solidarity",
+      "pos": "n.",
+      "definition_cn": "团结",
+      "definition_cn_raw": "(n.) 团结",
+      "definition_en": "support by one person or group of people for another because they share feelings, opinions, aims, etc.",
+      "example": "The workers showed solidarity by going on strike.",
+      "audio": "audio/List02-29-solidarity.mp3"
+    },
+    {
+      "index": 30,
+      "word": "compact",
+      "pos": "j.",
+      "definition_cn": "紧凑的",
+      "definition_cn_raw": "(j.) 紧凑的",
+      "definition_en": "closely and firmly packed together",
+      "example": "The soil was hard and compact.",
+      "audio": "audio/List02-30-compact.mp3"
+    },
+    {
+      "index": 31,
+      "word": "earnest",
+      "pos": "j.",
+      "definition_cn": "非常认真的",
+      "definition_cn_raw": "(j.) 非常认真的",
+      "definition_en": "very serious and sincere",
+      "example": "He made an earnest attempt to improve his grades.",
+      "audio": "audio/List02-31-earnest.mp3"
+    },
+    {
+      "index": 32,
+      "word": "volatile",
+      "pos": "j.",
+      "definition_cn": "不稳定的",
+      "definition_cn_raw": "(j.) 不稳定的",
+      "definition_en": "likely to change suddenly; easily becoming dangerous",
+      "example": "The political situation remains highly volatile.",
+      "audio": "audio/List02-32-volatile.mp3"
+    },
+    {
+      "index": 33,
+      "word": "hitherto",
+      "pos": "a.",
+      "definition_cn": "迄今",
+      "definition_cn_raw": "(a.) 迄今",
+      "definition_en": "until now; until the particular time you are talking about",
+      "example": "This is a hitherto unknown species of insect.",
+      "audio": "audio/List02-33-hitherto.mp3"
+    },
+    {
+      "index": 34,
+      "word": "bound",
+      "pos": "j.",
+      "definition_cn": "形成边界",
+      "definition_cn_raw": "(j.) 形成边界",
+      "definition_en": "to form the edge or limit of an area",
+      "example": "The field is bounded by a river.",
+      "audio": "audio/List02-34-bound.mp3"
+    },
+    {
+      "index": 35,
+      "word": "disquiet",
+      "pos": "v.",
+      "definition_cn": "使不安",
+      "definition_cn_raw": "(v.) 使不安",
+      "definition_en": "to make somebody feel anxious or unhappy",
+      "example": "His sudden disappearance disquieted his family.",
+      "audio": "audio/List02-35-disquiet.mp3"
+    },
+    {
+      "index": 36,
+      "word": "impotent",
+      "pos": "j.",
+      "definition_cn": "无能的",
+      "definition_cn_raw": "(j.) 无能的",
+      "definition_en": "having no power to change things or to influence a situation",
+      "example": "We felt utterly impotent in the face of such a disaster.",
+      "audio": "audio/List02-36-impotent.mp3"
+    },
+    {
+      "index": 37,
+      "word": "impending",
+      "pos": "j.",
+      "definition_cn": "即将发生的",
+      "definition_cn_raw": "(j.) 即将发生的",
+      "definition_en": "that is going to happen very soon",
+      "example": "He felt a sense of impending disaster.",
+      "audio": "audio/List02-37-impending.mp3"
+    },
+    {
+      "index": 38,
+      "word": "rig",
+      "pos": "v.",
+      "definition_cn": "装配",
+      "definition_cn_raw": "(v.) 装配",
+      "definition_en": "to fit equipment somewhere, sometimes secretly",
+      "example": "They rigged the car with explosives.",
+      "audio": "audio/List02-38-rig.mp3"
+    },
+    {
+      "index": 39,
+      "word": "celestial body",
+      "pos": "n.",
+      "definition_cn": "天体",
+      "definition_cn_raw": "(n.) 天体",
+      "definition_en": "any natural body outside of the Earth's atmosphere",
+      "example": "The moon is the closest celestial body to Earth.",
+      "audio": "audio/List02-39-celestial-body.mp3"
+    },
+    {
+      "index": 40,
+      "word": "underpin",
+      "pos": "v.",
+      "definition_cn": "打下基础",
+      "definition_cn_raw": "(v.) 打下基础",
+      "definition_en": "to support or form the basis of an argument, a claim, etc.",
+      "example": "The report is underpinned by extensive research.",
+      "audio": "audio/List02-40-underpin.mp3"
+    },
+    {
+      "index": 41,
+      "word": "disciple",
+      "pos": "n.",
+      "definition_cn": "门徒",
+      "definition_cn_raw": "(n.) 门徒",
+      "definition_en": "a person who believes in and follows the teachings of a religious or political leader",
+      "example": "He was one of the original disciples of the movement.",
+      "audio": "audio/List02-41-disciple.mp3"
+    },
+    {
+      "index": 42,
+      "word": "readily",
+      "pos": "a.",
+      "definition_cn": "乐意地",
+      "definition_cn_raw": "(a.) 乐意地",
+      "definition_en": "quickly and without difficulty",
+      "example": "He readily agreed to help us.",
+      "audio": "audio/List02-42-readily.mp3"
+    },
+    {
+      "index": 43,
+      "word": "diverge",
+      "pos": "v.",
+      "definition_cn": "偏离",
+      "definition_cn_raw": "(v.) 偏离",
+      "definition_en": "to be different",
+      "example": "Their views diverged significantly on this issue.",
+      "audio": "audio/List02-43-diverge.mp3"
+    },
+    {
+      "index": 44,
+      "word": "abstract",
+      "pos": "v.",
+      "definition_cn": "提取",
+      "definition_cn_raw": "(v.) 提取",
+      "definition_en": "to extract or remove something",
+      "example": "She abstracted the main points from the article.",
+      "audio": "audio/List02-44-abstract.mp3"
+    },
+    {
+      "index": 45,
+      "word": "technical",
+      "pos": "j.",
+      "definition_cn": "专业的",
+      "definition_cn_raw": "(j.) 专业的",
+      "definition_en": "connected with the practical use of machines or methods in science and industry",
+      "example": "The manual is full of technical terms.",
+      "audio": "audio/List02-45-technical.mp3"
+    },
+    {
+      "index": 46,
+      "word": "witty",
+      "pos": "j.",
+      "definition_cn": "诙谐的",
+      "definition_cn_raw": "(j.) 诙谐的",
+      "definition_en": "able to say or write clever, amusing things",
+      "example": "She gave a highly entertaining and witty speech.",
+      "audio": "audio/List02-46-witty.mp3"
+    },
+    {
+      "index": 47,
+      "word": "dictator",
+      "pos": "n.",
+      "definition_cn": "独裁者",
+      "definition_cn_raw": "(n.) 独裁者",
+      "definition_en": "a political leader who has complete power over a country, especially one who has gained it using military force",
+      "example": "The country was ruled by a military dictator.",
+      "audio": "audio/List02-47-dictator.mp3"
+    },
+    {
+      "index": 48,
+      "word": "communal",
+      "pos": "j.",
+      "definition_cn": "共用的",
+      "definition_cn_raw": "(j.) 共用的",
+      "definition_en": "shared by, or for the use of, a number of people, especially people who live together",
+      "example": "The students have communal bathrooms.",
+      "audio": "audio/List02-48-communal.mp3"
+    },
+    {
+      "index": 49,
+      "word": "irreversible",
+      "pos": "j.",
+      "definition_cn": "无法逆转的",
+      "definition_cn_raw": "(j.) 无法逆转的",
+      "definition_en": "that cannot be changed back to what it was before",
+      "example": "The damage to the environment may be irreversible.",
+      "audio": "audio/List02-49-irreversible.mp3"
+    },
+    {
+      "index": 50,
+      "word": "freight",
+      "pos": "n.",
+      "definition_cn": "货运",
+      "definition_cn_raw": "(n.) 货运",
+      "definition_en": "goods that are transported by ships, planes, trains or trucks",
+      "example": "The trains carry huge loads of freight across the country.",
+      "audio": "audio/List02-50-freight.mp3"
+    }
+  ]
+}
