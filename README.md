@@ -66,11 +66,11 @@ Vocaber/
 │   └── Assets.xcassets/        # App 图标与强调色
 ├── data/
 │   ├── toefl_advanced.json     # 总表：全部 List
-│   └── List01.json … List05.json
+│   └── List01.json … List30.json
 ├── audio/
 │   └── List01-01-replica.mp3 … # 文件名规则：<List>-<序号>-<单词小写>.mp3
 ├── markdown/
-│   └── List01.md … List05.md   # 人类阅读用的表格版
+│   └── List01.md … List30.md   # 人类阅读用的表格版
 └── tools/make_icon.swift       # 重新生成 App 图标
 ```
 
@@ -81,7 +81,7 @@ Vocaber/
 # 词库数据
 
 来源：<https://cice.ruituschool.com/>（词测助手 · 托福进阶词汇3.0）
-当前词表：List01 – List05，共 **250** 词，每 List 50 词。
+当前词表：List01 – List30，共 **1500** 词，每 List 50 词。
 导出字段：单词、词性、中文释义、英文释义、例句、发音音频。
 
 ## JSON 结构（data/toefl_advanced.json）
@@ -135,4 +135,4 @@ Vocaber/
 ## 备注
 
 - 词性沿用原站缩写：`n.` 名词、`v.` 动词、`j.` 形容词、`a.` 副词、`prep.` 介词、`i.` 不及物动词、`phr v.` 短语动词。App 里会转换成中文词性显示。
-- 本批 250 词的释义、例句、音频均无缺失；JSON 与 `audio/` 目录已逐一核对，路径全部有效。
+- 本批 1500 词的释义、例句、音频均无缺失；JSON 与 `audio/` 目录已逐一核对，路径全部有效。

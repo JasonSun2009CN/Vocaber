@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List12",
+  "words": [
+    {
+      "index": 1,
+      "word": "lucrative",
+      "pos": "j.",
+      "definition_cn": "可获利的",
+      "definition_cn_raw": "(j.) 可获利的",
+      "definition_en": "producing a large amount of money; making a large profit",
+      "example": "He runs a highly lucrative software business.",
+      "audio": "audio/List12-01-lucrative.mp3"
+    },
+    {
+      "index": 2,
+      "word": "curb",
+      "pos": "v.",
+      "definition_cn": "约束",
+      "definition_cn_raw": "(v.) 约束",
+      "definition_en": "to control or limit something, especially something bad",
+      "example": "He needs to learn to curb his temper.",
+      "audio": "audio/List12-02-curb.mp3"
+    },
+    {
+      "index": 3,
+      "word": "anthem",
+      "pos": "n.",
+      "definition_cn": "赞歌",
+      "definition_cn_raw": "(n.) 赞歌",
+      "definition_en": "a song that has a special importance for a country or an organization",
+      "example": "They stood and sang the national anthem.",
+      "audio": "audio/List12-03-anthem.mp3"
+    },
+    {
+      "index": 4,
+      "word": "sprawling",
+      "pos": "j.",
+      "definition_cn": "杂乱无序伸展的",
+      "definition_cn_raw": "(j.) 杂乱无序伸展的",
+      "definition_en": "spreading in an untidy way",
+      "example": "Los Angeles is a vast, sprawling city.",
+      "audio": "audio/List12-04-sprawling.mp3"
+    },
+    {
+      "index": 5,
+      "word": "artisan",
+      "pos": "n.",
+      "definition_cn": "工匠",
+      "definition_cn_raw": "(n.) 工匠",
+      "definition_en": "a person who does skilled work, making things with their hands",
+      "example": "The market sells jewelry made by local artisans.",
+      "audio": "audio/List12-05-artisan.mp3"
+    },
+    {
+      "index": 6,
+      "word": "hunch",
+      "pos": "n.",
+      "definition_cn": "直觉",
+      "definition_cn_raw": "(n.) 直觉",
+      "definition_en": "a feeling that something is true even though you do not have any evidence to prove it",
+      "example": "I had a hunch that she was lying.",
+      "audio": "audio/List12-06-hunch.mp3"
+    },
+    {
+      "index": 7,
+      "word": "clumsy",
+      "pos": "j.",
+      "definition_cn": "笨拙的",
+      "definition_cn_raw": "(j.) 笨拙的",
+      "definition_en": "moving or doing things in a very awkward way",
+      "example": "He's very clumsy and often drops things.",
+      "audio": "audio/List12-07-clumsy.mp3"
+    },
+    {
+      "index": 8,
+      "word": "disparity",
+      "pos": "n.",
+      "definition_cn": "不同",
+      "definition_cn_raw": "(n.) 不同",
+      "definition_en": "a difference, especially one connected with unfair treatment",
+      "example": "The wide disparity between rich and poor is a problem.",
+      "audio": "audio/List12-08-disparity.mp3"
+    },
+    {
+      "index": 9,
+      "word": "yet",
+      "pos": "a.",
+      "definition_cn": "直到现在或当时",
+      "definition_cn_raw": "(a.) 直到现在或当时",
+      "definition_en": "until now or then",
+      "example": "We have not received a reply as yet.",
+      "audio": "audio/List12-09-yet.mp3"
+    },
+    {
+      "index": 10,
+      "word": "disdain",
+      "pos": "n.",
+      "definition_cn": "蔑视",
+      "definition_cn_raw": "(n.) 蔑视",
+      "definition_en": "the feeling that somebody/something is not good enough to deserve your respect or attention",
+      "example": "He treated all his colleagues with disdain.",
+      "audio": "audio/List12-10-disdain.mp3"
+    },
+    {
+      "index": 11,
+      "word": "tweak",
+      "pos": "v.",
+      "definition_cn": "细微调节",
+      "definition_cn_raw": "(v.) 细微调节",
+      "definition_en": "to make slight changes to a machine, system, etc. to improve it",
+      "example": "We just need to tweak the design slightly.",
+      "audio": "audio/List12-11-tweak.mp3"
+    },
+    {
+      "index": 12,
+      "word": "vapor",
+      "pos": "n.",
+      "definition_cn": "蒸汽",
+      "definition_cn_raw": "(n.) 蒸汽",
+      "definition_en": "a mass of very small drops of liquid in the air, for example steam",
+      "example": "Water vapor rose from the hot springs.",
+      "audio": "audio/List12-12-vapor.mp3"
+    },
+    {
+      "index": 13,
+      "word": "gigantic",
+      "pos": "j.",
+      "definition_cn": "巨大的",
+      "definition_cn_raw": "(j.) 巨大的",
+      "definition_en": "extremely large",
+      "example": "They live in a gigantic house in the suburbs.",
+      "audio": "audio/List12-13-gigantic.mp3"
+    },
+    {
+      "index": 14,
+      "word": "interpersonal",
+      "pos": "j.",
+      "definition_cn": "人际的",
+      "definition_cn_raw": "(j.) 人际的",
+      "definition_en": "connected with relationships between people",
+      "example": "The job requires excellent interpersonal skills.",
+      "audio": "audio/List12-14-interpersonal.mp3"
+    },
+    {
+      "index": 15,
+      "word": "disgrace",
+      "pos": "n.",
+      "definition_cn": "耻辱",
+      "definition_cn_raw": "(n.) 耻辱",
+      "definition_en": "the loss of other people's respect and approval because of the bad way somebody has behaved",
+      "example": "His behavior brought disgrace on the whole family.",
+      "audio": "audio/List12-15-disgrace.mp3"
+    },
+    {
+      "index": 16,
+      "word": "bear",
+      "pos": "v.",
+      "definition_cn": "携带",
+      "definition_cn_raw": "(v.) 携带",
+      "definition_en": "to carry something, especially a weapon",
+      "example": "He was arrested for bearing firearms.",
+      "audio": "audio/List12-16-bear.mp3"
+    },
+    {
+      "index": 17,
+      "word": "alleviate",
+      "pos": "v.",
+      "definition_cn": "缓和",
+      "definition_cn_raw": "(v.) 缓和",
+      "definition_en": "to make something less severe",
+      "example": "A number of measures were taken to alleviate the problem.",
+      "audio": "audio/List12-17-alleviate.mp3"
+    },
+    {
+      "index": 18,
+      "word": "hefty",
+      "pos": "j.",
+      "definition_cn": "可观的",
+      "definition_cn_raw": "(j.) 可观的",
+      "definition_en": "large in amount, size, force, etc.",
+      "example": "They had to pay a hefty fine.",
+      "audio": "audio/List12-18-hefty.mp3"
+    },
+    {
+      "index": 19,
+      "word": "outskirts",
+      "pos": "n.",
+      "definition_cn": "市郊",
+      "definition_cn_raw": "(n.) 市郊",
+      "definition_en": "the parts of a town or city that are furthest from the center",
+      "example": "They live on the outskirts of Paris.",
+      "audio": "audio/List12-19-outskirts.mp3"
+    },
+    {
+      "index": 20,
+      "word": "swarm",
+      "pos": "n.",
+      "definition_cn": "大群",
+      "definition_cn_raw": "(n.) 大群",
+      "definition_en": "a large group of insects, especially bees, moving together in the same direction",
+      "example": "A swarm of bees flew into the garden.",
+      "audio": "audio/List12-20-swarm.mp3"
+    },
+    {
+      "index": 21,
+      "word": "stagnate",
+      "pos": "v.",
+      "definition_cn": "停滞",
+      "definition_cn_raw": "(v.) 停滞",
+      "definition_en": "to stop developing or making progress",
+      "example": "The economy has been stagnating for years.",
+      "audio": "audio/List12-21-stagnate.mp3"
+    },
+    {
+      "index": 22,
+      "word": "snag",
+      "pos": "n.",
+      "definition_cn": "困难",
+      "definition_cn_raw": "(n.) 困难",
+      "definition_en": "a problem or difficulty, especially one that is small, hidden or unexpected",
+      "example": "We hit a major snag with the building project.",
+      "audio": "audio/List12-22-snag.mp3"
+    },
+    {
+      "index": 23,
+      "word": "battery",
+      "pos": "n.",
+      "definition_cn": "一组",
+      "definition_cn_raw": "(n.) 一组",
+      "definition_en": "a large number of things or people of the same type",
+      "example": "He faced a battery of questions from reporters.",
+      "audio": "audio/List12-23-battery.mp3"
+    },
+    {
+      "index": 24,
+      "word": "dupe",
+      "pos": "n.",
+      "definition_cn": "受骗者",
+      "definition_cn_raw": "(n.) 受骗者",
+      "definition_en": "a person who is tricked or cheated",
+      "example": "He was completely innocent, an unwilling dupe in the scheme.",
+      "audio": "audio/List12-24-dupe.mp3"
+    },
+    {
+      "index": 25,
+      "word": "downplay",
+      "pos": "v.",
+      "definition_cn": "轻描淡写",
+      "definition_cn_raw": "(v.) 轻描淡写",
+      "definition_en": "to try to make something seem less important than it really is",
+      "example": "The government was accused of downplaying the crisis.",
+      "audio": "audio/List12-25-downplay.mp3"
+    },
+    {
+      "index": 26,
+      "word": "backbone",
+      "pos": "n.",
+      "definition_cn": "支柱",
+      "definition_cn_raw": "(n.) 支柱",
+      "definition_en": "the most important part of a system or organization that gives it strength",
+      "example": "Small businesses are the backbone of the economy.",
+      "audio": "audio/List12-26-backbone.mp3"
+    },
+    {
+      "index": 27,
+      "word": "dormant",
+      "pos": "j.",
+      "definition_cn": "休眠的",
+      "definition_cn_raw": "(j.) 休眠的",
+      "definition_en": "not active or growing now but able to become active or to grow in the future",
+      "example": "The seeds remain dormant until the spring.",
+      "audio": "audio/List12-27-dormant.mp3"
+    },
+    {
+      "index": 28,
+      "word": "hallmark",
+      "pos": "n.",
+      "definition_cn": "特征",
+      "definition_cn_raw": "(n.) 特征",
+      "definition_en": "a feature or quality that is typical of somebody/something",
+      "example": "Police said the attack had all the hallmarks of a terrorist bombing.",
+      "audio": "audio/List12-28-hallmark.mp3"
+    },
+    {
+      "index": 29,
+      "word": "sporadic",
+      "pos": "j.",
+      "definition_cn": "偶尔发生的",
+      "definition_cn_raw": "(j.) 偶尔发生的",
+      "definition_en": "happening only occasionally or at intervals that are not regular",
+      "example": "There has been sporadic fighting in the capital.",
+      "audio": "audio/List12-29-sporadic.mp3"
+    },
+    {
+      "index": 30,
+      "word": "cost-effective",
+      "pos": "j.",
+      "definition_cn": "划算的",
+      "definition_cn_raw": "(j.) 划算的",
+      "definition_en": "giving the best possible profit or benefits in comparison with the money that is spent",
+      "example": "It is not cost-effective to heat the whole building.",
+      "audio": "audio/List12-30-cost-effective.mp3"
+    },
+    {
+      "index": 31,
+      "word": "imperative",
+      "pos": "j.",
+      "definition_cn": "紧急的",
+      "definition_cn_raw": "(j.) 紧急的",
+      "definition_en": "very important and needing immediate attention or action",
+      "example": "It is imperative that we find a solution immediately.",
+      "audio": "audio/List12-31-imperative.mp3"
+    },
+    {
+      "index": 32,
+      "word": "linger",
+      "pos": "v.",
+      "definition_cn": "逗留",
+      "definition_cn_raw": "(v.) 逗留",
+      "definition_en": "to stay somewhere for longer because you do not want to leave",
+      "example": "We lingered over coffee for hours.",
+      "audio": "audio/List12-32-linger.mp3"
+    },
+    {
+      "index": 33,
+      "word": "variant",
+      "pos": "n.",
+      "definition_cn": "变种",
+      "definition_cn_raw": "(n.) 变种",
+      "definition_en": "a thing that is a slightly different form or type of something else",
+      "example": "This is a variant of the original virus.",
+      "audio": "audio/List12-33-variant.mp3"
+    },
+    {
+      "index": 34,
+      "word": "clench",
+      "pos": "v.",
+      "definition_cn": "捏紧",
+      "definition_cn_raw": "(v.) 捏紧",
+      "definition_en": "to press or squeeze tightly together, usually showing anger, determination or pain",
+      "example": "He clenched his fists in anger.",
+      "audio": "audio/List12-34-clench.mp3"
+    },
+    {
+      "index": 35,
+      "word": "empirical",
+      "pos": "j.",
+      "definition_cn": "实证的",
+      "definition_cn_raw": "(j.) 实证的",
+      "definition_en": "based on experiments or experience rather than ideas or theories",
+      "example": "This theory lacks strong empirical evidence.",
+      "audio": "audio/List12-35-empirical.mp3"
+    },
+    {
+      "index": 36,
+      "word": "suffice",
+      "pos": "v.",
+      "definition_cn": "足够",
+      "definition_cn_raw": "(v.) 足够",
+      "definition_en": "to be enough for somebody/something",
+      "example": "One quick look around the room was enough to suffice.",
+      "audio": "audio/List12-36-suffice.mp3"
+    },
+    {
+      "index": 37,
+      "word": "misconception",
+      "pos": "n.",
+      "definition_cn": "错误观念",
+      "definition_cn_raw": "(n.) 错误观念",
+      "definition_en": "a belief or an idea that is not based on correct information, or that is not understood by people",
+      "example": "It is a popular misconception that all politicians are corrupt.",
+      "audio": "audio/List12-37-misconception.mp3"
+    },
+    {
+      "index": 38,
+      "word": "juggle",
+      "pos": "v.",
+      "definition_cn": "尽力同时应付",
+      "definition_cn_raw": "(v.) 尽力同时应付",
+      "definition_en": "to try to deal with two or more important jobs or activities at the same time",
+      "example": "Working mothers have to juggle their time between career and family.",
+      "audio": "audio/List12-38-juggle.mp3"
+    },
+    {
+      "index": 39,
+      "word": "implicate",
+      "pos": "v.",
+      "definition_cn": "牵涉",
+      "definition_cn_raw": "(v.) 牵涉",
+      "definition_en": "to show or suggest that somebody is involved in something bad or criminal",
+      "example": "He was deeply implicated in the scandal.",
+      "audio": "audio/List12-39-implicate.mp3"
+    },
+    {
+      "index": 40,
+      "word": "famine",
+      "pos": "n.",
+      "definition_cn": "饥荒",
+      "definition_cn_raw": "(n.) 饥荒",
+      "definition_en": "a lack of food during a long period of time in a region",
+      "example": "Millions of people faced starvation during the famine.",
+      "audio": "audio/List12-40-famine.mp3"
+    },
+    {
+      "index": 41,
+      "word": "afflict",
+      "pos": "v.",
+      "definition_cn": "使痛苦",
+      "definition_cn_raw": "(v.) 使痛苦",
+      "definition_en": "to affect somebody/something in an unpleasant or harmful way",
+      "example": "Severe drought has afflicted the region.",
+      "audio": "audio/List12-41-afflict.mp3"
+    },
+    {
+      "index": 42,
+      "word": "sheer",
+      "pos": "j.",
+      "definition_cn": "陡峭的",
+      "definition_cn_raw": "(j.) 陡峭的",
+      "definition_en": "steeply falling",
+      "example": "It was a sheer drop to the sea below.",
+      "audio": "audio/List12-42-sheer.mp3"
+    },
+    {
+      "index": 43,
+      "word": "calibrate",
+      "pos": "v.",
+      "definition_cn": "精确测量",
+      "definition_cn_raw": "(v.) 精确测量",
+      "definition_en": "to measure something in an exact and accurate way",
+      "example": "The instruments are carefully calibrated.",
+      "audio": "audio/List12-43-calibrate.mp3"
+    },
+    {
+      "index": 44,
+      "word": "reaffirm",
+      "pos": "v.",
+      "definition_cn": "重申",
+      "definition_cn_raw": "(v.) 重申",
+      "definition_en": "to state clearly that something is still true",
+      "example": "The two leaders reaffirmed their commitment to the peace process.",
+      "audio": "audio/List12-44-reaffirm.mp3"
+    },
+    {
+      "index": 45,
+      "word": "wicked",
+      "pos": "j.",
+      "definition_cn": "邪恶的",
+      "definition_cn_raw": "(j.) 邪恶的",
+      "definition_en": "morally bad",
+      "example": "It was a wicked and cruel thing to do.",
+      "audio": "audio/List12-45-wicked.mp3"
+    },
+    {
+      "index": 46,
+      "word": "plateau",
+      "pos": "n.",
+      "definition_cn": "平原",
+      "definition_cn_raw": "(n.) 平原",
+      "definition_en": "a large flat area of land that is high above sea level",
+      "example": "The city is situated on a high plateau.",
+      "audio": "audio/List12-46-plateau.mp3"
+    },
+    {
+      "index": 47,
+      "word": "drizzle",
+      "pos": "v.",
+      "definition_cn": "下毛毛雨",
+      "definition_cn_raw": "(v.) 下毛毛雨",
+      "definition_en": "to rain in very small, light drops",
+      "example": "It was drizzling outside, so we stayed indoors.",
+      "audio": "audio/List12-47-drizzle.mp3"
+    },
+    {
+      "index": 48,
+      "word": "proponent",
+      "pos": "n.",
+      "definition_cn": "支持者",
+      "definition_cn_raw": "(n.) 支持者",
+      "definition_en": "a person who supports an idea or course of action",
+      "example": "She is a strong proponent of women's rights.",
+      "audio": "audio/List12-48-proponent.mp3"
+    },
+    {
+      "index": 49,
+      "word": "stunt",
+      "pos": "v.",
+      "definition_cn": "阻碍生长",
+      "definition_cn_raw": "(v.) 阻碍生长",
+      "definition_en": "to prevent somebody/something from growing or developing as much as they/it should",
+      "example": "Poor nutrition can stunt a child's growth.",
+      "audio": "audio/List12-49-stunt.mp3"
+    },
+    {
+      "index": 50,
+      "word": "humane",
+      "pos": "j.",
+      "definition_cn": "人道的",
+      "definition_cn_raw": "(j.) 人道的",
+      "definition_en": "showing kindness towards people and animals",
+      "example": "We demand humane treatment of all prisoners.",
+      "audio": "audio/List12-50-humane.mp3"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List22",
+  "words": [
+    {
+      "index": 1,
+      "word": "detrimental",
+      "pos": "j.",
+      "definition_cn": "有害的",
+      "definition_cn_raw": "(j.) 有害的",
+      "definition_en": "harmful",
+      "example": "Smoking is detrimental to your health.",
+      "audio": "audio/List22-01-detrimental.mp3"
+    },
+    {
+      "index": 2,
+      "word": "offense",
+      "pos": "n.",
+      "definition_cn": "违法行为",
+      "definition_cn_raw": "(n.) 违法行为",
+      "definition_en": "an illegal act",
+      "example": "Driving without a license is a serious offense.",
+      "audio": "audio/List22-02-offense.mp3"
+    },
+    {
+      "index": 3,
+      "word": "emulate",
+      "pos": "v.",
+      "definition_cn": "赶超某人",
+      "definition_cn_raw": "(v.) 赶超某人",
+      "definition_en": "to try to do something as well as somebody else because you admire them",
+      "example": "She hopes to emulate her sister's sporting success.",
+      "audio": "audio/List22-03-emulate.mp3"
+    },
+    {
+      "index": 4,
+      "word": "built-in",
+      "pos": "j.",
+      "definition_cn": "内置的",
+      "definition_cn_raw": "(j.) 内置的",
+      "definition_en": "included as part of something and not separate from it",
+      "example": "The software has built-in security features.",
+      "audio": "audio/List22-04-built-in.mp3"
+    },
+    {
+      "index": 5,
+      "word": "rein ... in",
+      "pos": "phr v.",
+      "definition_cn": "严格控制",
+      "definition_cn_raw": "(phr v.) 严格控制",
+      "definition_en": "to start to control somebody/something more strictly",
+      "example": "We need to rein in our spending.",
+      "audio": "audio/List22-05-rein-in.mp3"
+    },
+    {
+      "index": 6,
+      "word": "formidable",
+      "pos": "j.",
+      "definition_cn": "可怕的",
+      "definition_cn_raw": "(j.) 可怕的",
+      "definition_en": "if people, things or situations are formidable, you feel fear and/or respect for them",
+      "example": "He is a formidable opponent in the ring.",
+      "audio": "audio/List22-06-formidable.mp3"
+    },
+    {
+      "index": 7,
+      "word": "outright",
+      "pos": "j.",
+      "definition_cn": "直率的",
+      "definition_cn_raw": "(j.) 直率的",
+      "definition_en": "open and direct",
+      "example": "He was known for his outright honesty.",
+      "audio": "audio/List22-07-outright.mp3"
+    },
+    {
+      "index": 8,
+      "word": "harness",
+      "pos": "v.",
+      "definition_cn": "驾驭",
+      "definition_cn_raw": "(v.) 驾驭",
+      "definition_en": "to control and use the force or strength of something to produce power or to achieve something",
+      "example": "We must harness the energy of the sun.",
+      "audio": "audio/List22-08-harness.mp3"
+    },
+    {
+      "index": 9,
+      "word": "nuance",
+      "pos": "n.",
+      "definition_cn": "细微差异",
+      "definition_cn_raw": "(n.) 细微差异",
+      "definition_en": "a very slight difference in meaning, sound, color or somebody's feelings that is not usually very obvious",
+      "example": "He watched her face intently to catch every nuance of expression.",
+      "audio": "audio/List22-09-nuance.mp3"
+    },
+    {
+      "index": 10,
+      "word": "brew",
+      "pos": "n.",
+      "definition_cn": "混合物",
+      "definition_cn_raw": "(n.) 混合物",
+      "definition_en": "a mixture of different things",
+      "example": "The movie is a potent brew of romance and action.",
+      "audio": "audio/List22-10-brew.mp3"
+    },
+    {
+      "index": 11,
+      "word": "hasten",
+      "pos": "v.",
+      "definition_cn": "加快",
+      "definition_cn_raw": "(v.) 加快",
+      "definition_en": "to make something happen sooner or more quickly",
+      "example": "The treatment was designed to hasten her recovery.",
+      "audio": "audio/List22-11-hasten.mp3"
+    },
+    {
+      "index": 12,
+      "word": "kernel",
+      "pos": "n.",
+      "definition_cn": "核心",
+      "definition_cn_raw": "(n.) 核心",
+      "definition_en": "the central, most important part of an idea or a subject",
+      "example": "There is a kernel of truth in what she says.",
+      "audio": "audio/List22-12-kernel.mp3"
+    },
+    {
+      "index": 13,
+      "word": "manuscript",
+      "pos": "n.",
+      "definition_cn": "手稿",
+      "definition_cn_raw": "(n.) 手稿",
+      "definition_en": "a copy of a book, piece of music, etc. before it has been printed",
+      "example": "I read his unpublished manuscript.",
+      "audio": "audio/List22-13-manuscript.mp3"
+    },
+    {
+      "index": 14,
+      "word": "admittedly",
+      "pos": "a.",
+      "definition_cn": "诚然",
+      "definition_cn_raw": "(a.) 诚然",
+      "definition_en": "used when you are accepting that something is true",
+      "example": "Admittedly, it is a difficult problem.",
+      "audio": "audio/List22-14-admittedly.mp3"
+    },
+    {
+      "index": 15,
+      "word": "mystical",
+      "pos": "j.",
+      "definition_cn": "神秘的",
+      "definition_cn_raw": "(j.) 神秘的",
+      "definition_en": "having spiritual powers or qualities that are difficult to understand or to explain",
+      "example": "They performed a mystical religious ceremony.",
+      "audio": "audio/List22-15-mystical.mp3"
+    },
+    {
+      "index": 16,
+      "word": "opaque",
+      "pos": "j.",
+      "definition_cn": "不透明的",
+      "definition_cn_raw": "(j.) 不透明的",
+      "definition_en": "not clear enough to see through or allow light through",
+      "example": "The windows were opaque with dust.",
+      "audio": "audio/List22-16-opaque.mp3"
+    },
+    {
+      "index": 17,
+      "word": "mindset",
+      "pos": "n.",
+      "definition_cn": "思维模式",
+      "definition_cn_raw": "(n.) 思维模式",
+      "definition_en": "a set of attitudes or fixed ideas that somebody has and that are often difficult to change",
+      "example": "We need to change the corporate mindset.",
+      "audio": "audio/List22-17-mindset.mp3"
+    },
+    {
+      "index": 18,
+      "word": "utter",
+      "pos": "v.",
+      "definition_cn": "发出",
+      "definition_cn_raw": "(v.) 发出",
+      "definition_en": "to make a sound with your voice; to say something",
+      "example": "She didn't utter a single word during the entire meeting.",
+      "audio": "audio/List22-18-utter.mp3"
+    },
+    {
+      "index": 19,
+      "word": "staple",
+      "pos": "j.",
+      "definition_cn": "主要的",
+      "definition_cn_raw": "(j.) 主要的",
+      "definition_en": "forming a basic, large or important part of something",
+      "example": "Rice is the staple crop of the region.",
+      "audio": "audio/List22-19-staple.mp3"
+    },
+    {
+      "index": 20,
+      "word": "forerunner",
+      "pos": "n.",
+      "definition_cn": "前身",
+      "definition_cn_raw": "(n.) 前身",
+      "definition_en": "a person or thing that came before and influenced somebody/something else that is similar",
+      "example": "The machine was a forerunner of the modern computer.",
+      "audio": "audio/List22-20-forerunner.mp3"
+    },
+    {
+      "index": 21,
+      "word": "attached",
+      "pos": "j.",
+      "definition_cn": "非常喜爱的",
+      "definition_cn_raw": "(j.) 非常喜爱的",
+      "definition_en": "full of affection for somebody/something",
+      "example": "I've grown very attached to this old car.",
+      "audio": "audio/List22-21-attached.mp3"
+    },
+    {
+      "index": 22,
+      "word": "barren",
+      "pos": "j.",
+      "definition_cn": "贫瘠的",
+      "definition_cn_raw": "(j.) 贫瘠的",
+      "definition_en": "(of land or soil) not good enough for plants to grow on it",
+      "example": "The landscape is dry and barren.",
+      "audio": "audio/List22-22-barren.mp3"
+    },
+    {
+      "index": 23,
+      "word": "bleak",
+      "pos": "j.",
+      "definition_cn": "黯淡的",
+      "definition_cn_raw": "(j.) 黯淡的",
+      "definition_en": "not giving any reason to have hope or expect anything good",
+      "example": "The future looks bleak for the company.",
+      "audio": "audio/List22-23-bleak.mp3"
+    },
+    {
+      "index": 24,
+      "word": "wage",
+      "pos": "v.",
+      "definition_cn": "开展",
+      "definition_cn_raw": "(v.) 开展",
+      "definition_en": "to begin and continue a war, a battle, etc.",
+      "example": "The government waged a long campaign against poverty.",
+      "audio": "audio/List22-24-wage.mp3"
+    },
+    {
+      "index": 25,
+      "word": "ailment",
+      "pos": "n.",
+      "definition_cn": "轻病",
+      "definition_cn_raw": "(n.) 轻病",
+      "definition_en": "an illness that is not very serious",
+      "example": "I got a prescription for my minor ailment.",
+      "audio": "audio/List22-25-ailment.mp3"
+    },
+    {
+      "index": 26,
+      "word": "intentional",
+      "pos": "j.",
+      "definition_cn": "有意的",
+      "definition_cn_raw": "(j.) 有意的",
+      "definition_en": "done deliberately",
+      "example": "I'm sorry if I hurt you; it wasn't intentional.",
+      "audio": "audio/List22-26-intentional.mp3"
+    },
+    {
+      "index": 27,
+      "word": "detain",
+      "pos": "v.",
+      "definition_cn": "拘留",
+      "definition_cn_raw": "(v.) 拘留",
+      "definition_en": "to keep somebody in an official place, such as a police station, a prison or a hospital, and prevent them from leaving",
+      "example": "One man has been detained for questioning.",
+      "audio": "audio/List22-27-detain.mp3"
+    },
+    {
+      "index": 28,
+      "word": "coarse",
+      "pos": "j.",
+      "definition_cn": "颗粒大的",
+      "definition_cn_raw": "(j.) 颗粒大的",
+      "definition_en": "consisting of relatively large pieces",
+      "example": "The beach was made of coarse sand.",
+      "audio": "audio/List22-28-coarse.mp3"
+    },
+    {
+      "index": 29,
+      "word": "incidentally",
+      "pos": "a.",
+      "definition_cn": "顺便说一句",
+      "definition_cn_raw": "(a.) 顺便说一句",
+      "definition_en": "used to introduce a new topic, or some extra information",
+      "example": "Incidentally, have you seen the new movie yet?",
+      "audio": "audio/List22-29-incidentally.mp3"
+    },
+    {
+      "index": 30,
+      "word": "in view of",
+      "pos": "i.",
+      "definition_cn": "考虑到",
+      "definition_cn_raw": "(i.) 考虑到",
+      "definition_en": "considering something",
+      "example": "In view of the weather, we will cancel the picnic.",
+      "audio": "audio/List22-30-in-view-of.mp3"
+    },
+    {
+      "index": 31,
+      "word": "terms",
+      "pos": "n.",
+      "definition_cn": "条件",
+      "definition_cn_raw": "(n.) 条件",
+      "definition_en": "the conditions that people offer, demand or accept when they make an agreement, an arrangement or a contract",
+      "example": "I agreed to their terms.",
+      "audio": "audio/List22-31-terms.mp3"
+    },
+    {
+      "index": 32,
+      "word": "groan",
+      "pos": "v.",
+      "definition_cn": "呻吟",
+      "definition_cn_raw": "(v.) 呻吟",
+      "definition_en": "to make a long deep sound because you are annoyed, upset or in pain",
+      "example": "He groaned in pain.",
+      "audio": "audio/List22-32-groan.mp3"
+    },
+    {
+      "index": 33,
+      "word": "compact",
+      "pos": "j.",
+      "definition_cn": "简洁的",
+      "definition_cn_raw": "(j.) 简洁的",
+      "definition_en": "using or filling only a small amount of space",
+      "example": "He bought a compact camera for his travels.",
+      "audio": "audio/List22-33-compact.mp3"
+    },
+    {
+      "index": 34,
+      "word": "exemplify",
+      "pos": "v.",
+      "definition_cn": "举出例子",
+      "definition_cn_raw": "(v.) 举出例子",
+      "definition_en": "to give an example in order to make something clearer",
+      "example": "The concept was exemplified by a simple experiment.",
+      "audio": "audio/List22-34-exemplify.mp3"
+    },
+    {
+      "index": 35,
+      "word": "fare",
+      "pos": "n.",
+      "definition_cn": "食物",
+      "definition_cn_raw": "(n.) 食物",
+      "definition_en": "a range of food of a particular type",
+      "example": "The restaurant offers traditional Italian fare.",
+      "audio": "audio/List22-35-fare.mp3"
+    },
+    {
+      "index": 36,
+      "word": "bully",
+      "pos": "v.",
+      "definition_cn": "霸凌",
+      "definition_cn_raw": "(v.) 霸凌",
+      "definition_en": "to use your strength or power to frighten or hurt a weaker person",
+      "example": "He bullied her into giving him the money.",
+      "audio": "audio/List22-36-bully.mp3"
+    },
+    {
+      "index": 37,
+      "word": "stun",
+      "pos": "v.",
+      "definition_cn": "使震惊",
+      "definition_cn_raw": "(v.) 使震惊",
+      "definition_en": "to surprise or shock somebody so much that they cannot think clearly or speak",
+      "example": "The news of his sudden death completely stunned everyone.",
+      "audio": "audio/List22-37-stun.mp3"
+    },
+    {
+      "index": 38,
+      "word": "ripple",
+      "pos": "n.",
+      "definition_cn": "涟漪",
+      "definition_cn_raw": "(n.) 涟漪",
+      "definition_en": "a small wave on the surface of a liquid, especially water in a lake, etc.",
+      "example": "The stone hit the water, causing ripples to spread.",
+      "audio": "audio/List22-38-ripple.mp3"
+    },
+    {
+      "index": 39,
+      "word": "patrol",
+      "pos": "v.",
+      "definition_cn": "巡逻",
+      "definition_cn_raw": "(v.) 巡逻",
+      "definition_en": "to go around an area or a building at regular times to check that it is safe",
+      "example": "Guards patrol the perimeter of the estate.",
+      "audio": "audio/List22-39-patrol.mp3"
+    },
+    {
+      "index": 40,
+      "word": "solitude",
+      "pos": "n.",
+      "definition_cn": "独处",
+      "definition_cn_raw": "(n.) 独处",
+      "definition_en": "the state of being alone, especially when you find this pleasant",
+      "example": "She enjoyed the peace and solitude of the mountains.",
+      "audio": "audio/List22-40-solitude.mp3"
+    },
+    {
+      "index": 41,
+      "word": "downright",
+      "pos": "j.",
+      "definition_cn": "彻底的",
+      "definition_cn_raw": "(j.) 彻底的",
+      "definition_en": "used as a way of emphasizing something negative or unpleasant",
+      "example": "It's not just stupid—it's downright dangerous.",
+      "audio": "audio/List22-41-downright.mp3"
+    },
+    {
+      "index": 42,
+      "word": "or so",
+      "pos": "i.",
+      "definition_cn": "左右",
+      "definition_cn_raw": "(i.) 左右",
+      "definition_en": "about; approximately",
+      "example": "I'll be back in an hour or so.",
+      "audio": "audio/List22-42-or-so.mp3"
+    },
+    {
+      "index": 43,
+      "word": "abbreviate",
+      "pos": "v.",
+      "definition_cn": "缩写",
+      "definition_cn_raw": "(v.) 缩写",
+      "definition_en": "to make a word, phrase or name shorter by leaving out letters",
+      "example": "The name of the organization is abbreviated to WHO.",
+      "audio": "audio/List22-43-abbreviate.mp3"
+    },
+    {
+      "index": 44,
+      "word": "brace",
+      "pos": "v.",
+      "definition_cn": "做准备",
+      "definition_cn_raw": "(v.) 做准备",
+      "definition_en": "to prepare yourself or somebody for something difficult or unpleasant",
+      "example": "They are bracing themselves for a long legal battle.",
+      "audio": "audio/List22-44-brace.mp3"
+    },
+    {
+      "index": 45,
+      "word": "enlightened",
+      "pos": "j.",
+      "definition_cn": "开明的",
+      "definition_cn_raw": "(j.) 开明的",
+      "definition_en": "having or showing an understanding of people's needs",
+      "example": "The company has an enlightened approach to staff training.",
+      "audio": "audio/List22-45-enlightened.mp3"
+    },
+    {
+      "index": 46,
+      "word": "clamp",
+      "pos": "n.",
+      "definition_cn": "夹钳",
+      "definition_cn_raw": "(n.) 夹钳",
+      "definition_en": "a tool for holding things tightly together",
+      "example": "Use a clamp to hold the wood in place while the glue dries.",
+      "audio": "audio/List22-46-clamp.mp3"
+    },
+    {
+      "index": 47,
+      "word": "profuse",
+      "pos": "j.",
+      "definition_cn": "大量的",
+      "definition_cn_raw": "(j.) 大量的",
+      "definition_en": "produced in large amounts",
+      "example": "He offered profuse apologies for being late.",
+      "audio": "audio/List22-47-profuse.mp3"
+    },
+    {
+      "index": 48,
+      "word": "safeguard",
+      "pos": "v.",
+      "definition_cn": "保护",
+      "definition_cn_raw": "(v.) 保护",
+      "definition_en": "to protect something/somebody from loss, harm or damage",
+      "example": "We must safeguard the environment for future generations.",
+      "audio": "audio/List22-48-safeguard.mp3"
+    },
+    {
+      "index": 49,
+      "word": "vet",
+      "pos": "v.",
+      "definition_cn": "审查",
+      "definition_cn_raw": "(v.) 审查",
+      "definition_en": "to find out about a person's past life and career in order to decide if they are suitable for a particular job",
+      "example": "All candidates are carefully vetted before they are hired.",
+      "audio": "audio/List22-49-vet.mp3"
+    },
+    {
+      "index": 50,
+      "word": "ferment",
+      "pos": "v.",
+      "definition_cn": "发酵",
+      "definition_cn_raw": "(v.) 发酵",
+      "definition_en": "to experience a chemical change because of the action of yeast or bacteria",
+      "example": "The fruit juice is left to ferment.",
+      "audio": "audio/List22-50-ferment.mp3"
+    }
+  ]
+}

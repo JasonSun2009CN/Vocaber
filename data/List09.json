@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List09",
+  "words": [
+    {
+      "index": 1,
+      "word": "courtesy",
+      "pos": "n.",
+      "definition_cn": "礼貌",
+      "definition_cn_raw": "(n.) 礼貌",
+      "definition_en": "polite behavior that shows respect for other people",
+      "example": "He didn't even have the courtesy to call and say he couldn't come.",
+      "audio": "audio/List09-01-courtesy.mp3"
+    },
+    {
+      "index": 2,
+      "word": "secrete",
+      "pos": "v.",
+      "definition_cn": "分泌",
+      "definition_cn_raw": "(v.) 分泌",
+      "definition_en": "to produce a liquid substance",
+      "example": "The glands secrete a thick, sticky liquid.",
+      "audio": "audio/List09-02-secrete.mp3"
+    },
+    {
+      "index": 3,
+      "word": "rogue",
+      "pos": "j.",
+      "definition_cn": "行为失常的",
+      "definition_cn_raw": "(j.) 行为失常的",
+      "definition_en": "behaving in a different way from other similar people or things, often causing damage",
+      "example": "A rogue elephant attacked the village.",
+      "audio": "audio/List09-03-rogue.mp3"
+    },
+    {
+      "index": 4,
+      "word": "nostalgia",
+      "pos": "n.",
+      "definition_cn": "怀旧",
+      "definition_cn_raw": "(n.) 怀旧",
+      "definition_en": "a feeling of sadness mixed with pleasure and affection when you think of happy times in the past",
+      "example": "She felt a sudden wave of nostalgia for her childhood.",
+      "audio": "audio/List09-04-nostalgia.mp3"
+    },
+    {
+      "index": 5,
+      "word": "articulate",
+      "pos": "v.",
+      "definition_cn": "清晰表达",
+      "definition_cn_raw": "(v.) 清晰表达",
+      "definition_en": "to express or explain your thoughts or feelings clearly in words",
+      "example": "She struggled to articulate her feelings.",
+      "audio": "audio/List09-05-articulate.mp3"
+    },
+    {
+      "index": 6,
+      "word": "noteworthy",
+      "pos": "j.",
+      "definition_cn": "值得注意的",
+      "definition_cn_raw": "(j.) 值得注意的",
+      "definition_en": "deserving to be noticed or to receive attention because it is unusual, important or interesting",
+      "example": "It is noteworthy that only 15% of the applicants were women.",
+      "audio": "audio/List09-06-noteworthy.mp3"
+    },
+    {
+      "index": 7,
+      "word": "rudimentary",
+      "pos": "j.",
+      "definition_cn": "简陋的",
+      "definition_cn_raw": "(j.) 简陋的",
+      "definition_en": "not highly or fully developed",
+      "example": "They built a rudimentary shelter out of branches.",
+      "audio": "audio/List09-07-rudimentary.mp3"
+    },
+    {
+      "index": 8,
+      "word": "perpetrate",
+      "pos": "v.",
+      "definition_cn": "犯下",
+      "definition_cn_raw": "(v.) 犯下",
+      "definition_en": "to commit a crime or do something wrong or evil",
+      "example": "Violence was perpetrated against innocent civilians.",
+      "audio": "audio/List09-08-perpetrate.mp3"
+    },
+    {
+      "index": 9,
+      "word": "groove",
+      "pos": "n.",
+      "definition_cn": "音乐节奏",
+      "definition_cn_raw": "(n.) 音乐节奏",
+      "definition_en": "a steady and exciting rhythm in music",
+      "example": "The band finally found its groove.",
+      "audio": "audio/List09-09-groove.mp3"
+    },
+    {
+      "index": 10,
+      "word": "partisan",
+      "pos": "j.",
+      "definition_cn": "盲从的",
+      "definition_cn_raw": "(j.) 盲从的",
+      "definition_en": "showing too much support for one person, group or idea, especially without considering it carefully",
+      "example": "The audience was very partisan.",
+      "audio": "audio/List09-10-partisan.mp3"
+    },
+    {
+      "index": 11,
+      "word": "say",
+      "pos": "n.",
+      "definition_cn": "发言权",
+      "definition_cn_raw": "(n.) 发言权",
+      "definition_en": "the right to influence something by giving your opinion before a decision is made",
+      "example": "The workers had no say in how the factory was run.",
+      "audio": "audio/List09-11-say.mp3"
+    },
+    {
+      "index": 12,
+      "word": "desolate",
+      "pos": "j.",
+      "definition_cn": "荒凉的",
+      "definition_cn_raw": "(j.) 荒凉的",
+      "definition_en": "empty and without people, making you feel sad or frightened",
+      "example": "They drove through a desolate landscape.",
+      "audio": "audio/List09-12-desolate.mp3"
+    },
+    {
+      "index": 13,
+      "word": "bolster",
+      "pos": "v.",
+      "definition_cn": "加强",
+      "definition_cn_raw": "(v.) 加强",
+      "definition_en": "to improve something or make it stronger",
+      "example": "Falling interest rates may help to bolster up the economy.",
+      "audio": "audio/List09-13-bolster.mp3"
+    },
+    {
+      "index": 14,
+      "word": "etch",
+      "pos": "v.",
+      "definition_cn": "蚀刻",
+      "definition_cn_raw": "(v.) 蚀刻",
+      "definition_en": "to cut lines into a piece of glass, metal, etc. in order to make words or a picture",
+      "example": "Her name was etched on the glass.",
+      "audio": "audio/List09-14-etch.mp3"
+    },
+    {
+      "index": 15,
+      "word": "haul",
+      "pos": "v.",
+      "definition_cn": "拖拽",
+      "definition_cn_raw": "(v.) 拖拽",
+      "definition_en": "to pull something/somebody with a lot of effort",
+      "example": "They hauled the boat up onto the beach.",
+      "audio": "audio/List09-15-haul.mp3"
+    },
+    {
+      "index": 16,
+      "word": "duplicate",
+      "pos": "v.",
+      "definition_cn": "复制",
+      "definition_cn_raw": "(v.) 复制",
+      "definition_en": "to make an exact copy of something",
+      "example": "The document was duplicated and distributed to the staff.",
+      "audio": "audio/List09-16-duplicate.mp3"
+    },
+    {
+      "index": 17,
+      "word": "unravel",
+      "pos": "v.",
+      "definition_cn": "解开",
+      "definition_cn_raw": "(v.) 解开",
+      "definition_en": "if you unravel threads that are twisted, woven or knit, or if they unravel, they become separated",
+      "example": "I unraveled the tangled yarn.",
+      "audio": "audio/List09-17-unravel.mp3"
+    },
+    {
+      "index": 18,
+      "word": "verge on",
+      "pos": "phr v.",
+      "definition_cn": "极为接近",
+      "definition_cn_raw": "(phr v.) 极为接近",
+      "definition_en": "to be very close to an extreme state or condition",
+      "example": "His behavior was verging on the ridiculous.",
+      "audio": "audio/List09-18-verge-on.mp3"
+    },
+    {
+      "index": 19,
+      "word": "debut",
+      "pos": "n.",
+      "definition_cn": "首次亮相",
+      "definition_cn_raw": "(n.) 首次亮相",
+      "definition_en": "the first public appearance of a performer or sports player",
+      "example": "He made his major league debut as a pitcher.",
+      "audio": "audio/List09-19-debut.mp3"
+    },
+    {
+      "index": 20,
+      "word": "setback",
+      "pos": "n.",
+      "definition_cn": "挫折",
+      "definition_cn_raw": "(n.) 挫折",
+      "definition_en": "a difficulty or problem that delays or prevents something, or makes a situation worse",
+      "example": "The team suffered a major setback when their captain was injured.",
+      "audio": "audio/List09-20-setback.mp3"
+    },
+    {
+      "index": 21,
+      "word": "pristine",
+      "pos": "j.",
+      "definition_cn": "崭新的",
+      "definition_cn_raw": "(j.) 崭新的",
+      "definition_en": "fresh and clean, as if new",
+      "example": "The car is in pristine condition.",
+      "audio": "audio/List09-21-pristine.mp3"
+    },
+    {
+      "index": 22,
+      "word": "eclipse",
+      "pos": "n.",
+      "definition_cn": "日蚀或月食",
+      "definition_cn_raw": "(n.) 日蚀或月食",
+      "definition_en": "an occasion when the sun or moon cannot be seen",
+      "example": "We stayed up late to watch the lunar eclipse.",
+      "audio": "audio/List09-22-eclipse.mp3"
+    },
+    {
+      "index": 23,
+      "word": "underscore",
+      "pos": "v.",
+      "definition_cn": "强调",
+      "definition_cn_raw": "(v.) 强调",
+      "definition_en": "to emphasize or show that something is important or true",
+      "example": "His speech underscored the need for better education.",
+      "audio": "audio/List09-23-underscore.mp3"
+    },
+    {
+      "index": 24,
+      "word": "enact",
+      "pos": "v.",
+      "definition_cn": "演绎",
+      "definition_cn_raw": "(v.) 演绎",
+      "definition_en": "to perform a play or act a part in a play",
+      "example": "The story is beautifully enacted by the cast.",
+      "audio": "audio/List09-24-enact.mp3"
+    },
+    {
+      "index": 25,
+      "word": "make-up",
+      "pos": "n.",
+      "definition_cn": "构成",
+      "definition_cn_raw": "(n.) 构成",
+      "definition_en": "the different things, people, etc. that combine to form something",
+      "example": "We studied the genetic make-up of the virus.",
+      "audio": "audio/List09-25-make-up.mp3"
+    },
+    {
+      "index": 26,
+      "word": "distress",
+      "pos": "n.",
+      "definition_cn": "危难",
+      "definition_cn_raw": "(n.) 危难",
+      "definition_en": "suffering and problems caused by a lack of money, food, etc.",
+      "example": "The charity aims to relieve poverty and severe distress.",
+      "audio": "audio/List09-26-distress.mp3"
+    },
+    {
+      "index": 27,
+      "word": "hereditary",
+      "pos": "j.",
+      "definition_cn": "世袭的",
+      "definition_cn_raw": "(j.) 世袭的",
+      "definition_en": "given to a child by its parents before it is born",
+      "example": "The disease is hereditary.",
+      "audio": "audio/List09-27-hereditary.mp3"
+    },
+    {
+      "index": 28,
+      "word": "persecute",
+      "pos": "v.",
+      "definition_cn": "迫害",
+      "definition_cn_raw": "(v.) 迫害",
+      "definition_en": "to treat somebody in a cruel and unfair way, especially because of their race, religion or political beliefs",
+      "example": "Throughout history, people have been persecuted for their religious beliefs.",
+      "audio": "audio/List09-28-persecute.mp3"
+    },
+    {
+      "index": 29,
+      "word": "defer",
+      "pos": "v.",
+      "definition_cn": "推迟",
+      "definition_cn_raw": "(v.) 推迟",
+      "definition_en": "to delay something until a later time",
+      "example": "The department deferred the decision for six months.",
+      "audio": "audio/List09-29-defer.mp3"
+    },
+    {
+      "index": 30,
+      "word": "directive",
+      "pos": "n.",
+      "definition_cn": "指示",
+      "definition_cn_raw": "(n.) 指示",
+      "definition_en": "an official instruction",
+      "example": "The EU has issued a new directive on pollution.",
+      "audio": "audio/List09-30-directive.mp3"
+    },
+    {
+      "index": 31,
+      "word": "distillation",
+      "pos": "n.",
+      "definition_cn": "蒸馏",
+      "definition_cn_raw": "(n.) 蒸馏",
+      "definition_en": "the process of making a liquid pure by heating it until it becomes a gas, then cooling it and collecting the drops of liquid that form",
+      "example": "The essential oils are extracted by distillation.",
+      "audio": "audio/List09-31-distillation.mp3"
+    },
+    {
+      "index": 32,
+      "word": "pre-existing",
+      "pos": "j.",
+      "definition_cn": "先前存在的",
+      "definition_cn_raw": "(j.) 先前存在的",
+      "definition_en": "existing before something else or before the present time",
+      "example": "The insurance policy does not cover pre-existing medical conditions.",
+      "audio": "audio/List09-32-pre-existing.mp3"
+    },
+    {
+      "index": 33,
+      "word": "sensation",
+      "pos": "n.",
+      "definition_cn": "感觉",
+      "definition_cn_raw": "(n.) 感觉",
+      "definition_en": "a feeling that you get when something affects your body",
+      "example": "I had a tingling sensation in my fingers.",
+      "audio": "audio/List09-33-sensation.mp3"
+    },
+    {
+      "index": 34,
+      "word": "bestow",
+      "pos": "v.",
+      "definition_cn": "给予",
+      "definition_cn_raw": "(v.) 给予",
+      "definition_en": "to give something to somebody, especially to show respect",
+      "example": "The university bestowed an honorary degree upon him.",
+      "audio": "audio/List09-34-bestow.mp3"
+    },
+    {
+      "index": 35,
+      "word": "abound",
+      "pos": "v.",
+      "definition_cn": "大量存在",
+      "definition_cn_raw": "(v.) 大量存在",
+      "definition_en": "to exist in great numbers or quantities",
+      "example": "Rumors abound about his sudden resignation.",
+      "audio": "audio/List09-35-abound.mp3"
+    },
+    {
+      "index": 36,
+      "word": "ramp ... up",
+      "pos": "phr v.",
+      "definition_cn": "使数量增加",
+      "definition_cn_raw": "(phr v.) 使数量增加",
+      "definition_en": "to make something increase in amount",
+      "example": "The company quickly ramped up production to meet demand.",
+      "audio": "audio/List09-36-ramp-up.mp3"
+    },
+    {
+      "index": 37,
+      "word": "gross",
+      "pos": "j.",
+      "definition_cn": "严重的",
+      "definition_cn_raw": "(j.) 严重的",
+      "definition_en": "very obvious and unacceptable",
+      "example": "It was a gross violation of human rights.",
+      "audio": "audio/List09-37-gross.mp3"
+    },
+    {
+      "index": 38,
+      "word": "protagonist",
+      "pos": "n.",
+      "definition_cn": "倡导者",
+      "definition_cn_raw": "(n.) 倡导者",
+      "definition_en": "an active supporter of a policy or movement",
+      "example": "He was a leading protagonist of the new law.",
+      "audio": "audio/List09-38-protagonist.mp3"
+    },
+    {
+      "index": 39,
+      "word": "node",
+      "pos": "n.",
+      "definition_cn": "根或枝上的节",
+      "definition_cn_raw": "(n.) 根或枝上的节",
+      "definition_en": "the part of a plant stem from which one or more leaves grow",
+      "example": "Leaves grow from the nodes on the stem.",
+      "audio": "audio/List09-39-node.mp3"
+    },
+    {
+      "index": 40,
+      "word": "heir",
+      "pos": "n.",
+      "definition_cn": "继承人",
+      "definition_cn_raw": "(n.) 继承人",
+      "definition_en": "a person who has the legal right to receive somebody's property, money or title when that person dies",
+      "example": "He is the heir to a large fortune.",
+      "audio": "audio/List09-40-heir.mp3"
+    },
+    {
+      "index": 41,
+      "word": "tycoon",
+      "pos": "n.",
+      "definition_cn": "大亨",
+      "definition_cn_raw": "(n.) 大亨",
+      "definition_en": "a person who is successful in business or industry and has become rich and powerful",
+      "example": "He is a wealthy property tycoon.",
+      "audio": "audio/List09-41-tycoon.mp3"
+    },
+    {
+      "index": 42,
+      "word": "ingenious",
+      "pos": "j.",
+      "definition_cn": "别出心裁的",
+      "definition_cn_raw": "(j.) 别出心裁的",
+      "definition_en": "very suitable for a particular purpose and resulting from clever new ideas",
+      "example": "She came up with an ingenious solution to the problem.",
+      "audio": "audio/List09-42-ingenious.mp3"
+    },
+    {
+      "index": 43,
+      "word": "duo",
+      "pos": "n.",
+      "definition_cn": "一对表演者",
+      "definition_cn_raw": "(n.) 一对表演者",
+      "definition_en": "two people who perform together or are often seen or thought of together",
+      "example": "They were a famous comedy duo in the 1990s.",
+      "audio": "audio/List09-43-duo.mp3"
+    },
+    {
+      "index": 44,
+      "word": "lodge",
+      "pos": "v.",
+      "definition_cn": "卡住",
+      "definition_cn_raw": "(v.) 卡住",
+      "definition_en": "to become fixed or stuck somewhere",
+      "example": "The bullet lodged in his shoulder.",
+      "audio": "audio/List09-44-lodge.mp3"
+    },
+    {
+      "index": 45,
+      "word": "establish",
+      "pos": "v.",
+      "definition_cn": "证实",
+      "definition_cn_raw": "(v.) 证实",
+      "definition_en": "to discover or prove the facts of a situation",
+      "example": "The police have not yet established the cause of the fire.",
+      "audio": "audio/List09-45-establish.mp3"
+    },
+    {
+      "index": 46,
+      "word": "terms",
+      "pos": "n.",
+      "definition_cn": "措辞",
+      "definition_cn_raw": "(n.) 措辞",
+      "definition_en": "the words used to express something",
+      "example": "He described the movie in glowing terms.",
+      "audio": "audio/List09-46-terms.mp3"
+    },
+    {
+      "index": 47,
+      "word": "literate",
+      "pos": "j.",
+      "definition_cn": "有读写能力的",
+      "definition_cn_raw": "(j.) 有读写能力的",
+      "definition_en": "able to read and write",
+      "example": "A surprisingly large percentage of the population is not fully literate.",
+      "audio": "audio/List09-47-literate.mp3"
+    },
+    {
+      "index": 48,
+      "word": "evoke",
+      "pos": "v.",
+      "definition_cn": "唤起",
+      "definition_cn_raw": "(v.) 唤起",
+      "definition_en": "to bring a feeling, a memory or an image into your mind",
+      "example": "The music evoked memories of her youth.",
+      "audio": "audio/List09-48-evoke.mp3"
+    },
+    {
+      "index": 49,
+      "word": "banquet",
+      "pos": "n.",
+      "definition_cn": "盛宴",
+      "definition_cn_raw": "(n.) 盛宴",
+      "definition_en": "a formal meal for a large number of people, usually for a special occasion",
+      "example": "The king hosted a lavish banquet in the grand hall.",
+      "audio": "audio/List09-49-banquet.mp3"
+    },
+    {
+      "index": 50,
+      "word": "transcribe",
+      "pos": "v.",
+      "definition_cn": "转录",
+      "definition_cn_raw": "(v.) 转录",
+      "definition_en": "to record thoughts, speech or data in a written form, or in a different written form from the original",
+      "example": "He asked his assistant to transcribe the interview notes.",
+      "audio": "audio/List09-50-transcribe.mp3"
+    }
+  ]
+}

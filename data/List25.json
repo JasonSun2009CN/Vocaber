@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List25",
+  "words": [
+    {
+      "index": 1,
+      "word": "in the vicinity",
+      "pos": "i.",
+      "definition_cn": "附近",
+      "definition_cn_raw": "(i.) 附近",
+      "definition_en": "in the area around a particular place",
+      "example": "There are several hotels in the vicinity of the station.",
+      "audio": "audio/List25-01-in-the-vicinity.mp3"
+    },
+    {
+      "index": 2,
+      "word": "neural",
+      "pos": "j.",
+      "definition_cn": "神经系统的",
+      "definition_cn_raw": "(j.) 神经系统的",
+      "definition_en": "connected with a nerve or the nervous system",
+      "example": "They are studying the neural pathways of the brain.",
+      "audio": "audio/List25-02-neural.mp3"
+    },
+    {
+      "index": 3,
+      "word": "dash",
+      "pos": "n.",
+      "definition_cn": "少许",
+      "definition_cn_raw": "(n.) 少许",
+      "definition_en": "a small amount of something that is added to something else",
+      "example": "Add a dash of lemon juice to the soup.",
+      "audio": "audio/List25-03-dash.mp3"
+    },
+    {
+      "index": 4,
+      "word": "amend",
+      "pos": "v.",
+      "definition_cn": "修订",
+      "definition_cn_raw": "(v.) 修订",
+      "definition_en": "to change a law, document, or statement slightly to correct or improve it",
+      "example": "He asked to see the amended version.",
+      "audio": "audio/List25-04-amend.mp3"
+    },
+    {
+      "index": 5,
+      "word": "default",
+      "pos": "j.",
+      "definition_cn": "默认的",
+      "definition_cn_raw": "(j.) 默认的",
+      "definition_en": "happening or appearing automatically unless you change it",
+      "example": "The default color of the text is black.",
+      "audio": "audio/List25-05-default.mp3"
+    },
+    {
+      "index": 6,
+      "word": "handicap",
+      "pos": "n.",
+      "definition_cn": "阻碍",
+      "definition_cn_raw": "(n.) 阻碍",
+      "definition_en": "something that makes it difficult for somebody to do something",
+      "example": "Lack of funding has been a major handicap to the project.",
+      "audio": "audio/List25-06-handicap.mp3"
+    },
+    {
+      "index": 7,
+      "word": "mesh",
+      "pos": "v.",
+      "definition_cn": "使吻合",
+      "definition_cn_raw": "(v.) 使吻合",
+      "definition_en": "to fit together or match closely, especially in a way that works well",
+      "example": "Our plans don't really mesh with theirs.",
+      "audio": "audio/List25-07-mesh.mp3"
+    },
+    {
+      "index": 8,
+      "word": "discriminate",
+      "pos": "v.",
+      "definition_cn": "辨别",
+      "definition_cn_raw": "(v.) 辨别",
+      "definition_en": "to recognize that there is a difference between people or things",
+      "example": "Newborn babies can discriminate between different voices.",
+      "audio": "audio/List25-08-discriminate.mp3"
+    },
+    {
+      "index": 9,
+      "word": "auxiliary",
+      "pos": "j.",
+      "definition_cn": "辅助的",
+      "definition_cn_raw": "(j.) 辅助的",
+      "definition_en": "providing help or support to the main group of workers",
+      "example": "The hospital relies on auxiliary nursing staff.",
+      "audio": "audio/List25-09-auxiliary.mp3"
+    },
+    {
+      "index": 10,
+      "word": "hinder",
+      "pos": "v.",
+      "definition_cn": "妨碍",
+      "definition_cn_raw": "(v.) 妨碍",
+      "definition_en": "to make it difficult for somebody to do something or for something to happen",
+      "example": "A severe injury hindered his progress.",
+      "audio": "audio/List25-10-hinder.mp3"
+    },
+    {
+      "index": 11,
+      "word": "confide",
+      "pos": "v.",
+      "definition_cn": "吐露",
+      "definition_cn_raw": "(v.) 吐露",
+      "definition_en": "to tell somebody secrets and personal information that you do not want other people to know",
+      "example": "She confided all her secrets to her best friend.",
+      "audio": "audio/List25-11-confide.mp3"
+    },
+    {
+      "index": 12,
+      "word": "derivative",
+      "pos": "n.",
+      "definition_cn": "衍生品",
+      "definition_cn_raw": "(n.) 衍生品",
+      "definition_en": "a word or thing that has been developed or produced from another word or thing",
+      "example": "A financial derivative is based on the value of another asset.",
+      "audio": "audio/List25-12-derivative.mp3"
+    },
+    {
+      "index": 13,
+      "word": "premiere",
+      "pos": "n.",
+      "definition_cn": "首映",
+      "definition_cn_raw": "(n.) 首映",
+      "definition_en": "the first public performance of a film or play",
+      "example": "The movie will have its world premiere in New York.",
+      "audio": "audio/List25-13-premiere.mp3"
+    },
+    {
+      "index": 14,
+      "word": "on the verge of",
+      "pos": "i.",
+      "definition_cn": "在某事即将发生之际",
+      "definition_cn_raw": "(i.) 在某事即将发生之际",
+      "definition_en": "very near to the moment when somebody does something or something happens",
+      "example": "He was on the verge of tears.",
+      "audio": "audio/List25-14-on-the-verge-of.mp3"
+    },
+    {
+      "index": 15,
+      "word": "disregard",
+      "pos": "v.",
+      "definition_cn": "忽视",
+      "definition_cn_raw": "(v.) 忽视",
+      "definition_en": "to not consider something; to treat something as unimportant",
+      "example": "The board completely disregarded my recommendations.",
+      "audio": "audio/List25-15-disregard.mp3"
+    },
+    {
+      "index": 16,
+      "word": "fend off",
+      "pos": "phr v.",
+      "definition_cn": "抵挡",
+      "definition_cn_raw": "(phr v.) 抵挡",
+      "definition_en": "to protect yourself from something, especially by avoiding them",
+      "example": "The company successfully fended off a hostile takeover bid.",
+      "audio": "audio/List25-16-fend-off.mp3"
+    },
+    {
+      "index": 17,
+      "word": "herald",
+      "pos": "v.",
+      "definition_cn": "预示某物来临",
+      "definition_cn_raw": "(v.) 预示某物来临",
+      "definition_en": "to be a sign that something is going to happen",
+      "example": "The first signs of spring heralded warmer days.",
+      "audio": "audio/List25-17-herald.mp3"
+    },
+    {
+      "index": 18,
+      "word": "lofty",
+      "pos": "j.",
+      "definition_cn": "高耸的",
+      "definition_cn_raw": "(j.) 高耸的",
+      "definition_en": "very high and impressive",
+      "example": "We admired the lofty peaks of the mountains.",
+      "audio": "audio/List25-18-lofty.mp3"
+    },
+    {
+      "index": 19,
+      "word": "entrust",
+      "pos": "v.",
+      "definition_cn": "委托",
+      "definition_cn_raw": "(v.) 委托",
+      "definition_en": "to make somebody responsible for doing something or taking care of somebody",
+      "example": "He entrusted his money to his lawyer.",
+      "audio": "audio/List25-19-entrust.mp3"
+    },
+    {
+      "index": 20,
+      "word": "subdue",
+      "pos": "v.",
+      "definition_cn": "制服",
+      "definition_cn_raw": "(v.) 制服",
+      "definition_en": "to bring somebody/something under control, especially by using force",
+      "example": "The police managed to subdue the angry crowd.",
+      "audio": "audio/List25-20-subdue.mp3"
+    },
+    {
+      "index": 21,
+      "word": "juncture",
+      "pos": "n.",
+      "definition_cn": "重要关头",
+      "definition_cn_raw": "(n.) 重要关头",
+      "definition_en": "a particular point or stage in an activity or a series of events",
+      "example": "At this juncture, it is impossible to say whether she will recover.",
+      "audio": "audio/List25-21-juncture.mp3"
+    },
+    {
+      "index": 22,
+      "word": "mount",
+      "pos": "v.",
+      "definition_cn": "开展",
+      "definition_cn_raw": "(v.) 开展",
+      "definition_en": "to organize and begin something",
+      "example": "They mounted a campaign against the proposal.",
+      "audio": "audio/List25-22-mount.mp3"
+    },
+    {
+      "index": 23,
+      "word": "cross one's mind",
+      "pos": "i.",
+      "definition_cn": "出现过想法",
+      "definition_cn_raw": "(i.) 出现过想法",
+      "definition_en": "to come into your mind",
+      "example": "It never crossed my mind that she might be lying.",
+      "audio": "audio/List25-23-cross-one-s-mind.mp3"
+    },
+    {
+      "index": 24,
+      "word": "implement",
+      "pos": "n.",
+      "definition_cn": "工具",
+      "definition_cn_raw": "(n.) 工具",
+      "definition_en": "a tool or an instrument, often one that is quite simple",
+      "example": "They found ancient stone implements in the cave.",
+      "audio": "audio/List25-24-implement.mp3"
+    },
+    {
+      "index": 25,
+      "word": "brisk",
+      "pos": "j.",
+      "definition_cn": "凉爽的",
+      "definition_cn_raw": "(j.) 凉爽的",
+      "definition_en": "cold but fresh and enlivening",
+      "example": "It was a brisk autumn morning.",
+      "audio": "audio/List25-25-brisk.mp3"
+    },
+    {
+      "index": 26,
+      "word": "versatile",
+      "pos": "j.",
+      "definition_cn": "多功能的",
+      "definition_cn_raw": "(j.) 多功能的",
+      "definition_en": "having many different uses",
+      "example": "Eggs are a very versatile ingredient in cooking.",
+      "audio": "audio/List25-26-versatile.mp3"
+    },
+    {
+      "index": 27,
+      "word": "sift",
+      "pos": "v.",
+      "definition_cn": "筛",
+      "definition_cn_raw": "(v.) 筛",
+      "definition_en": "to put flour or some other fine substance through a sieve",
+      "example": "Sift the flour into a large bowl.",
+      "audio": "audio/List25-27-sift.mp3"
+    },
+    {
+      "index": 28,
+      "word": "hack",
+      "pos": "v.",
+      "definition_cn": "劈砍",
+      "definition_cn_raw": "(v.) 劈砍",
+      "definition_en": "to hit and cut somebody/something in a rough, heavy way",
+      "example": "He hacked at the tree with an axe.",
+      "audio": "audio/List25-28-hack.mp3"
+    },
+    {
+      "index": 29,
+      "word": "makeshift",
+      "pos": "j.",
+      "definition_cn": "临时替代的",
+      "definition_cn_raw": "(j.) 临时替代的",
+      "definition_en": "used temporarily for a particular purpose because the real thing is not available",
+      "example": "They used a few boxes as a makeshift table.",
+      "audio": "audio/List25-29-makeshift.mp3"
+    },
+    {
+      "index": 30,
+      "word": "perceptible",
+      "pos": "j.",
+      "definition_cn": "可察觉的",
+      "definition_cn_raw": "(j.) 可察觉的",
+      "definition_en": "great enough for you to notice it",
+      "example": "There was a barely perceptible change in his mood.",
+      "audio": "audio/List25-30-perceptible.mp3"
+    },
+    {
+      "index": 31,
+      "word": "effectively",
+      "pos": "a.",
+      "definition_cn": "事实上",
+      "definition_cn_raw": "(a.) 事实上",
+      "definition_en": "in reality, although not officially or exactly",
+      "example": "The company is effectively controlled by his wife.",
+      "audio": "audio/List25-31-effectively.mp3"
+    },
+    {
+      "index": 32,
+      "word": "linger",
+      "pos": "v.",
+      "definition_cn": "继续存在",
+      "definition_cn_raw": "(v.) 继续存在",
+      "definition_en": "to continue to exist for longer than expected",
+      "example": "The smell of smoke lingered in the room for days.",
+      "audio": "audio/List25-32-linger.mp3"
+    },
+    {
+      "index": 33,
+      "word": "amplify",
+      "pos": "v.",
+      "definition_cn": "放大",
+      "definition_cn_raw": "(v.) 放大",
+      "definition_en": "to increase something in strength, especially sound",
+      "example": "You may need to amplify the electronic signal.",
+      "audio": "audio/List25-33-amplify.mp3"
+    },
+    {
+      "index": 34,
+      "word": "excerpt",
+      "pos": "n.",
+      "definition_cn": "节选",
+      "definition_cn_raw": "(n.) 节选",
+      "definition_en": "a short piece of writing, music, film, etc. taken from a longer whole",
+      "example": "I read an excerpt from her new novel.",
+      "audio": "audio/List25-34-excerpt.mp3"
+    },
+    {
+      "index": 35,
+      "word": "thread",
+      "pos": "v.",
+      "definition_cn": "穿行",
+      "definition_cn_raw": "(v.) 穿行",
+      "definition_en": "to pass something through a narrow opening",
+      "example": "She threaded the needle with black cotton.",
+      "audio": "audio/List25-35-thread.mp3"
+    },
+    {
+      "index": 36,
+      "word": "chip in",
+      "pos": "phr v.",
+      "definition_cn": "捐钱",
+      "definition_cn_raw": "(phr v.) 捐钱",
+      "definition_en": "to give some money so that a group of people can buy something together",
+      "example": "If everyone chips in we can get her a nice present.",
+      "audio": "audio/List25-36-chip-in.mp3"
+    },
+    {
+      "index": 37,
+      "word": "erroneous",
+      "pos": "j.",
+      "definition_cn": "不正确的",
+      "definition_cn_raw": "(j.) 不正确的",
+      "definition_en": "not correct; based on wrong information",
+      "example": "His conclusions were based on erroneous assumptions.",
+      "audio": "audio/List25-37-erroneous.mp3"
+    },
+    {
+      "index": 38,
+      "word": "cosmos",
+      "pos": "n.",
+      "definition_cn": "宇宙",
+      "definition_cn_raw": "(n.) 宇宙",
+      "definition_en": "the universe, especially when it is thought of as an ordered system",
+      "example": "He pondered his place in the cosmos.",
+      "audio": "audio/List25-38-cosmos.mp3"
+    },
+    {
+      "index": 39,
+      "word": "precursor",
+      "pos": "n.",
+      "definition_cn": "前兆",
+      "definition_cn_raw": "(n.) 前兆",
+      "definition_en": "a person or thing that comes before somebody/something similar and that leads to or influences its development",
+      "example": "A severe cold can be a precursor of pneumonia.",
+      "audio": "audio/List25-39-precursor.mp3"
+    },
+    {
+      "index": 40,
+      "word": "limp",
+      "pos": "v.",
+      "definition_cn": "瘸着走",
+      "definition_cn_raw": "(v.) 瘸着走",
+      "definition_en": "to walk slowly or with difficulty because one leg is injured",
+      "example": "He limped off the field after twisting his ankle.",
+      "audio": "audio/List25-40-limp.mp3"
+    },
+    {
+      "index": 41,
+      "word": "engulf",
+      "pos": "v.",
+      "definition_cn": "吞没",
+      "definition_cn_raw": "(v.) 吞没",
+      "definition_en": "to surround or to cover somebody/something completely",
+      "example": "The building was soon engulfed in flames.",
+      "audio": "audio/List25-41-engulf.mp3"
+    },
+    {
+      "index": 42,
+      "word": "outright",
+      "pos": "j.",
+      "definition_cn": "彻底的",
+      "definition_cn_raw": "(j.) 彻底的",
+      "definition_en": "complete and total",
+      "example": "There was an outright ban on smoking.",
+      "audio": "audio/List25-42-outright.mp3"
+    },
+    {
+      "index": 43,
+      "word": "rebound",
+      "pos": "v.",
+      "definition_cn": "反弹",
+      "definition_cn_raw": "(v.) 反弹",
+      "definition_en": "to bounce back after hitting something",
+      "example": "The ball rebounded from the goalpost.",
+      "audio": "audio/List25-43-rebound.mp3"
+    },
+    {
+      "index": 44,
+      "word": "equate",
+      "pos": "v.",
+      "definition_cn": "认为相等",
+      "definition_cn_raw": "(v.) 认为相等",
+      "definition_en": "to think that something is the same as something else",
+      "example": "You cannot equate wealth with happiness.",
+      "audio": "audio/List25-44-equate.mp3"
+    },
+    {
+      "index": 45,
+      "word": "stymie",
+      "pos": "v.",
+      "definition_cn": "阻碍",
+      "definition_cn_raw": "(v.) 阻碍",
+      "definition_en": "to prevent somebody from doing something that they have planned or want to do; to prevent something from happening",
+      "example": "Financial difficulties severely stymied the project.",
+      "audio": "audio/List25-45-stymie.mp3"
+    },
+    {
+      "index": 46,
+      "word": "intricate",
+      "pos": "j.",
+      "definition_cn": "错综复杂的",
+      "definition_cn_raw": "(j.) 错综复杂的",
+      "definition_en": "having a lot of different parts and small details that fit together",
+      "example": "The watch has an intricate mechanism.",
+      "audio": "audio/List25-46-intricate.mp3"
+    },
+    {
+      "index": 47,
+      "word": "innate",
+      "pos": "j.",
+      "definition_cn": "先天的",
+      "definition_cn_raw": "(j.) 先天的",
+      "definition_en": "that you have when you are born",
+      "example": "He has an innate ability to learn languages.",
+      "audio": "audio/List25-47-innate.mp3"
+    },
+    {
+      "index": 48,
+      "word": "myriad",
+      "pos": "n.",
+      "definition_cn": "无数",
+      "definition_cn_raw": "(n.) 无数",
+      "definition_en": "an extremely large number of something",
+      "example": "Designs are available in a myriad of colors.",
+      "audio": "audio/List25-48-myriad.mp3"
+    },
+    {
+      "index": 49,
+      "word": "plea",
+      "pos": "n.",
+      "definition_cn": "恳求",
+      "definition_cn_raw": "(n.) 恳求",
+      "definition_en": "an urgent emotional request",
+      "example": "She made a desperate plea for help.",
+      "audio": "audio/List25-49-plea.mp3"
+    },
+    {
+      "index": 50,
+      "word": "implant",
+      "pos": "v.",
+      "definition_cn": "植入",
+      "definition_cn_raw": "(v.) 植入",
+      "definition_en": "to put something into a part of the body for medical purposes, usually by means of an operation",
+      "example": "An artificial valve was implanted in his heart.",
+      "audio": "audio/List25-50-implant.mp3"
+    }
+  ]
+}

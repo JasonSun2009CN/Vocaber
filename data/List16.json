@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List16",
+  "words": [
+    {
+      "index": 1,
+      "word": "marvel",
+      "pos": "v.",
+      "definition_cn": "惊讶",
+      "definition_cn_raw": "(v.) 惊讶",
+      "definition_en": "to be very surprised or impressed by something",
+      "example": "I often marvel at his endless patience.",
+      "audio": "audio/List16-01-marvel.mp3"
+    },
+    {
+      "index": 2,
+      "word": "whereby",
+      "pos": "a.",
+      "definition_cn": "凭借",
+      "definition_cn_raw": "(a.) 凭借",
+      "definition_en": "by which; because of which",
+      "example": "They created a system whereby students could evaluate their teachers.",
+      "audio": "audio/List16-02-whereby.mp3"
+    },
+    {
+      "index": 3,
+      "word": "phenomenal",
+      "pos": "j.",
+      "definition_cn": "非凡的",
+      "definition_cn_raw": "(j.) 非凡的",
+      "definition_en": "very great or impressive",
+      "example": "The product has been a phenomenal success.",
+      "audio": "audio/List16-03-phenomenal.mp3"
+    },
+    {
+      "index": 4,
+      "word": "in accordance with",
+      "pos": "i.",
+      "definition_cn": "依据",
+      "definition_cn_raw": "(i.) 依据",
+      "definition_en": "according to a rule or the way that somebody says that something should be done",
+      "example": "The work was done in accordance with your instructions.",
+      "audio": "audio/List16-04-in-accordance-with.mp3"
+    },
+    {
+      "index": 5,
+      "word": "idle",
+      "pos": "j.",
+      "definition_cn": "闲散的",
+      "definition_cn_raw": "(j.) 闲散的",
+      "definition_en": "not working hard",
+      "example": "He is an idle boy who never does his homework.",
+      "audio": "audio/List16-05-idle.mp3"
+    },
+    {
+      "index": 6,
+      "word": "subterranean",
+      "pos": "j.",
+      "definition_cn": "地下的",
+      "definition_cn_raw": "(j.) 地下的",
+      "definition_en": "under the ground",
+      "example": "We explored the dark, subterranean caves.",
+      "audio": "audio/List16-06-subterranean.mp3"
+    },
+    {
+      "index": 7,
+      "word": "hurl",
+      "pos": "v.",
+      "definition_cn": "用力扔",
+      "definition_cn_raw": "(v.) 用力扔",
+      "definition_en": "to throw something violently in a particular direction",
+      "example": "They hurled stones at the police cars.",
+      "audio": "audio/List16-07-hurl.mp3"
+    },
+    {
+      "index": 8,
+      "word": "shrine",
+      "pos": "n.",
+      "definition_cn": "圣坛",
+      "definition_cn_raw": "(n.) 圣坛",
+      "definition_en": "a place where people come to worship because it is connected with a holy person or event",
+      "example": "People made a shrine to the singer outside his house.",
+      "audio": "audio/List16-08-shrine.mp3"
+    },
+    {
+      "index": 9,
+      "word": "morale",
+      "pos": "n.",
+      "definition_cn": "士气",
+      "definition_cn_raw": "(n.) 士气",
+      "definition_en": "the amount of confidence and enthusiasm that a person or a group has at a particular time",
+      "example": "Staff morale is very low.",
+      "audio": "audio/List16-09-morale.mp3"
+    },
+    {
+      "index": 10,
+      "word": "underlie",
+      "pos": "v.",
+      "definition_cn": "构成某物的基础",
+      "definition_cn_raw": "(v.) 构成某物的基础",
+      "definition_en": "to be the basis or cause of something",
+      "example": "What are the principles that underlie their legal system?",
+      "audio": "audio/List16-10-underlie.mp3"
+    },
+    {
+      "index": 11,
+      "word": "prestige",
+      "pos": "n.",
+      "definition_cn": "威望",
+      "definition_cn_raw": "(n.) 威望",
+      "definition_en": "the respect and admiration that somebody/something has because of their social position or what they have done",
+      "example": "The company has gained international prestige.",
+      "audio": "audio/List16-11-prestige.mp3"
+    },
+    {
+      "index": 12,
+      "word": "at this rate",
+      "pos": "i.",
+      "definition_cn": "长此以往",
+      "definition_cn_raw": "(i.) 长此以往",
+      "definition_en": "used to say what will happen if a particular situation continues to develop in the same way",
+      "example": "You’ve spent half your budget already. At this rate, you'll have no money left by next week.",
+      "audio": "audio/List16-12-at-this-rate.mp3"
+    },
+    {
+      "index": 13,
+      "word": "converge",
+      "pos": "v.",
+      "definition_cn": "汇集",
+      "definition_cn_raw": "(v.) 汇集",
+      "definition_en": "to move towards a place from different directions and meet",
+      "example": "Thousands of supporters converged on the city square.",
+      "audio": "audio/List16-13-converge.mp3"
+    },
+    {
+      "index": 14,
+      "word": "emancipate",
+      "pos": "v.",
+      "definition_cn": "解放",
+      "definition_cn_raw": "(v.) 解放",
+      "definition_en": "to free somebody, especially from legal, political or social restrictions",
+      "example": "The slaves were finally emancipated.",
+      "audio": "audio/List16-14-emancipate.mp3"
+    },
+    {
+      "index": 15,
+      "word": "grieve",
+      "pos": "v.",
+      "definition_cn": "悲痛",
+      "definition_cn_raw": "(v.) 悲痛",
+      "definition_en": "to feel very sad, especially because somebody has died",
+      "example": "They are still grieving for their dead child.",
+      "audio": "audio/List16-15-grieve.mp3"
+    },
+    {
+      "index": 16,
+      "word": "cosmetic",
+      "pos": "j.",
+      "definition_cn": "表面的",
+      "definition_cn_raw": "(j.) 表面的",
+      "definition_en": "improving only the outside appearance of something and not its basic character",
+      "example": "The reforms were entirely cosmetic.",
+      "audio": "audio/List16-16-cosmetic.mp3"
+    },
+    {
+      "index": 17,
+      "word": "dispense with",
+      "pos": "phr v.",
+      "definition_cn": "摆脱",
+      "definition_cn_raw": "(phr v.) 摆脱",
+      "definition_en": "to get rid of or stop using something or somebody that you do not need",
+      "example": "They've had to dispense with a lot of luxuries.",
+      "audio": "audio/List16-17-dispense-with.mp3"
+    },
+    {
+      "index": 18,
+      "word": "vigilant",
+      "pos": "j.",
+      "definition_cn": "警惕的",
+      "definition_cn_raw": "(j.) 警惕的",
+      "definition_en": "very careful to notice any signs of danger or trouble",
+      "example": "The guards were ordered to remain strictly vigilant at all times.",
+      "audio": "audio/List16-18-vigilant.mp3"
+    },
+    {
+      "index": 19,
+      "word": "idol",
+      "pos": "n.",
+      "definition_cn": "偶像",
+      "definition_cn_raw": "(n.) 偶像",
+      "definition_en": "a person or thing that is loved and admired very much",
+      "example": "She is a teen idol for millions of young people.",
+      "audio": "audio/List16-19-idol.mp3"
+    },
+    {
+      "index": 20,
+      "word": "gloss",
+      "pos": "n.",
+      "definition_cn": "光泽",
+      "definition_cn_raw": "(n.) 光泽",
+      "definition_en": "a smooth shine on the surface of something",
+      "example": "The polish gives the wood a deep, rich gloss.",
+      "audio": "audio/List16-20-gloss.mp3"
+    },
+    {
+      "index": 21,
+      "word": "gleam",
+      "pos": "v.",
+      "definition_cn": "发出微光",
+      "definition_cn_raw": "(v.) 发出微光",
+      "definition_en": "to shine with a pale clear light",
+      "example": "The moon gleamed faintly through the clouds.",
+      "audio": "audio/List16-21-gleam.mp3"
+    },
+    {
+      "index": 22,
+      "word": "proximity",
+      "pos": "n.",
+      "definition_cn": "接近",
+      "definition_cn_raw": "(n.) 接近",
+      "definition_en": "the state of being near somebody/something in distance or time",
+      "example": "The house is attractive because of its close proximity to the beach.",
+      "audio": "audio/List16-22-proximity.mp3"
+    },
+    {
+      "index": 23,
+      "word": "salvage",
+      "pos": "v.",
+      "definition_cn": "抢救",
+      "definition_cn_raw": "(v.) 抢救",
+      "definition_en": "to save a badly damaged ship, etc. from being lost completely",
+      "example": "Divers hope to salvage some of the ship's cargo.",
+      "audio": "audio/List16-23-salvage.mp3"
+    },
+    {
+      "index": 24,
+      "word": "engage",
+      "pos": "v.",
+      "definition_cn": "聘用某人",
+      "definition_cn_raw": "(v.) 聘用某人",
+      "definition_en": "to employ a person, company, etc. to do a particular job",
+      "example": "We need to engage the services of a good lawyer.",
+      "audio": "audio/List16-24-engage.mp3"
+    },
+    {
+      "index": 25,
+      "word": "literal",
+      "pos": "j.",
+      "definition_cn": "字面意思的",
+      "definition_cn_raw": "(j.) 字面意思的",
+      "definition_en": "being the most basic meaning of a word or phrase, rather than an extended or poetic meaning",
+      "example": "The literal meaning of \"petrified\" is \"turned to stone.\"",
+      "audio": "audio/List16-25-literal.mp3"
+    },
+    {
+      "index": 26,
+      "word": "stipulate",
+      "pos": "v.",
+      "definition_cn": "规定",
+      "definition_cn_raw": "(v.) 规定",
+      "definition_en": "to state clearly and firmly that something must be done, or how it must be done",
+      "example": "The contract strictly stipulates the terms of employment.",
+      "audio": "audio/List16-26-stipulate.mp3"
+    },
+    {
+      "index": 27,
+      "word": "proficient",
+      "pos": "j.",
+      "definition_cn": "精通的",
+      "definition_cn_raw": "(j.) 精通的",
+      "definition_en": "able to do something well because of training and practice",
+      "example": "She is highly proficient in spoken English.",
+      "audio": "audio/List16-27-proficient.mp3"
+    },
+    {
+      "index": 28,
+      "word": "stint",
+      "pos": "n.",
+      "definition_cn": "从事某项活动的时间",
+      "definition_cn_raw": "(n.) 从事某项活动的时间",
+      "definition_en": "a period of time that you spend working somewhere or doing a particular activity",
+      "example": "He did a brief stint in the navy.",
+      "audio": "audio/List16-28-stint.mp3"
+    },
+    {
+      "index": 29,
+      "word": "lever",
+      "pos": "n.",
+      "definition_cn": "施加压力的手段",
+      "definition_cn_raw": "(n.) 施加压力的手段",
+      "definition_en": "an action that is used to put pressure on somebody to do something they do not want to do",
+      "example": "They used the threat of a strike as a lever to get better pay.",
+      "audio": "audio/List16-29-lever.mp3"
+    },
+    {
+      "index": 30,
+      "word": "lagoon",
+      "pos": "n.",
+      "definition_cn": "环礁湖",
+      "definition_cn_raw": "(n.) 环礁湖",
+      "definition_en": "a lake of salt water that is separated from the sea by a reef or an area of rock or sand",
+      "example": "We swam in the clear waters of the lagoon.",
+      "audio": "audio/List16-30-lagoon.mp3"
+    },
+    {
+      "index": 31,
+      "word": "litter",
+      "pos": "v.",
+      "definition_cn": "使凌乱",
+      "definition_cn_raw": "(v.) 使凌乱",
+      "definition_en": "to leave things in a place, making it look untidy",
+      "example": "Broken glass littered the street.",
+      "audio": "audio/List16-31-litter.mp3"
+    },
+    {
+      "index": 32,
+      "word": "reconcile",
+      "pos": "v.",
+      "definition_cn": "使和解",
+      "definition_cn_raw": "(v.) 使和解",
+      "definition_en": "to make people become friends again after an argument or a disagreement",
+      "example": "The two brothers were finally reconciled.",
+      "audio": "audio/List16-32-reconcile.mp3"
+    },
+    {
+      "index": 33,
+      "word": "jerk",
+      "pos": "v.",
+      "definition_cn": "突然一动",
+      "definition_cn_raw": "(v.) 突然一动",
+      "definition_en": "to move or to make something move with a sudden short sharp movement",
+      "example": "The train jerked forward and then stopped.",
+      "audio": "audio/List16-33-jerk.mp3"
+    },
+    {
+      "index": 34,
+      "word": "antiquity",
+      "pos": "n.",
+      "definition_cn": "古董",
+      "definition_cn_raw": "(n.) 古董",
+      "definition_en": "an object from ancient times",
+      "example": "A collection of Roman antiquities was found here.",
+      "audio": "audio/List16-34-antiquity.mp3"
+    },
+    {
+      "index": 35,
+      "word": "selective",
+      "pos": "j.",
+      "definition_cn": "仔细挑选的",
+      "definition_cn_raw": "(j.) 仔细挑选的",
+      "definition_en": "careful about what you choose to do, buy, allow, etc.",
+      "example": "The college is highly selective in its admissions process.",
+      "audio": "audio/List16-35-selective.mp3"
+    },
+    {
+      "index": 36,
+      "word": "overt",
+      "pos": "j.",
+      "definition_cn": "公开的",
+      "definition_cn_raw": "(j.) 公开的",
+      "definition_en": "done in an open way and not secretly",
+      "example": "There was no overt hostility between the two groups.",
+      "audio": "audio/List16-36-overt.mp3"
+    },
+    {
+      "index": 37,
+      "word": "intrinsic",
+      "pos": "j.",
+      "definition_cn": "固有的",
+      "definition_cn_raw": "(j.) 固有的",
+      "definition_en": "belonging to or part of the real nature of something/somebody",
+      "example": "Risk is an intrinsic element of starting a new business.",
+      "audio": "audio/List16-37-intrinsic.mp3"
+    },
+    {
+      "index": 38,
+      "word": "caption",
+      "pos": "n.",
+      "definition_cn": "说明文字",
+      "definition_cn_raw": "(n.) 说明文字",
+      "definition_en": "words that are printed underneath a picture, cartoon, etc. that explain or describe it",
+      "example": "She wrote a funny caption for the photo.",
+      "audio": "audio/List16-38-caption.mp3"
+    },
+    {
+      "index": 39,
+      "word": "displace",
+      "pos": "v.",
+      "definition_cn": "取代",
+      "definition_cn_raw": "(v.) 取代",
+      "definition_en": "to take the place of somebody/something",
+      "example": "Gradually, factory workers were displaced by machines.",
+      "audio": "audio/List16-39-displace.mp3"
+    },
+    {
+      "index": 40,
+      "word": "bear",
+      "pos": "v.",
+      "definition_cn": "显示",
+      "definition_cn_raw": "(v.) 显示",
+      "definition_en": "to show something; to carry something so that it can be seen",
+      "example": "The document bore his signature.",
+      "audio": "audio/List16-40-bear.mp3"
+    },
+    {
+      "index": 41,
+      "word": "aerial",
+      "pos": "j.",
+      "definition_cn": "从飞机上的",
+      "definition_cn_raw": "(j.) 从飞机上的",
+      "definition_en": "from a plane",
+      "example": "We took an aerial photograph of the city.",
+      "audio": "audio/List16-41-aerial.mp3"
+    },
+    {
+      "index": 42,
+      "word": "unfounded",
+      "pos": "j.",
+      "definition_cn": "没有事实依据的",
+      "definition_cn_raw": "(j.) 没有事实依据的",
+      "definition_en": "not based on reason or fact",
+      "example": "The rumors proved to be completely unfounded.",
+      "audio": "audio/List16-42-unfounded.mp3"
+    },
+    {
+      "index": 43,
+      "word": "implant",
+      "pos": "v.",
+      "definition_cn": "灌输",
+      "definition_cn_raw": "(v.) 灌输",
+      "definition_en": "to fix an idea, attitude, etc. in somebody's mind",
+      "example": "Parents must implant good values in their children.",
+      "audio": "audio/List16-43-implant.mp3"
+    },
+    {
+      "index": 44,
+      "word": "intercept",
+      "pos": "v.",
+      "definition_cn": "拦截",
+      "definition_cn_raw": "(v.) 拦截",
+      "definition_en": "to stop somebody/something that is going from one place to another from arriving",
+      "example": "Reporters intercepted him as he tried to leave the hotel.",
+      "audio": "audio/List16-44-intercept.mp3"
+    },
+    {
+      "index": 45,
+      "word": "metropolitan",
+      "pos": "j.",
+      "definition_cn": "大都市的",
+      "definition_cn_raw": "(j.) 大都市的",
+      "definition_en": "connected with a large or capital city",
+      "example": "Traffic is a major problem in the metropolitan area.",
+      "audio": "audio/List16-45-metropolitan.mp3"
+    },
+    {
+      "index": 46,
+      "word": "subject",
+      "pos": "v.",
+      "definition_cn": "征服",
+      "definition_cn_raw": "(v.) 征服",
+      "definition_en": "to bring a country or group of people under your control, especially by using force",
+      "example": "The Roman Empire subjected most of Europe to its rule.",
+      "audio": "audio/List16-46-subject.mp3"
+    },
+    {
+      "index": 47,
+      "word": "from time to time",
+      "pos": "i.",
+      "definition_cn": "偶尔",
+      "definition_cn_raw": "(i.) 偶尔",
+      "definition_en": "occasionally but not regularly",
+      "example": "I still think of her from time to time.",
+      "audio": "audio/List16-47-from-time-to-time.mp3"
+    },
+    {
+      "index": 48,
+      "word": "adversity",
+      "pos": "n.",
+      "definition_cn": "逆境",
+      "definition_cn_raw": "(n.) 逆境",
+      "definition_en": "a difficult or unpleasant situation",
+      "example": "She showed great courage in the face of adversity.",
+      "audio": "audio/List16-48-adversity.mp3"
+    },
+    {
+      "index": 49,
+      "word": "testimony",
+      "pos": "n.",
+      "definition_cn": "证词",
+      "definition_cn_raw": "(n.) 证词",
+      "definition_en": "a formal written or spoken statement saying what you know to be true, usually in court",
+      "example": "The witness gave his testimony under oath.",
+      "audio": "audio/List16-49-testimony.mp3"
+    },
+    {
+      "index": 50,
+      "word": "devastating",
+      "pos": "j.",
+      "definition_cn": "十分震惊的",
+      "definition_cn_raw": "(j.) 十分震惊的",
+      "definition_en": "that shocks or upsets you very much",
+      "example": "It was a devastating blow for the team.",
+      "audio": "audio/List16-50-devastating.mp3"
+    }
+  ]
+}

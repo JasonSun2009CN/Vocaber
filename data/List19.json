@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List19",
+  "words": [
+    {
+      "index": 1,
+      "word": "cloud",
+      "pos": "v.",
+      "definition_cn": "使变得模糊",
+      "definition_cn_raw": "(v.) 使变得模糊",
+      "definition_en": "to make something less clear or true",
+      "example": "Don't let your personal feelings cloud your judgment.",
+      "audio": "audio/List19-01-cloud.mp3"
+    },
+    {
+      "index": 2,
+      "word": "grill",
+      "pos": "v.",
+      "definition_cn": "烧烤",
+      "definition_cn_raw": "(v.) 烧烤",
+      "definition_en": "to cook food over a fire",
+      "example": "We grilled hamburgers outside on the patio.",
+      "audio": "audio/List19-02-grill.mp3"
+    },
+    {
+      "index": 3,
+      "word": "apiece",
+      "pos": "a.",
+      "definition_cn": "每个",
+      "definition_cn_raw": "(a.) 每个",
+      "definition_en": "having, costing or producing a particular amount for each person or thing",
+      "example": "The tickets cost $20 apiece.",
+      "audio": "audio/List19-03-apiece.mp3"
+    },
+    {
+      "index": 4,
+      "word": "shroud",
+      "pos": "n.",
+      "definition_cn": "遮盖物",
+      "definition_cn_raw": "(n.) 遮盖物",
+      "definition_en": "a thing that covers, surrounds or hides something",
+      "example": "The city was covered in a thick shroud of fog.",
+      "audio": "audio/List19-04-shroud.mp3"
+    },
+    {
+      "index": 5,
+      "word": "persona",
+      "pos": "n.",
+      "definition_cn": "表象人格",
+      "definition_cn_raw": "(n.) 表象人格",
+      "definition_en": "the aspects of a person's character that they show to other people, especially when their real character is different",
+      "example": "His public persona is quite different from the real man.",
+      "audio": "audio/List19-05-persona.mp3"
+    },
+    {
+      "index": 6,
+      "word": "eradicate",
+      "pos": "v.",
+      "definition_cn": "根除",
+      "definition_cn_raw": "(v.) 根除",
+      "definition_en": "to destroy or get rid of something completely",
+      "example": "The disease has now been completely eradicated.",
+      "audio": "audio/List19-06-eradicate.mp3"
+    },
+    {
+      "index": 7,
+      "word": "wade",
+      "pos": "v.",
+      "definition_cn": "跋涉",
+      "definition_cn_raw": "(v.) 跋涉",
+      "definition_en": "to walk with an effort through something, especially water or mud",
+      "example": "We had to wade through the flooded streets.",
+      "audio": "audio/List19-07-wade.mp3"
+    },
+    {
+      "index": 8,
+      "word": "mute",
+      "pos": "j.",
+      "definition_cn": "无声的",
+      "definition_cn_raw": "(j.) 无声的",
+      "definition_en": "not speaking; silent",
+      "example": "She stood completely mute as he shouted at her.",
+      "audio": "audio/List19-08-mute.mp3"
+    },
+    {
+      "index": 9,
+      "word": "entangle",
+      "pos": "v.",
+      "definition_cn": "使缠绕",
+      "definition_cn_raw": "(v.) 使缠绕",
+      "definition_en": "to make somebody/something become caught or twisted in something",
+      "example": "The bird got entangled in the wire net.",
+      "audio": "audio/List19-09-entangle.mp3"
+    },
+    {
+      "index": 10,
+      "word": "assimilate",
+      "pos": "v.",
+      "definition_cn": "吸收",
+      "definition_cn_raw": "(v.) 吸收",
+      "definition_en": "to fully understand an idea or information so that you can use it",
+      "example": "It takes time to assimilate new ideas.",
+      "audio": "audio/List19-10-assimilate.mp3"
+    },
+    {
+      "index": 11,
+      "word": "downturn",
+      "pos": "n.",
+      "definition_cn": "衰退",
+      "definition_cn_raw": "(n.) 衰退",
+      "definition_en": "a fall in the amount of business that is done; a time when the economy becomes weaker",
+      "example": "The economic downturn forced many companies to close.",
+      "audio": "audio/List19-11-downturn.mp3"
+    },
+    {
+      "index": 12,
+      "word": "scold",
+      "pos": "v.",
+      "definition_cn": "责骂",
+      "definition_cn_raw": "(v.) 责骂",
+      "definition_en": "to speak angrily to somebody, especially a child, because they have done something wrong",
+      "example": "His mother scolded him for breaking the window.",
+      "audio": "audio/List19-12-scold.mp3"
+    },
+    {
+      "index": 13,
+      "word": "expel",
+      "pos": "v.",
+      "definition_cn": "驱逐",
+      "definition_cn_raw": "(v.) 驱逐",
+      "definition_en": "to officially make somebody leave a school or an organization",
+      "example": "He was expelled from school for fighting.",
+      "audio": "audio/List19-13-expel.mp3"
+    },
+    {
+      "index": 14,
+      "word": "coax",
+      "pos": "v.",
+      "definition_cn": "劝诱",
+      "definition_cn_raw": "(v.) 劝诱",
+      "definition_en": "to persuade somebody to do something by talking to them in a kind and gentle way",
+      "example": "She finally coaxed him into going to the doctor.",
+      "audio": "audio/List19-14-coax.mp3"
+    },
+    {
+      "index": 15,
+      "word": "in due course",
+      "pos": "i.",
+      "definition_cn": "在恰当的时候",
+      "definition_cn_raw": "(i.) 在恰当的时候",
+      "definition_en": "at the right time and not before",
+      "example": "We will deal with this matter in due course.",
+      "audio": "audio/List19-15-in-due-course.mp3"
+    },
+    {
+      "index": 16,
+      "word": "bouquet",
+      "pos": "n.",
+      "definition_cn": "花束",
+      "definition_cn_raw": "(n.) 花束",
+      "definition_en": "a bunch of flowers arranged in an attractive way",
+      "example": "He presented the actress with a large bouquet of roses.",
+      "audio": "audio/List19-16-bouquet.mp3"
+    },
+    {
+      "index": 17,
+      "word": "suffrage",
+      "pos": "n.",
+      "definition_cn": "投票权",
+      "definition_cn_raw": "(n.) 投票权",
+      "definition_en": "the right to vote in political elections",
+      "example": "Women fought for decades to gain universal suffrage.",
+      "audio": "audio/List19-17-suffrage.mp3"
+    },
+    {
+      "index": 18,
+      "word": "impair",
+      "pos": "v.",
+      "definition_cn": "损害",
+      "definition_cn_raw": "(v.) 损害",
+      "definition_en": "to damage something or make something worse",
+      "example": "His hearing was impaired by the loud noise.",
+      "audio": "audio/List19-18-impair.mp3"
+    },
+    {
+      "index": 19,
+      "word": "restructure",
+      "pos": "v.",
+      "definition_cn": "调整结构",
+      "definition_cn_raw": "(v.) 调整结构",
+      "definition_en": "to organize something such as a system or a company in a new and different way",
+      "example": "The company has decided to restructure its management.",
+      "audio": "audio/List19-19-restructure.mp3"
+    },
+    {
+      "index": 20,
+      "word": "motto",
+      "pos": "n.",
+      "definition_cn": "座右铭",
+      "definition_cn_raw": "(n.) 座右铭",
+      "definition_en": "a short sentence or phrase that expresses the aims and beliefs of a person, a group, etc.",
+      "example": "The school's motto is \"Duty, Honor, Country.\"",
+      "audio": "audio/List19-20-motto.mp3"
+    },
+    {
+      "index": 21,
+      "word": "radiate",
+      "pos": "v.",
+      "definition_cn": "流露",
+      "definition_cn_raw": "(v.) 流露",
+      "definition_en": "if a person radiates a particular quality or emotion, it is very easy to see",
+      "example": "She radiated joy and confidence.",
+      "audio": "audio/List19-21-radiate.mp3"
+    },
+    {
+      "index": 22,
+      "word": "lash out",
+      "pos": "phr v.",
+      "definition_cn": "严厉斥责",
+      "definition_cn_raw": "(phr v.) 严厉斥责",
+      "definition_en": "to criticize somebody in an angry way",
+      "example": "He lashed out at his critics during the interview.",
+      "audio": "audio/List19-22-lash-out.mp3"
+    },
+    {
+      "index": 23,
+      "word": "rig",
+      "pos": "v.",
+      "definition_cn": "操纵",
+      "definition_cn_raw": "(v.) 操纵",
+      "definition_en": "to arrange or influence something in a dishonest way in order to get the result that you want",
+      "example": "The election results were heavily rigged.",
+      "audio": "audio/List19-23-rig.mp3"
+    },
+    {
+      "index": 24,
+      "word": "guru",
+      "pos": "n.",
+      "definition_cn": "大师",
+      "definition_cn_raw": "(n.) 大师",
+      "definition_en": "a person who is an expert on a particular subject or who is excellent at doing something",
+      "example": "He is a management guru.",
+      "audio": "audio/List19-24-guru.mp3"
+    },
+    {
+      "index": 25,
+      "word": "intersect",
+      "pos": "v.",
+      "definition_cn": "相交叉",
+      "definition_cn_raw": "(v.) 相交叉",
+      "definition_en": "to meet or cross each other",
+      "example": "The two roads intersect near the bridge.",
+      "audio": "audio/List19-25-intersect.mp3"
+    },
+    {
+      "index": 26,
+      "word": "converse",
+      "pos": "v.",
+      "definition_cn": "交谈",
+      "definition_cn_raw": "(v.) 交谈",
+      "definition_en": "to have a conversation with somebody",
+      "example": "She conversed with the man in French.",
+      "audio": "audio/List19-26-converse.mp3"
+    },
+    {
+      "index": 27,
+      "word": "faulty",
+      "pos": "j.",
+      "definition_cn": "有缺陷的",
+      "definition_cn_raw": "(j.) 有缺陷的",
+      "definition_en": "not perfect; not working or made correctly",
+      "example": "The fire was caused by faulty wiring.",
+      "audio": "audio/List19-27-faulty.mp3"
+    },
+    {
+      "index": 28,
+      "word": "obsess",
+      "pos": "v.",
+      "definition_cn": "使困扰",
+      "definition_cn_raw": "(v.) 使困扰",
+      "definition_en": "to completely fill your mind so that you cannot think of anything else",
+      "example": "The need to lose weight began to obsess her.",
+      "audio": "audio/List19-28-obsess.mp3"
+    },
+    {
+      "index": 29,
+      "word": "allergy",
+      "pos": "n.",
+      "definition_cn": "过敏症",
+      "definition_cn_raw": "(n.) 过敏症",
+      "definition_en": "a medical condition causing a bad reaction when you eat or touch a substance",
+      "example": "I have a severe allergy to peanuts.",
+      "audio": "audio/List19-29-allergy.mp3"
+    },
+    {
+      "index": 30,
+      "word": "crest",
+      "pos": "n.",
+      "definition_cn": "顶峰",
+      "definition_cn_raw": "(n.) 顶峰",
+      "definition_en": "the top part of a hill or wave",
+      "example": "Surfers rode the crest of the wave.",
+      "audio": "audio/List19-30-crest.mp3"
+    },
+    {
+      "index": 31,
+      "word": "bare",
+      "pos": "v.",
+      "definition_cn": "露出",
+      "definition_cn_raw": "(v.) 露出",
+      "definition_en": "to show something that is usually covered",
+      "example": "The dog bared its teeth and growled.",
+      "audio": "audio/List19-31-bare.mp3"
+    },
+    {
+      "index": 32,
+      "word": "obese",
+      "pos": "j.",
+      "definition_cn": "过度肥胖的",
+      "definition_cn_raw": "(j.) 过度肥胖的",
+      "definition_en": "very fat, in a way that is not healthy",
+      "example": "Obese patients are given dietary advice.",
+      "audio": "audio/List19-32-obese.mp3"
+    },
+    {
+      "index": 33,
+      "word": "discerning",
+      "pos": "j.",
+      "definition_cn": "富有洞察力的",
+      "definition_cn_raw": "(j.) 富有洞察力的",
+      "definition_en": "able to show good judgment about the quality of somebody/something",
+      "example": "She is a discerning judge of fine art.",
+      "audio": "audio/List19-33-discerning.mp3"
+    },
+    {
+      "index": 34,
+      "word": "defiant",
+      "pos": "j.",
+      "definition_cn": "公然违抗的",
+      "definition_cn_raw": "(j.) 公然违抗的",
+      "definition_en": "openly refusing to obey somebody/something",
+      "example": "The terrorists sent a defiant message to the government.",
+      "audio": "audio/List19-34-defiant.mp3"
+    },
+    {
+      "index": 35,
+      "word": "clump",
+      "pos": "n.",
+      "definition_cn": "丛",
+      "definition_cn_raw": "(n.) 丛",
+      "definition_en": "a small group of things or people very close together",
+      "example": "We hid behind a thick clump of bushes.",
+      "audio": "audio/List19-35-clump.mp3"
+    },
+    {
+      "index": 36,
+      "word": "prophecy",
+      "pos": "n.",
+      "definition_cn": "预言",
+      "definition_cn_raw": "(n.) 预言",
+      "definition_en": "a statement that says what is going to happen in the future",
+      "example": "His prophecy that the war would end quickly proved wrong.",
+      "audio": "audio/List19-36-prophecy.mp3"
+    },
+    {
+      "index": 37,
+      "word": "denote",
+      "pos": "v.",
+      "definition_cn": "表示",
+      "definition_cn_raw": "(v.) 表示",
+      "definition_en": "to be a sign of something; to mean something",
+      "example": "A very high temperature often denotes a serious illness.",
+      "audio": "audio/List19-37-denote.mp3"
+    },
+    {
+      "index": 38,
+      "word": "competing",
+      "pos": "j.",
+      "definition_cn": "相互冲突的",
+      "definition_cn_raw": "(j.) 相互冲突的",
+      "definition_en": "opposing or conflicting",
+      "example": "We received competing accounts of what happened.",
+      "audio": "audio/List19-38-competing.mp3"
+    },
+    {
+      "index": 39,
+      "word": "pamphlet",
+      "pos": "n.",
+      "definition_cn": "小册子",
+      "definition_cn_raw": "(n.) 小册子",
+      "definition_en": "a very thin book with a paper cover, containing information about a particular subject",
+      "example": "The charity produced a pamphlet about healthy eating.",
+      "audio": "audio/List19-39-pamphlet.mp3"
+    },
+    {
+      "index": 40,
+      "word": "herd",
+      "pos": "n.",
+      "definition_cn": "兽群",
+      "definition_cn_raw": "(n.) 兽群",
+      "definition_en": "a group of animals of the same type that live and feed together",
+      "example": "We saw a large herd of elephants.",
+      "audio": "audio/List19-40-herd.mp3"
+    },
+    {
+      "index": 41,
+      "word": "at length",
+      "pos": "i.",
+      "definition_cn": "充分地",
+      "definition_cn_raw": "(i.) 充分地",
+      "definition_en": "for a long time and in detail",
+      "example": "We have already discussed this matter at length.",
+      "audio": "audio/List19-41-at-length.mp3"
+    },
+    {
+      "index": 42,
+      "word": "sideways",
+      "pos": "a.",
+      "definition_cn": "朝着一侧",
+      "definition_cn_raw": "(a.) 朝着一侧",
+      "definition_en": "to, towards or from the side",
+      "example": "She glanced sideways at him.",
+      "audio": "audio/List19-42-sideways.mp3"
+    },
+    {
+      "index": 43,
+      "word": "dissertation",
+      "pos": "n.",
+      "definition_cn": "专题论文",
+      "definition_cn_raw": "(n.) 专题论文",
+      "definition_en": "a long piece of writing on a particular subject, especially one written for a university degree",
+      "example": "She wrote a dissertation on modern poetry.",
+      "audio": "audio/List19-43-dissertation.mp3"
+    },
+    {
+      "index": 44,
+      "word": "if not",
+      "pos": "i.",
+      "definition_cn": "甚至",
+      "definition_cn_raw": "(i.) 甚至",
+      "definition_en": "perhaps even",
+      "example": "He earns millions, if not billions, of dollars.",
+      "audio": "audio/List19-44-if-not.mp3"
+    },
+    {
+      "index": 45,
+      "word": "clasp",
+      "pos": "v.",
+      "definition_cn": "握紧",
+      "definition_cn_raw": "(v.) 握紧",
+      "definition_en": "to hold something tightly in your hand",
+      "example": "She clasped the children in her arms.",
+      "audio": "audio/List19-45-clasp.mp3"
+    },
+    {
+      "index": 46,
+      "word": "frigid",
+      "pos": "j.",
+      "definition_cn": "寒冷的",
+      "definition_cn_raw": "(j.) 寒冷的",
+      "definition_en": "very cold",
+      "example": "We braced ourselves against the frigid air.",
+      "audio": "audio/List19-46-frigid.mp3"
+    },
+    {
+      "index": 47,
+      "word": "stigma",
+      "pos": "n.",
+      "definition_cn": "污点",
+      "definition_cn_raw": "(n.) 污点",
+      "definition_en": "feelings of disapproval that people have about particular illnesses or ways of behaving",
+      "example": "There is still a social stigma attached to mental illness.",
+      "audio": "audio/List19-47-stigma.mp3"
+    },
+    {
+      "index": 48,
+      "word": "avenge",
+      "pos": "v.",
+      "definition_cn": "报仇",
+      "definition_cn_raw": "(v.) 报仇",
+      "definition_en": "to punish or hurt somebody in return for something wrong they have done to you",
+      "example": "He promised to avenge his father's murder.",
+      "audio": "audio/List19-48-avenge.mp3"
+    },
+    {
+      "index": 49,
+      "word": "strand",
+      "pos": "v.",
+      "definition_cn": "使滞留",
+      "definition_cn_raw": "(v.) 使滞留",
+      "definition_en": "to leave somebody in a place from which they have no way of leaving",
+      "example": "The strike left hundreds of tourists stranded at the airport.",
+      "audio": "audio/List19-49-strand.mp3"
+    },
+    {
+      "index": 50,
+      "word": "dazzling",
+      "pos": "j.",
+      "definition_cn": "炫目的",
+      "definition_cn_raw": "(j.) 炫目的",
+      "definition_en": "so bright that you cannot see for a short time",
+      "example": "A dazzling white light blinded him for a moment.",
+      "audio": "audio/List19-50-dazzling.mp3"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List11",
+  "words": [
+    {
+      "index": 1,
+      "word": "dismantle",
+      "pos": "v.",
+      "definition_cn": "拆除",
+      "definition_cn_raw": "(v.) 拆除",
+      "definition_en": "to take apart a machine or structure so that it is in separate pieces",
+      "example": "We had to dismantle the engine in order to repair it.",
+      "audio": "audio/List11-01-dismantle.mp3"
+    },
+    {
+      "index": 2,
+      "word": "terminology",
+      "pos": "n.",
+      "definition_cn": "学科术语",
+      "definition_cn_raw": "(n.) 学科术语",
+      "definition_en": "the set of technical words or expressions used in a particular subject",
+      "example": "Medical terminology can be confusing to patients.",
+      "audio": "audio/List11-02-terminology.mp3"
+    },
+    {
+      "index": 3,
+      "word": "sanction",
+      "pos": "n.",
+      "definition_cn": "批准",
+      "definition_cn_raw": "(n.) 批准",
+      "definition_en": "official permission or approval for an action or a change",
+      "example": "The military action was taken without UN sanction.",
+      "audio": "audio/List11-03-sanction.mp3"
+    },
+    {
+      "index": 4,
+      "word": "garment",
+      "pos": "n.",
+      "definition_cn": "衣服",
+      "definition_cn_raw": "(n.) 衣服",
+      "definition_en": "a piece of clothing",
+      "example": "He was wearing a strange, loose garment.",
+      "audio": "audio/List11-04-garment.mp3"
+    },
+    {
+      "index": 5,
+      "word": "parody",
+      "pos": "n.",
+      "definition_cn": "恶搞",
+      "definition_cn_raw": "(n.) 恶搞",
+      "definition_en": "a piece of writing, music, acting, etc. that deliberately copies the style of somebody/something in order to be amusing",
+      "example": "The show was a hilarious parody of a news broadcast.",
+      "audio": "audio/List11-05-parody.mp3"
+    },
+    {
+      "index": 6,
+      "word": "culprit",
+      "pos": "n.",
+      "definition_cn": "犯错者",
+      "definition_cn_raw": "(n.) 犯错者",
+      "definition_en": "a person who has done something wrong or against the law",
+      "example": "The police quickly identified the real culprits.",
+      "audio": "audio/List11-06-culprit.mp3"
+    },
+    {
+      "index": 7,
+      "word": "cache",
+      "pos": "n.",
+      "definition_cn": "贮藏物",
+      "definition_cn_raw": "(n.) 贮藏物",
+      "definition_en": "a hidden store of things",
+      "example": "Police found a cache of weapons in the forest.",
+      "audio": "audio/List11-07-cache.mp3"
+    },
+    {
+      "index": 8,
+      "word": "depreciate",
+      "pos": "v.",
+      "definition_cn": "贬值",
+      "definition_cn_raw": "(v.) 贬值",
+      "definition_en": "to become less valuable over a period of time",
+      "example": "New cars start to depreciate as soon as they are on the road.",
+      "audio": "audio/List11-08-depreciate.mp3"
+    },
+    {
+      "index": 9,
+      "word": "rally",
+      "pos": "n.",
+      "definition_cn": "集会",
+      "definition_cn_raw": "(n.) 集会",
+      "definition_en": "a large public meeting, especially one held to support a particular idea or political party",
+      "example": "They held a massive peace rally in the square.",
+      "audio": "audio/List11-09-rally.mp3"
+    },
+    {
+      "index": 10,
+      "word": "set ... forth",
+      "pos": "phr v.",
+      "definition_cn": "阐述",
+      "definition_cn_raw": "(phr v.) 阐述",
+      "definition_en": "to state something clearly or officially in writing or speech",
+      "example": "The president set forth his plans for the economy.",
+      "audio": "audio/List11-10-set-forth.mp3"
+    },
+    {
+      "index": 11,
+      "word": "downside",
+      "pos": "n.",
+      "definition_cn": "缺点",
+      "definition_cn_raw": "(n.) 缺点",
+      "definition_en": "the disadvantages or less positive aspects of something",
+      "example": "The only downside of the job is the long hours.",
+      "audio": "audio/List11-11-downside.mp3"
+    },
+    {
+      "index": 12,
+      "word": "grave",
+      "pos": "j.",
+      "definition_cn": "严重的",
+      "definition_cn_raw": "(j.) 严重的",
+      "definition_en": "very serious and important",
+      "example": "The situation is a matter of grave concern.",
+      "audio": "audio/List11-12-grave.mp3"
+    },
+    {
+      "index": 13,
+      "word": "adverse",
+      "pos": "j.",
+      "definition_cn": "不利的",
+      "definition_cn_raw": "(j.) 不利的",
+      "definition_en": "negative and unpleasant; not likely to produce a good result",
+      "example": "The drug has a number of adverse side effects.",
+      "audio": "audio/List11-13-adverse.mp3"
+    },
+    {
+      "index": 14,
+      "word": "dehydrate",
+      "pos": "v.",
+      "definition_cn": "脱水",
+      "definition_cn_raw": "(v.) 脱水",
+      "definition_en": "to lose too much water from your body; to make this happen",
+      "example": "Runners can quickly dehydrate in this heat.",
+      "audio": "audio/List11-14-dehydrate.mp3"
+    },
+    {
+      "index": 15,
+      "word": "frigid",
+      "pos": "j.",
+      "definition_cn": "冷淡的",
+      "definition_cn_raw": "(j.) 冷淡的",
+      "definition_en": "not showing any friendly or kind feelings",
+      "example": "She received a frigid welcome from her in-laws.",
+      "audio": "audio/List11-15-frigid.mp3"
+    },
+    {
+      "index": 16,
+      "word": "address",
+      "pos": "v.",
+      "definition_cn": "处理",
+      "definition_cn_raw": "(v.) 处理",
+      "definition_en": "to think about a problem or a situation and decide how you are going to deal with it",
+      "example": "We must address the issue of climate change.",
+      "audio": "audio/List11-16-address.mp3"
+    },
+    {
+      "index": 17,
+      "word": "colloquial",
+      "pos": "j.",
+      "definition_cn": "口语的",
+      "definition_cn_raw": "(j.) 口语的",
+      "definition_en": "used in conversation but not in formal speech or writing",
+      "example": "\"Guy\" is a colloquial term for a man.",
+      "audio": "audio/List11-17-colloquial.mp3"
+    },
+    {
+      "index": 18,
+      "word": "trail",
+      "pos": "v.",
+      "definition_cn": "落后于",
+      "definition_cn_raw": "(v.) 落后于",
+      "definition_en": "to be losing a game or other contest",
+      "example": "The home team was trailing by two goals at half-time.",
+      "audio": "audio/List11-18-trail.mp3"
+    },
+    {
+      "index": 19,
+      "word": "genocide",
+      "pos": "n.",
+      "definition_cn": "种族灭绝",
+      "definition_cn_raw": "(n.) 种族灭绝",
+      "definition_en": "the murder of a whole race or group of people",
+      "example": "The dictator was accused of committing genocide.",
+      "audio": "audio/List11-19-genocide.mp3"
+    },
+    {
+      "index": 20,
+      "word": "latent",
+      "pos": "j.",
+      "definition_cn": "潜在的",
+      "definition_cn_raw": "(j.) 潜在的",
+      "definition_en": "existing, but not yet very noticeable, active or well developed",
+      "example": "The virus can remain latent in the body for years.",
+      "audio": "audio/List11-20-latent.mp3"
+    },
+    {
+      "index": 21,
+      "word": "fugitive",
+      "pos": "n.",
+      "definition_cn": "逃亡者",
+      "definition_cn_raw": "(n.) 逃亡者",
+      "definition_en": "a person who has escaped or is running away from somewhere and is trying to avoid being caught",
+      "example": "The police are hunting for a dangerous fugitive.",
+      "audio": "audio/List11-21-fugitive.mp3"
+    },
+    {
+      "index": 22,
+      "word": "manifest",
+      "pos": "v.",
+      "definition_cn": "显示",
+      "definition_cn_raw": "(v.) 显示",
+      "definition_en": "to show something clearly, especially a feeling, an attitude or a quality",
+      "example": "She manifested a strong desire to learn.",
+      "audio": "audio/List11-22-manifest.mp3"
+    },
+    {
+      "index": 23,
+      "word": "contour",
+      "pos": "n.",
+      "definition_cn": "轮廓",
+      "definition_cn_raw": "(n.) 轮廓",
+      "definition_en": "the outer edges of something; the outline of its shape or form",
+      "example": "She traced the contours of his face with her finger.",
+      "audio": "audio/List11-23-contour.mp3"
+    },
+    {
+      "index": 24,
+      "word": "aristocracy",
+      "pos": "n.",
+      "definition_cn": "贵族",
+      "definition_cn_raw": "(n.) 贵族",
+      "definition_en": "people born in the highest social class who have special titles",
+      "example": "Members of the aristocracy owned most of the land.",
+      "audio": "audio/List11-24-aristocracy.mp3"
+    },
+    {
+      "index": 25,
+      "word": "militant",
+      "pos": "j.",
+      "definition_cn": "好战的",
+      "definition_cn_raw": "(j.) 好战的",
+      "definition_en": "using, or willing to use, force or strong pressure to achieve your aims, especially to achieve social or political change",
+      "example": "Militant groups have threatened to disrupt the election.",
+      "audio": "audio/List11-25-militant.mp3"
+    },
+    {
+      "index": 26,
+      "word": "agreeable",
+      "pos": "j.",
+      "definition_cn": "宜人的",
+      "definition_cn_raw": "(j.) 宜人的",
+      "definition_en": "pleasant and easy to like",
+      "example": "We spent a very agreeable evening together.",
+      "audio": "audio/List11-26-agreeable.mp3"
+    },
+    {
+      "index": 27,
+      "word": "compact",
+      "pos": "n.",
+      "definition_cn": "协议",
+      "definition_cn_raw": "(n.) 协议",
+      "definition_en": "a formal agreement between two or more people or countries",
+      "example": "They signed a peace compact.",
+      "audio": "audio/List11-27-compact.mp3"
+    },
+    {
+      "index": 28,
+      "word": "furious",
+      "pos": "j.",
+      "definition_cn": "愤怒的",
+      "definition_cn_raw": "(j.) 愤怒的",
+      "definition_en": "very angry",
+      "example": "He was furious with her for losing the tickets.",
+      "audio": "audio/List11-28-furious.mp3"
+    },
+    {
+      "index": 29,
+      "word": "gesture",
+      "pos": "n.",
+      "definition_cn": "姿态",
+      "definition_cn_raw": "(n.) 姿态",
+      "definition_en": "a movement that you make with your hands, your head or your face to show a particular meaning",
+      "example": "He made a rude gesture at the driver.",
+      "audio": "audio/List11-29-gesture.mp3"
+    },
+    {
+      "index": 30,
+      "word": "undertake",
+      "pos": "v.",
+      "definition_cn": "从事",
+      "definition_cn_raw": "(v.) 从事",
+      "definition_en": "to make yourself responsible for something and start doing it",
+      "example": "It takes a lot of time and energy to undertake the editing of a long video.",
+      "audio": "audio/List11-30-undertake.mp3"
+    },
+    {
+      "index": 31,
+      "word": "indict",
+      "pos": "v.",
+      "definition_cn": "控诉",
+      "definition_cn_raw": "(v.) 控诉",
+      "definition_en": "to officially charge somebody with a crime",
+      "example": "He was indicted on charges of corruption.",
+      "audio": "audio/List11-31-indict.mp3"
+    },
+    {
+      "index": 32,
+      "word": "conspicuous",
+      "pos": "j.",
+      "definition_cn": "显眼的",
+      "definition_cn_raw": "(j.) 显眼的",
+      "definition_en": "easy to see or notice; likely to attract attention",
+      "example": "Mary's red hair made her conspicuous in the crowd.",
+      "audio": "audio/List11-32-conspicuous.mp3"
+    },
+    {
+      "index": 33,
+      "word": "subvert",
+      "pos": "v.",
+      "definition_cn": "颠覆",
+      "definition_cn_raw": "(v.) 颠覆",
+      "definition_en": "to try to destroy the authority of a political, religious, etc. system by attacking it secretly or indirectly",
+      "example": "The group was accused of trying to subvert the government.",
+      "audio": "audio/List11-33-subvert.mp3"
+    },
+    {
+      "index": 34,
+      "word": "antiquity",
+      "pos": "n.",
+      "definition_cn": "古代",
+      "definition_cn_raw": "(n.) 古代",
+      "definition_en": "the ancient past, especially the times of the Greeks and Romans",
+      "example": "The statue dates back to antiquity.",
+      "audio": "audio/List11-34-antiquity.mp3"
+    },
+    {
+      "index": 35,
+      "word": "flap",
+      "pos": "v.",
+      "definition_cn": "拍打",
+      "definition_cn_raw": "(v.) 拍打",
+      "definition_en": "to move quickly up and down or from side to side",
+      "example": "The bird flapped its wings and flew away.",
+      "audio": "audio/List11-35-flap.mp3"
+    },
+    {
+      "index": 36,
+      "word": "sarcastic",
+      "pos": "j.",
+      "definition_cn": "反讽的",
+      "definition_cn_raw": "(j.) 反讽的",
+      "definition_en": "showing or expressing sarcasm",
+      "example": "He made a sarcastic comment about my clothes.",
+      "audio": "audio/List11-36-sarcastic.mp3"
+    },
+    {
+      "index": 37,
+      "word": "repeal",
+      "pos": "v.",
+      "definition_cn": "废止",
+      "definition_cn_raw": "(v.) 废止",
+      "definition_en": "if a government repeals a law, it officially makes it no longer a law",
+      "example": "The government has pledged to repeal the controversial tax.",
+      "audio": "audio/List11-37-repeal.mp3"
+    },
+    {
+      "index": 38,
+      "word": "grapple",
+      "pos": "v.",
+      "definition_cn": "努力设法解决",
+      "definition_cn_raw": "(v.) 努力设法解决",
+      "definition_en": "to try hard to find a solution to a problem",
+      "example": "The government is still grappling with the issue of unemployment.",
+      "audio": "audio/List11-38-grapple.mp3"
+    },
+    {
+      "index": 39,
+      "word": "yearn",
+      "pos": "v.",
+      "definition_cn": "渴望",
+      "definition_cn_raw": "(v.) 渴望",
+      "definition_en": "to want something very much, especially when it is very difficult to get",
+      "example": "He yearned for the day when he would be free again.",
+      "audio": "audio/List11-39-yearn.mp3"
+    },
+    {
+      "index": 40,
+      "word": "hoax",
+      "pos": "n.",
+      "definition_cn": "戏弄",
+      "definition_cn_raw": "(n.) 戏弄",
+      "definition_en": "an act intended to make somebody believe something that is not true",
+      "example": "The bomb threat turned out to be a hoax.",
+      "audio": "audio/List11-40-hoax.mp3"
+    },
+    {
+      "index": 41,
+      "word": "humanities",
+      "pos": "n.",
+      "definition_cn": "人文学科",
+      "definition_cn_raw": "(n.) 人文学科",
+      "definition_en": "the subjects of study that are about the way people think and create, for example literature, language, history and philosophy",
+      "example": "She has a degree in the humanities.",
+      "audio": "audio/List11-41-humanities.mp3"
+    },
+    {
+      "index": 42,
+      "word": "barter",
+      "pos": "v.",
+      "definition_cn": "以物换物",
+      "definition_cn_raw": "(v.) 以物换物",
+      "definition_en": "to exchange goods or services for other goods without using money",
+      "example": "They bartered their grain for salt.",
+      "audio": "audio/List11-42-barter.mp3"
+    },
+    {
+      "index": 43,
+      "word": "digress",
+      "pos": "v.",
+      "definition_cn": "离题",
+      "definition_cn_raw": "(v.) 离题",
+      "definition_en": "to start to talk about something that is not connected with the main point of what you are saying",
+      "example": "I've digressed a little to explain the background.",
+      "audio": "audio/List11-43-digress.mp3"
+    },
+    {
+      "index": 44,
+      "word": "obsidian",
+      "pos": "n.",
+      "definition_cn": "黑曜石",
+      "definition_cn_raw": "(n.) 黑曜石",
+      "definition_en": "a type of dark glass formed by a volcano",
+      "example": "The ancient arrowheads were made of obsidian.",
+      "audio": "audio/List11-44-obsidian.mp3"
+    },
+    {
+      "index": 45,
+      "word": "at work",
+      "pos": "j.",
+      "definition_cn": "起作用",
+      "definition_cn_raw": "(j.) 起作用",
+      "definition_en": "having a particular influence or effect",
+      "example": "There are complex social forces at work here.",
+      "audio": "audio/List11-45-at-work.mp3"
+    },
+    {
+      "index": 46,
+      "word": "rein",
+      "pos": "n.",
+      "definition_cn": "缰绳",
+      "definition_cn_raw": "(n.) 缰绳",
+      "definition_en": "a long, narrow leather band attached to the metal bar in a horse's mouth",
+      "example": "He pulled on the reins to stop the horse.",
+      "audio": "audio/List11-46-rein.mp3"
+    },
+    {
+      "index": 47,
+      "word": "juvenile",
+      "pos": "n.",
+      "definition_cn": "少年",
+      "definition_cn_raw": "(n.) 少年",
+      "definition_en": "a young person who is not yet an adult",
+      "example": "The crime was committed by a juvenile.",
+      "audio": "audio/List11-47-juvenile.mp3"
+    },
+    {
+      "index": 48,
+      "word": "thwart",
+      "pos": "v.",
+      "definition_cn": "阻挠",
+      "definition_cn_raw": "(v.) 阻挠",
+      "definition_en": "to prevent somebody from doing what they want to do",
+      "example": "Our holiday plans were thwarted by the airline strike.",
+      "audio": "audio/List11-48-thwart.mp3"
+    },
+    {
+      "index": 49,
+      "word": "intelligible",
+      "pos": "j.",
+      "definition_cn": "可理解的",
+      "definition_cn_raw": "(j.) 可理解的",
+      "definition_en": "that can be easily understood",
+      "example": "His lecture was barely intelligible.",
+      "audio": "audio/List11-49-intelligible.mp3"
+    },
+    {
+      "index": 50,
+      "word": "rigorous",
+      "pos": "v.",
+      "definition_cn": "严格的",
+      "definition_cn_raw": "(v.) 严格的",
+      "definition_en": "done carefully and with a lot of attention to detail",
+      "example": "The testing process was extremely rigorous.",
+      "audio": "audio/List11-50-rigorous.mp3"
+    }
+  ]
+}

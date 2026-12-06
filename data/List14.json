@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List14",
+  "words": [
+    {
+      "index": 1,
+      "word": "apparent",
+      "pos": "j.",
+      "definition_cn": "表面上的",
+      "definition_cn_raw": "(j.) 表面上的",
+      "definition_en": "seeming to be real or true, but perhaps not exactly so",
+      "example": "Her apparent indifference was merely acting.",
+      "audio": "audio/List14-01-apparent.mp3"
+    },
+    {
+      "index": 2,
+      "word": "pioneer",
+      "pos": "n.",
+      "definition_cn": "先锋",
+      "definition_cn_raw": "(n.) 先锋",
+      "definition_en": "a person who is the first to study and develop a particular area of knowledge, culture, etc. that other people then continue to develop",
+      "example": "He was a pioneer in the field of artificial intelligence.",
+      "audio": "audio/List14-02-pioneer.mp3"
+    },
+    {
+      "index": 3,
+      "word": "conform",
+      "pos": "v.",
+      "definition_cn": "遵守",
+      "definition_cn_raw": "(v.) 遵守",
+      "definition_en": "to obey a rule, law, etc.",
+      "example": "All buildings must conform to strict safety regulations.",
+      "audio": "audio/List14-03-conform.mp3"
+    },
+    {
+      "index": 4,
+      "word": "blaze",
+      "pos": "v.",
+      "definition_cn": "熊熊燃烧",
+      "definition_cn_raw": "(v.) 熊熊燃烧",
+      "definition_en": "to burn brightly and strongly",
+      "example": "The fire was blazing fiercely.",
+      "audio": "audio/List14-04-blaze.mp3"
+    },
+    {
+      "index": 5,
+      "word": "bode",
+      "pos": "v.",
+      "definition_cn": "预示",
+      "definition_cn_raw": "(v.) 预示",
+      "definition_en": "to be a good or bad sign for the future",
+      "example": "These figures do not bode well for the company's future.",
+      "audio": "audio/List14-05-bode.mp3"
+    },
+    {
+      "index": 6,
+      "word": "haunt",
+      "pos": "v.",
+      "definition_cn": "萦绕心头",
+      "definition_cn_raw": "(v.) 萦绕心头",
+      "definition_en": "to continue to cause problems for somebody for a long time",
+      "example": "The memory of that day still haunts me.",
+      "audio": "audio/List14-06-haunt.mp3"
+    },
+    {
+      "index": 7,
+      "word": "amplify",
+      "pos": "v.",
+      "definition_cn": "增强",
+      "definition_cn_raw": "(v.) 增强",
+      "definition_en": "to make an idea or feeling stronger; to add details",
+      "example": "These stories only amplified her fears.",
+      "audio": "audio/List14-07-amplify.mp3"
+    },
+    {
+      "index": 8,
+      "word": "grit",
+      "pos": "n.",
+      "definition_cn": "毅力",
+      "definition_cn_raw": "(n.) 毅力",
+      "definition_en": "the courage and strength of mind that makes it possible for somebody to continue doing something difficult",
+      "example": "It takes true grit to survive in this business.",
+      "audio": "audio/List14-08-grit.mp3"
+    },
+    {
+      "index": 9,
+      "word": "capitalize",
+      "pos": "v.",
+      "definition_cn": "利用",
+      "definition_cn_raw": "(v.) 利用",
+      "definition_en": "to gain a further advantage for yourself from a situation",
+      "example": "The team failed to capitalize on their early lead.",
+      "audio": "audio/List14-09-capitalize.mp3"
+    },
+    {
+      "index": 10,
+      "word": "defy",
+      "pos": "v.",
+      "definition_cn": "使办不到",
+      "definition_cn_raw": "(v.) 使办不到",
+      "definition_en": "to successfully resist something to a very unusual degree",
+      "example": "The beauty of the scene defies description.",
+      "audio": "audio/List14-10-defy.mp3"
+    },
+    {
+      "index": 11,
+      "word": "redeem",
+      "pos": "v.",
+      "definition_cn": "弥补",
+      "definition_cn_raw": "(v.) 弥补",
+      "definition_en": "to do something to improve the opinion that people have of you",
+      "example": "He has a chance to redeem himself after last week's mistakes.",
+      "audio": "audio/List14-11-redeem.mp3"
+    },
+    {
+      "index": 12,
+      "word": "prototype",
+      "pos": "n.",
+      "definition_cn": "原型",
+      "definition_cn_raw": "(n.) 原型",
+      "definition_en": "the first design of something from which other forms are copied or developed",
+      "example": "They tested a working prototype of the new car.",
+      "audio": "audio/List14-12-prototype.mp3"
+    },
+    {
+      "index": 13,
+      "word": "outnumber",
+      "pos": "v.",
+      "definition_cn": "数量上压倒",
+      "definition_cn_raw": "(v.) 数量上压倒",
+      "definition_en": "to be greater in number than somebody/something",
+      "example": "In this profession, women outnumber men by two to one.",
+      "audio": "audio/List14-13-outnumber.mp3"
+    },
+    {
+      "index": 14,
+      "word": "norm",
+      "pos": "n.",
+      "definition_cn": "常态",
+      "definition_cn_raw": "(n.) 常态",
+      "definition_en": "a situation or a pattern of behavior that is usual or expected",
+      "example": "Working long hours is the norm in this industry.",
+      "audio": "audio/List14-14-norm.mp3"
+    },
+    {
+      "index": 15,
+      "word": "proceed",
+      "pos": "v.",
+      "definition_cn": "行进",
+      "definition_cn_raw": "(v.) 行进",
+      "definition_en": "to move or travel in a particular direction",
+      "example": "The marchers proceeded slowly down the street.",
+      "audio": "audio/List14-15-proceed.mp3"
+    },
+    {
+      "index": 16,
+      "word": "ebb",
+      "pos": "n.",
+      "definition_cn": "退潮",
+      "definition_cn_raw": "(n.) 退潮",
+      "definition_en": "the period of time when the sea flows away from the land",
+      "example": "The boat was left stranded on the beach by the ebb tide.",
+      "audio": "audio/List14-16-ebb.mp3"
+    },
+    {
+      "index": 17,
+      "word": "contaminate",
+      "pos": "v.",
+      "definition_cn": "污染",
+      "definition_cn_raw": "(v.) 污染",
+      "definition_en": "to make a substance or place dirty or no longer pure by adding a substance that is dangerous or carries disease",
+      "example": "The drinking water has become contaminated with lead.",
+      "audio": "audio/List14-17-contaminate.mp3"
+    },
+    {
+      "index": 18,
+      "word": "delineate",
+      "pos": "v.",
+      "definition_cn": "划定",
+      "definition_cn_raw": "(v.) 划定",
+      "definition_en": "to mark the boundary of something",
+      "example": "The borders of the country are well delineated.",
+      "audio": "audio/List14-18-delineate.mp3"
+    },
+    {
+      "index": 19,
+      "word": "glide",
+      "pos": "v.",
+      "definition_cn": "滑翔",
+      "definition_cn_raw": "(v.) 滑翔",
+      "definition_en": "to move smoothly and quietly, especially as though it takes no effort",
+      "example": "The plane managed to glide down to the runway.",
+      "audio": "audio/List14-19-glide.mp3"
+    },
+    {
+      "index": 20,
+      "word": "digit",
+      "pos": "n.",
+      "definition_cn": "数位",
+      "definition_cn_raw": "(n.) 数位",
+      "definition_en": "any of the numbers from 0 to 9",
+      "example": "The account number has ten digits.",
+      "audio": "audio/List14-20-digit.mp3"
+    },
+    {
+      "index": 21,
+      "word": "factor ... in",
+      "pos": "phr v.",
+      "definition_cn": "将某物考虑在内",
+      "definition_cn_raw": "(phr v.) 将某物考虑在内",
+      "definition_en": "to include a particular fact or situation when you are thinking about or planning something",
+      "example": "Remember to factor in the cost of travel.",
+      "audio": "audio/List14-21-factor-in.mp3"
+    },
+    {
+      "index": 22,
+      "word": "bluff",
+      "pos": "v.",
+      "definition_cn": "虚张声势",
+      "definition_cn_raw": "(v.) 虚张声势",
+      "definition_en": "to try to make somebody believe that you will do something that you do not really intend to do",
+      "example": "I don't think he'll shoot—he's only bluffing.",
+      "audio": "audio/List14-22-bluff.mp3"
+    },
+    {
+      "index": 23,
+      "word": "channel",
+      "pos": "v.",
+      "definition_cn": "专注于",
+      "definition_cn_raw": "(v.) 专注于",
+      "definition_en": "to direct money, feelings, ideas, etc. towards a particular thing or purpose",
+      "example": "He channeled all his energy into his work.",
+      "audio": "audio/List14-23-channel.mp3"
+    },
+    {
+      "index": 24,
+      "word": "stratum",
+      "pos": "n.",
+      "definition_cn": "社会阶层",
+      "definition_cn_raw": "(n.) 社会阶层",
+      "definition_en": "a class in a society",
+      "example": "The disease affects people from every social stratum.",
+      "audio": "audio/List14-24-stratum.mp3"
+    },
+    {
+      "index": 25,
+      "word": "astray",
+      "pos": "a.",
+      "definition_cn": "误入歧途",
+      "definition_cn_raw": "(a.) 误入歧途",
+      "definition_en": "away from the right path or direction",
+      "example": "The letter must have gone astray in the mail.",
+      "audio": "audio/List14-25-astray.mp3"
+    },
+    {
+      "index": 26,
+      "word": "frail",
+      "pos": "j.",
+      "definition_cn": "虚弱的",
+      "definition_cn_raw": "(j.) 虚弱的",
+      "definition_en": "physically weak and thin",
+      "example": "Her grandfather is getting very old and frail.",
+      "audio": "audio/List14-26-frail.mp3"
+    },
+    {
+      "index": 27,
+      "word": "zoom",
+      "pos": "v.",
+      "definition_cn": "快速移动",
+      "definition_cn_raw": "(v.) 快速移动",
+      "definition_en": "to move or go somewhere very fast",
+      "example": "Cars were zooming past on the highway.",
+      "audio": "audio/List14-27-zoom.mp3"
+    },
+    {
+      "index": 28,
+      "word": "dismay",
+      "pos": "n.",
+      "definition_cn": "惊愕",
+      "definition_cn_raw": "(n.) 惊愕",
+      "definition_en": "a worried, sad feeling after you have received an unpleasant surprise",
+      "example": "She could not hide her dismay at the result.",
+      "audio": "audio/List14-28-dismay.mp3"
+    },
+    {
+      "index": 29,
+      "word": "foul",
+      "pos": "j.",
+      "definition_cn": "恶臭的",
+      "definition_cn_raw": "(j.) 恶臭的",
+      "definition_en": "dirty and smelling bad",
+      "example": "There was a foul smell of garbage in the alley.",
+      "audio": "audio/List14-29-foul.mp3"
+    },
+    {
+      "index": 30,
+      "word": "replicate",
+      "pos": "v.",
+      "definition_cn": "复制",
+      "definition_cn_raw": "(v.) 复制",
+      "definition_en": "to copy something exactly",
+      "example": "Researchers tried to replicate the original experiment.",
+      "audio": "audio/List14-30-replicate.mp3"
+    },
+    {
+      "index": 31,
+      "word": "browse",
+      "pos": "v.",
+      "definition_cn": "浏览",
+      "definition_cn_raw": "(v.) 浏览",
+      "definition_en": "to look through a book, newspaper, website, etc. without reading everything",
+      "example": "I spent the whole evening browsing through the internet.",
+      "audio": "audio/List14-31-browse.mp3"
+    },
+    {
+      "index": 32,
+      "word": "monarch",
+      "pos": "n.",
+      "definition_cn": "君主",
+      "definition_cn_raw": "(n.) 君主",
+      "definition_en": "a person who rules a country, for example a king or a queen",
+      "example": "The reigning monarch was forced to abdicate.",
+      "audio": "audio/List14-32-monarch.mp3"
+    },
+    {
+      "index": 33,
+      "word": "numerical",
+      "pos": "j.",
+      "definition_cn": "数字的",
+      "definition_cn_raw": "(j.) 数字的",
+      "definition_en": "relating to numbers; expressed in numbers",
+      "example": "The results are expressed in numerical form.",
+      "audio": "audio/List14-33-numerical.mp3"
+    },
+    {
+      "index": 34,
+      "word": "virtually",
+      "pos": "a.",
+      "definition_cn": "几乎",
+      "definition_cn_raw": "(a.) 几乎",
+      "definition_en": "almost or very nearly, so that any slight difference is not important",
+      "example": "The disease has been virtually wiped out.",
+      "audio": "audio/List14-34-virtually.mp3"
+    },
+    {
+      "index": 35,
+      "word": "derivative",
+      "pos": "j.",
+      "definition_cn": "借鉴的",
+      "definition_cn_raw": "(j.) 借鉴的",
+      "definition_en": "copied from something else; not having new or original ideas",
+      "example": "His painting style is highly derivative.",
+      "audio": "audio/List14-35-derivative.mp3"
+    },
+    {
+      "index": 36,
+      "word": "disperse",
+      "pos": "v.",
+      "definition_cn": "使散开",
+      "definition_cn_raw": "(v.) 使散开",
+      "definition_en": "to move apart and go away in different directions; to make somebody/something do this",
+      "example": "The police used tear gas to disperse the crowd.",
+      "audio": "audio/List14-36-disperse.mp3"
+    },
+    {
+      "index": 37,
+      "word": "disarm",
+      "pos": "v.",
+      "definition_cn": "解除武装",
+      "definition_cn_raw": "(v.) 解除武装",
+      "definition_en": "to take a weapon or weapons away from somebody",
+      "example": "The police managed to disarm the gunman.",
+      "audio": "audio/List14-37-disarm.mp3"
+    },
+    {
+      "index": 38,
+      "word": "repress",
+      "pos": "v.",
+      "definition_cn": "镇压",
+      "definition_cn_raw": "(v.) 镇压",
+      "definition_en": "to use political and/or military force to control a group of people and limit their freedom",
+      "example": "The government severely repressed the rebellion.",
+      "audio": "audio/List14-38-repress.mp3"
+    },
+    {
+      "index": 39,
+      "word": "tentative",
+      "pos": "j.",
+      "definition_cn": "试探性的",
+      "definition_cn_raw": "(j.) 试探性的",
+      "definition_en": "not behaving or done with confidence",
+      "example": "We made a tentative plan to meet on Friday.",
+      "audio": "audio/List14-39-tentative.mp3"
+    },
+    {
+      "index": 40,
+      "word": "prose",
+      "pos": "n.",
+      "definition_cn": "散文",
+      "definition_cn_raw": "(n.) 散文",
+      "definition_en": "written or spoken language in its ordinary form, without poetic rhythm",
+      "example": "The novel is written in beautiful, clear prose.",
+      "audio": "audio/List14-40-prose.mp3"
+    },
+    {
+      "index": 41,
+      "word": "sensibility",
+      "pos": "n.",
+      "definition_cn": "敏感度",
+      "definition_cn_raw": "(n.) 敏感度",
+      "definition_en": "the ability to experience and understand deep feelings, especially in art and literature",
+      "example": "The author shows a deep sensibility to human suffering.",
+      "audio": "audio/List14-41-sensibility.mp3"
+    },
+    {
+      "index": 42,
+      "word": "trail",
+      "pos": "v.",
+      "definition_cn": "跟踪",
+      "definition_cn_raw": "(v.) 跟踪",
+      "definition_en": "to follow somebody/something by looking for signs that they have been there",
+      "example": "The police trailed the suspects to a house in the country.",
+      "audio": "audio/List14-42-trail.mp3"
+    },
+    {
+      "index": 43,
+      "word": "splash",
+      "pos": "v.",
+      "definition_cn": "泼洒",
+      "definition_cn_raw": "(v.) 泼洒",
+      "definition_en": "to make liquid fall onto somebody/something",
+      "example": "The kids were splashing water on each other.",
+      "audio": "audio/List14-43-splash.mp3"
+    },
+    {
+      "index": 44,
+      "word": "chronological",
+      "pos": "j.",
+      "definition_cn": "按时间顺序的",
+      "definition_cn_raw": "(j.) 按时间顺序的",
+      "definition_en": "arranged in the order in which they happened",
+      "example": "The facts should be presented in chronological order.",
+      "audio": "audio/List14-44-chronological.mp3"
+    },
+    {
+      "index": 45,
+      "word": "recur",
+      "pos": "v.",
+      "definition_cn": "反复出现",
+      "definition_cn_raw": "(v.) 反复出现",
+      "definition_en": "to happen again or a number of times",
+      "example": "This theme recurs throughout the book.",
+      "audio": "audio/List14-45-recur.mp3"
+    },
+    {
+      "index": 46,
+      "word": "occur to",
+      "pos": "phr v.",
+      "definition_cn": "想到",
+      "definition_cn_raw": "(phr v.) 想到",
+      "definition_en": "to come into your mind",
+      "example": "It didn't occur to him that his wife was having an affair.",
+      "audio": "audio/List14-46-occur-to.mp3"
+    },
+    {
+      "index": 47,
+      "word": "autograph",
+      "pos": "n.",
+      "definition_cn": "亲笔签名",
+      "definition_cn_raw": "(n.) 亲笔签名",
+      "definition_en": "a famous person's signature",
+      "example": "I managed to get the singer's autograph.",
+      "audio": "audio/List14-47-autograph.mp3"
+    },
+    {
+      "index": 48,
+      "word": "towering",
+      "pos": "j.",
+      "definition_cn": "高耸的",
+      "definition_cn_raw": "(j.) 高耸的",
+      "definition_en": "very tall",
+      "example": "We saw the towering peaks of the mountains in the distance.",
+      "audio": "audio/List14-48-towering.mp3"
+    },
+    {
+      "index": 49,
+      "word": "oriental",
+      "pos": "j.",
+      "definition_cn": "东方的",
+      "definition_cn_raw": "(j.) 东方的",
+      "definition_en": "from or connected with eastern Asia",
+      "example": "She collected oriental rugs.",
+      "audio": "audio/List14-49-oriental.mp3"
+    },
+    {
+      "index": 50,
+      "word": "undue",
+      "pos": "j.",
+      "definition_cn": "过度的",
+      "definition_cn_raw": "(j.) 过度的",
+      "definition_en": "more than you think is reasonable or necessary",
+      "example": "They put undue pressure on him to resign.",
+      "audio": "audio/List14-50-undue.mp3"
+    }
+  ]
+}

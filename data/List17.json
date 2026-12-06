@@ -1,0 +1,508 @@
+{
+  "source": "https://cice.ruituschool.com/",
+  "book": "托福进阶词汇3.0",
+  "subject": "TOEFL",
+  "list": "List17",
+  "words": [
+    {
+      "index": 1,
+      "word": "preclude",
+      "pos": "v.",
+      "definition_cn": "妨碍",
+      "definition_cn_raw": "(v.) 妨碍",
+      "definition_en": "to prevent something from happening or somebody from doing something",
+      "example": "His busy schedule precluded him from attending the meeting.",
+      "audio": "audio/List17-01-preclude.mp3"
+    },
+    {
+      "index": 2,
+      "word": "spontaneous",
+      "pos": "j.",
+      "definition_cn": "自发的",
+      "definition_cn_raw": "(j.) 自发的",
+      "definition_en": "not planned but done because you suddenly want to do it",
+      "example": "The crowd broke into spontaneous applause.",
+      "audio": "audio/List17-02-spontaneous.mp3"
+    },
+    {
+      "index": 3,
+      "word": "goodwill",
+      "pos": "n.",
+      "definition_cn": "善意",
+      "definition_cn_raw": "(n.) 善意",
+      "definition_en": "friendly or helpful feelings towards other people or countries",
+      "example": "The president went on a goodwill tour of Europe.",
+      "audio": "audio/List17-03-goodwill.mp3"
+    },
+    {
+      "index": 4,
+      "word": "disproportionate",
+      "pos": "j.",
+      "definition_cn": "不成比例的",
+      "definition_cn_raw": "(j.) 不成比例的",
+      "definition_en": "too large or too small when compared with something else",
+      "example": "The area suffers a disproportionate number of burglaries.",
+      "audio": "audio/List17-04-disproportionate.mp3"
+    },
+    {
+      "index": 5,
+      "word": "aboriginal",
+      "pos": "j.",
+      "definition_cn": "土著的",
+      "definition_cn_raw": "(j.) 土著的",
+      "definition_en": "relating to the original people living in a region",
+      "example": "They are studying the aboriginal inhabitants of the island.",
+      "audio": "audio/List17-05-aboriginal.mp3"
+    },
+    {
+      "index": 6,
+      "word": "crave",
+      "pos": "v.",
+      "definition_cn": "渴望",
+      "definition_cn_raw": "(v.) 渴望",
+      "definition_en": "to have a very strong desire for something",
+      "example": "She has always craved for his attention.",
+      "audio": "audio/List17-06-crave.mp3"
+    },
+    {
+      "index": 7,
+      "word": "sublime",
+      "pos": "j.",
+      "definition_cn": "壮丽的",
+      "definition_cn_raw": "(j.) 壮丽的",
+      "definition_en": "of very high quality and causing great admiration",
+      "example": "We admired the sublime beauty of the mountains.",
+      "audio": "audio/List17-07-sublime.mp3"
+    },
+    {
+      "index": 8,
+      "word": "outright",
+      "pos": "a.",
+      "definition_cn": "一下子",
+      "definition_cn_raw": "(a.) 一下子",
+      "definition_en": "not gradually; immediately",
+      "example": "The disease killed the plants outright.",
+      "audio": "audio/List17-08-outright.mp3"
+    },
+    {
+      "index": 9,
+      "word": "litter",
+      "pos": "n.",
+      "definition_cn": "一窝幼崽",
+      "definition_cn_raw": "(n.) 一窝幼崽",
+      "definition_en": "a number of baby animals that one mother gives birth to at the same time",
+      "example": "The cat had a litter of five kittens.",
+      "audio": "audio/List17-09-litter.mp3"
+    },
+    {
+      "index": 10,
+      "word": "over",
+      "pos": "prep.",
+      "definition_cn": "在某期间",
+      "definition_cn_raw": "(prep.) 在某期间",
+      "definition_en": "during something",
+      "example": "We discussed the matter over lunch.",
+      "audio": "audio/List17-10-over.mp3"
+    },
+    {
+      "index": 11,
+      "word": "proof",
+      "pos": "j.",
+      "definition_cn": "可防某事物的",
+      "definition_cn_raw": "(j.) 可防某事物的",
+      "definition_en": "able to resist or protect against something",
+      "example": "The watch is water-proof up to 50 meters.",
+      "audio": "audio/List17-11-proof.mp3"
+    },
+    {
+      "index": 12,
+      "word": "fashion",
+      "pos": "n.",
+      "definition_cn": "方式",
+      "definition_cn_raw": "(n.) 方式",
+      "definition_en": "a particular way of doing things",
+      "example": "She paints in a very unique fashion.",
+      "audio": "audio/List17-12-fashion.mp3"
+    },
+    {
+      "index": 13,
+      "word": "counter-productive",
+      "pos": "j.",
+      "definition_cn": "适得其反的",
+      "definition_cn_raw": "(j.) 适得其反的",
+      "definition_en": "having the opposite result to the one that was intended",
+      "example": "Increases in taxation would be counter-productive.",
+      "audio": "audio/List17-13-counter-productive.mp3"
+    },
+    {
+      "index": 14,
+      "word": "relentless",
+      "pos": "j.",
+      "definition_cn": "不间断的",
+      "definition_cn_raw": "(j.) 不间断的",
+      "definition_en": "not stopping; not getting less strong",
+      "example": "The sun was relentless throughout the afternoon.",
+      "audio": "audio/List17-14-relentless.mp3"
+    },
+    {
+      "index": 15,
+      "word": "mediate",
+      "pos": "v.",
+      "definition_cn": "调解",
+      "definition_cn_raw": "(v.) 调解",
+      "definition_en": "to try to end a disagreement between two or more people or groups by talking to them and trying to find things that everyone can agree on",
+      "example": "The UN attempted to mediate a peace agreement.",
+      "audio": "audio/List17-15-mediate.mp3"
+    },
+    {
+      "index": 16,
+      "word": "obstruct",
+      "pos": "v.",
+      "definition_cn": "阻碍",
+      "definition_cn_raw": "(v.) 阻碍",
+      "definition_en": "to prevent somebody/something from doing something or making progress",
+      "example": "They were accused of obstructing the police in the course of their duty.",
+      "audio": "audio/List17-16-obstruct.mp3"
+    },
+    {
+      "index": 17,
+      "word": "at the expense of",
+      "pos": "i.",
+      "definition_cn": "在损失某事物的情况下",
+      "definition_cn_raw": "(i.) 在损失某事物的情况下",
+      "definition_en": "with loss or damage to somebody/something",
+      "example": "He built up the business at the expense of his health.",
+      "audio": "audio/List17-17-at-the-expense-of.mp3"
+    },
+    {
+      "index": 18,
+      "word": "justification",
+      "pos": "n.",
+      "definition_cn": "正当理由",
+      "definition_cn_raw": "(n.) 正当理由",
+      "definition_en": "a good reason for why something is done",
+      "example": "There is no justification for such a drastic increase in tuition fees.",
+      "audio": "audio/List17-18-justification.mp3"
+    },
+    {
+      "index": 19,
+      "word": "latitude",
+      "pos": "n.",
+      "definition_cn": "自由",
+      "definition_cn_raw": "(n.) 自由",
+      "definition_en": "freedom to choose what you do or the way that you do it",
+      "example": "The new rules give managers more latitude in making decisions.",
+      "audio": "audio/List17-19-latitude.mp3"
+    },
+    {
+      "index": 20,
+      "word": "crunch",
+      "pos": "v.",
+      "definition_cn": "处理信息",
+      "definition_cn_raw": "(v.) 处理信息",
+      "definition_en": "to deal with large amounts of data or information very quickly",
+      "example": "The computer is crunching numbers for the report.",
+      "audio": "audio/List17-20-crunch.mp3"
+    },
+    {
+      "index": 21,
+      "word": "grit",
+      "pos": "n.",
+      "definition_cn": "沙砾",
+      "definition_cn_raw": "(n.) 沙砾",
+      "definition_en": "very small pieces of stone or sand",
+      "example": "Make sure you wash the spinach to remove any grit.",
+      "audio": "audio/List17-21-grit.mp3"
+    },
+    {
+      "index": 22,
+      "word": "tournament",
+      "pos": "n.",
+      "definition_cn": "锦标赛",
+      "definition_cn_raw": "(n.) 锦标赛",
+      "definition_en": "a sports competition involving a number of teams or players who take part in different games",
+      "example": "She won the tennis tournament.",
+      "audio": "audio/List17-22-tournament.mp3"
+    },
+    {
+      "index": 23,
+      "word": "impose",
+      "pos": "v.",
+      "definition_cn": "强行施加",
+      "definition_cn_raw": "(v.) 强行施加",
+      "definition_en": "to force somebody to have to deal with something that is difficult or unpleasant",
+      "example": "I don't want to impose my views on you.",
+      "audio": "audio/List17-23-impose.mp3"
+    },
+    {
+      "index": 24,
+      "word": "negligence",
+      "pos": "n.",
+      "definition_cn": "疏忽",
+      "definition_cn_raw": "(n.) 疏忽",
+      "definition_en": "the failure to give somebody/something enough care or attention",
+      "example": "The accident was caused by negligence.",
+      "audio": "audio/List17-24-negligence.mp3"
+    },
+    {
+      "index": 25,
+      "word": "serene",
+      "pos": "j.",
+      "definition_cn": "宁静的",
+      "definition_cn_raw": "(j.) 宁静的",
+      "definition_en": "calm and peaceful",
+      "example": "The lake looked incredibly beautiful and serene.",
+      "audio": "audio/List17-25-serene.mp3"
+    },
+    {
+      "index": 26,
+      "word": "impoverish",
+      "pos": "v.",
+      "definition_cn": "使贫困",
+      "definition_cn_raw": "(v.) 使贫困",
+      "definition_en": "to make somebody poor",
+      "example": "The war impoverished the entire nation.",
+      "audio": "audio/List17-26-impoverish.mp3"
+    },
+    {
+      "index": 27,
+      "word": "fiery",
+      "pos": "j.",
+      "definition_cn": "暴躁的",
+      "definition_cn_raw": "(j.) 暴躁的",
+      "definition_en": "becoming angry very easily",
+      "example": "He is known for his fiery temper.",
+      "audio": "audio/List17-27-fiery.mp3"
+    },
+    {
+      "index": 28,
+      "word": "resurgence",
+      "pos": "n.",
+      "definition_cn": "复兴",
+      "definition_cn_raw": "(n.) 复兴",
+      "definition_en": "the return and growth of an activity that had stopped",
+      "example": "There has been a resurgence of interest in religion.",
+      "audio": "audio/List17-28-resurgence.mp3"
+    },
+    {
+      "index": 29,
+      "word": "prehistoric",
+      "pos": "j.",
+      "definition_cn": "史前的",
+      "definition_cn_raw": "(j.) 史前的",
+      "definition_en": "connected with the time in history before information was written down",
+      "example": "We visited a museum of prehistoric animals.",
+      "audio": "audio/List17-29-prehistoric.mp3"
+    },
+    {
+      "index": 30,
+      "word": "shelve",
+      "pos": "v.",
+      "definition_cn": "搁置",
+      "definition_cn_raw": "(v.) 搁置",
+      "definition_en": "to decide not to continue with a plan, either for a short time or permanently",
+      "example": "Plans to expand the company have been quietly shelved.",
+      "audio": "audio/List17-30-shelve.mp3"
+    },
+    {
+      "index": 31,
+      "word": "dysfunctional",
+      "pos": "j.",
+      "definition_cn": "机能失调的",
+      "definition_cn_raw": "(j.) 机能失调的",
+      "definition_en": "not working normally or properly",
+      "example": "He grew up in a highly dysfunctional family.",
+      "audio": "audio/List17-31-dysfunctional.mp3"
+    },
+    {
+      "index": 32,
+      "word": "case",
+      "pos": "n.",
+      "definition_cn": "理由",
+      "definition_cn_raw": "(n.) 理由",
+      "definition_en": "a set of facts or arguments that support one side in a debate or disagreement",
+      "example": "There is a strong case for increasing taxes.",
+      "audio": "audio/List17-32-case.mp3"
+    },
+    {
+      "index": 33,
+      "word": "in that",
+      "pos": "i.",
+      "definition_cn": "因为",
+      "definition_cn_raw": "(i.) 因为",
+      "definition_en": "for the reason that",
+      "example": "She was fortunate in that she had friends to help her.",
+      "audio": "audio/List17-33-in-that.mp3"
+    },
+    {
+      "index": 34,
+      "word": "outburst",
+      "pos": "n.",
+      "definition_cn": "感情的爆发",
+      "definition_cn_raw": "(n.) 感情的爆发",
+      "definition_en": "a sudden strong expression of an emotion",
+      "example": "She apologized for her angry outburst.",
+      "audio": "audio/List17-34-outburst.mp3"
+    },
+    {
+      "index": 35,
+      "word": "carve",
+      "pos": "v.",
+      "definition_cn": "雕刻",
+      "definition_cn_raw": "(v.) 雕刻",
+      "definition_en": "to make objects, patterns, etc. by cutting away material from wood or stone",
+      "example": "He carved her name on a tree.",
+      "audio": "audio/List17-35-carve.mp3"
+    },
+    {
+      "index": 36,
+      "word": "clamp",
+      "pos": "v.",
+      "definition_cn": "紧紧抓住",
+      "definition_cn_raw": "(v.) 紧紧抓住",
+      "definition_en": "to hold something tightly, or fasten two things together",
+      "example": "He clamped his hands over his ears.",
+      "audio": "audio/List17-36-clamp.mp3"
+    },
+    {
+      "index": 37,
+      "word": "devour",
+      "pos": "v.",
+      "definition_cn": "吞噬",
+      "definition_cn_raw": "(v.) 吞噬",
+      "definition_en": "to eat all of something quickly, especially because you are very hungry",
+      "example": "He devoured half of his burger in one bite.",
+      "audio": "audio/List17-37-devour.mp3"
+    },
+    {
+      "index": 38,
+      "word": "infest",
+      "pos": "v.",
+      "definition_cn": "侵扰",
+      "definition_cn_raw": "(v.) 侵扰",
+      "definition_en": "(especially of insects or animals like rats) to exist in large numbers in a particular place, often causing damage or disease",
+      "example": "The old building was infested with rats.",
+      "audio": "audio/List17-38-infest.mp3"
+    },
+    {
+      "index": 39,
+      "word": "dismal",
+      "pos": "j.",
+      "definition_cn": "惨淡的",
+      "definition_cn_raw": "(j.) 惨淡的",
+      "definition_en": "causing or showing the feeling of being sad",
+      "example": "The team had a dismal record of one win in ten games.",
+      "audio": "audio/List17-39-dismal.mp3"
+    },
+    {
+      "index": 40,
+      "word": "locomotion",
+      "pos": "n.",
+      "definition_cn": "运动",
+      "definition_cn_raw": "(n.) 运动",
+      "definition_en": "movement or the ability to move",
+      "example": "Flight is the primary mode of locomotion for most birds.",
+      "audio": "audio/List17-40-locomotion.mp3"
+    },
+    {
+      "index": 41,
+      "word": "adorn",
+      "pos": "v.",
+      "definition_cn": "装饰",
+      "definition_cn_raw": "(v.) 装饰",
+      "definition_en": "to make something/somebody look more attractive by decorating it",
+      "example": "Gold rings adorned his fingers.",
+      "audio": "audio/List17-41-adorn.mp3"
+    },
+    {
+      "index": 42,
+      "word": "elastic",
+      "pos": "j.",
+      "definition_cn": "有弹性的",
+      "definition_cn_raw": "(j.) 有弹性的",
+      "definition_en": "able to stretch and return to its original size and shape",
+      "example": "This material is highly elastic.",
+      "audio": "audio/List17-42-elastic.mp3"
+    },
+    {
+      "index": 43,
+      "word": "grill",
+      "pos": "v.",
+      "definition_cn": "拷问",
+      "definition_cn_raw": "(v.) 拷问",
+      "definition_en": "to ask somebody a lot of questions about their ideas, actions, etc., often in an unpleasant way",
+      "example": "The police grilled the suspect for hours about his movements.",
+      "audio": "audio/List17-43-grill.mp3"
+    },
+    {
+      "index": 44,
+      "word": "deceit",
+      "pos": "n.",
+      "definition_cn": "欺诈",
+      "definition_cn_raw": "(n.) 欺诈",
+      "definition_en": "behaviour that is intended to hide the truth or tell lies",
+      "example": "Everyone was involved in this web of deceit.",
+      "audio": "audio/List17-44-deceit.mp3"
+    },
+    {
+      "index": 45,
+      "word": "build-up",
+      "pos": "n.",
+      "definition_cn": "准备期",
+      "definition_cn_raw": "(n.) 准备期",
+      "definition_en": "the time before an important event, when people are preparing for it",
+      "example": "The build-up to the elections was intense.",
+      "audio": "audio/List17-45-build-up.mp3"
+    },
+    {
+      "index": 46,
+      "word": "censor",
+      "pos": "v.",
+      "definition_cn": "审查",
+      "definition_cn_raw": "(v.) 审查",
+      "definition_en": "to remove the parts of a book, film, etc. that are considered to be offensive or a political threat",
+      "example": "The news reports were heavily censored.",
+      "audio": "audio/List17-46-censor.mp3"
+    },
+    {
+      "index": 47,
+      "word": "later on",
+      "pos": "i.",
+      "definition_cn": "以后",
+      "definition_cn_raw": "(i.) 以后",
+      "definition_en": "at a time in the future; after the time you have been talking about",
+      "example": "I'll talk to you about this later on.",
+      "audio": "audio/List17-47-later-on.mp3"
+    },
+    {
+      "index": 48,
+      "word": "torn",
+      "pos": "j.",
+      "definition_cn": "饱受某物摧残的",
+      "definition_cn_raw": "(j.) 饱受某物摧残的",
+      "definition_en": "damaged or destroyed by something",
+      "example": "The war-torn country is struggling to recover.",
+      "audio": "audio/List17-48-torn.mp3"
+    },
+    {
+      "index": 49,
+      "word": "vestige",
+      "pos": "n.",
+      "definition_cn": "退化的器官",
+      "definition_cn_raw": "(n.) 退化的器官",
+      "definition_en": "a part of an organ or part of the body that has stopped being used and has almost disappeared over the period of evolution",
+      "example": "The appendix is a vestige of our evolutionary past.",
+      "audio": "audio/List17-49-vestige.mp3"
+    },
+    {
+      "index": 50,
+      "word": "fleeting",
+      "pos": "j.",
+      "definition_cn": "短暂的",
+      "definition_cn_raw": "(j.) 短暂的",
+      "definition_en": "lasting only a short time",
+      "example": "I caught a fleeting glimpse of him as he drove past.",
+      "audio": "audio/List17-50-fleeting.mp3"
+    }
+  ]
+}
