@@ -1,6 +1,6 @@
 import Foundation
 
-struct Word: Identifiable, Decodable, Hashable {
+struct Word: Identifiable, Codable, Hashable {
     let index: Int
     let word: String
     let partOfSpeech: String
@@ -11,6 +11,26 @@ struct Word: Identifiable, Decodable, Hashable {
     let audioPath: String?
 
     var id: Int { index }
+
+    init(
+        index: Int,
+        word: String,
+        partOfSpeech: String = "",
+        definitionCN: String = "",
+        definitionCNRaw: String? = nil,
+        definitionEN: String? = nil,
+        example: String? = nil,
+        audioPath: String? = nil
+    ) {
+        self.index = index
+        self.word = word
+        self.partOfSpeech = partOfSpeech
+        self.definitionCN = definitionCN
+        self.definitionCNRaw = definitionCNRaw
+        self.definitionEN = definitionEN
+        self.example = example
+        self.audioPath = audioPath
+    }
 
     /// The source site uses a few non-standard abbreviations (for example `j.` and `a.`).
     /// Translate them for display while keeping the original in the data.
@@ -48,5 +68,17 @@ struct Word: Identifiable, Decodable, Hashable {
         definitionEN = try container.decodeIfPresent(String.self, forKey: .definitionEN)
         example = try container.decodeIfPresent(String.self, forKey: .example)
         audioPath = try container.decodeIfPresent(String.self, forKey: .audioPath)
+    }
+
+    func encode(to encoder: Encoder) throws {
+        var container = encoder.container(keyedBy: CodingKeys.self)
+        try container.encode(index, forKey: .index)
+        try container.encode(word, forKey: .word)
+        try container.encode(partOfSpeech, forKey: .partOfSpeech)
+        try container.encode(definitionCN, forKey: .definitionCN)
+        try container.encodeIfPresent(definitionCNRaw, forKey: .definitionCNRaw)
+        try container.encodeIfPresent(definitionEN, forKey: .definitionEN)
+        try container.encodeIfPresent(example, forKey: .example)
+        try container.encodeIfPresent(audioPath, forKey: .audioPath)
     }
 }

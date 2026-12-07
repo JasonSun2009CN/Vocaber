@@ -1,11 +1,18 @@
 import Foundation
 
-/// The app-facing "port" for asking which lists are available.
+/// The app-facing "port" for asking which books and lists are available.
 ///
 /// The bundled implementation discovers `data/List*.json` at runtime, so adding a
 /// new list is just dropping a file into `data/` (and its audio into `audio/`).
 protocol WordListProviding {
-    func fetchLists() throws -> [WordList]
+    func fetchBooks() throws -> [WordBook]
+}
+
+extension WordListProviding {
+    /// Compatibility helper for callers that only need the flat list of lists.
+    func fetchLists() throws -> [WordList] {
+        try fetchBooks().flatMap(\.lists)
+    }
 }
 
 enum WordListRepositoryError: LocalizedError {
@@ -34,7 +41,7 @@ struct BundledWordListRepository: WordListProviding {
         self.fileManager = fileManager
     }
 
-    func fetchLists() throws -> [WordList] {
+    func fetchBooks() throws -> [WordBook] {
         guard let resourceURL = bundle.resourceURL else {
             throw WordListRepositoryError.dataDirectoryMissing
         }
@@ -48,7 +55,7 @@ struct BundledWordListRepository: WordListProviding {
         let listFiles = try listFileURLs(in: dataURL)
 
         if !listFiles.isEmpty {
-            return try listFiles.map { url in
+            let lists = try listFiles.map { url in
                 do {
                     let file = try decoder.decode(WordListFile.self, from: Data(contentsOf: url))
                     return file.wordList
@@ -59,6 +66,16 @@ struct BundledWordListRepository: WordListProviding {
                     )
                 }
             }
+
+            return [
+                WordBook(
+                    id: LibraryDefaults.bundledBookID,
+                    title: LibraryDefaults.bundledBookTitle,
+                    subject: "TOEFL",
+                    lists: lists,
+                    isCustom: false
+                )
+            ]
         }
 
         // Fallback for a bundle that only contains the aggregate export.
@@ -66,7 +83,17 @@ struct BundledWordListRepository: WordListProviding {
         if fileManager.fileExists(atPath: aggregateURL.path) {
             let book = try decoder.decode(VocabularyBookFile.self, from: Data(contentsOf: aggregateURL))
             if !book.lists.isEmpty {
-                return book.lists.sorted { $0.id.localizedStandardCompare($1.id) == .orderedAscending }
+                return [
+                    WordBook(
+                        id: LibraryDefaults.bundledBookID,
+                        title: LibraryDefaults.bundledBookTitle,
+                        subject: book.subject ?? "TOEFL",
+                        lists: book.lists.sorted {
+                            $0.id.localizedStandardCompare($1.id) == .orderedAscending
+                        },
+                        isCustom: false
+                    )
+                ]
             }
         }
 

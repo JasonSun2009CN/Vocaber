@@ -22,17 +22,32 @@ enum DisplayMode: String, CaseIterable, Identifiable {
 }
 
 struct ListDetailView: View {
-    let list: WordList
+    let bookID: String
+    let listID: String
 
+    @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var store: VocabularyStore
     @EnvironmentObject private var audio: AudioPlayer
     @AppStorage("listDisplayMode") private var modeRaw = DisplayMode.list.rawValue
     @State private var selectedIndex: Int
+    @State private var activeSheet: ListSheet?
+    @State private var editorTarget: WordEditorTarget?
+    @State private var showsDeleteConfirm = false
 
-    init(list: WordList) {
-        self.list = list
-        let stored = UserDefaults.standard.integer(forKey: "cardIndex.\(list.id)")
-        let upperBound = max(list.words.count - 1, 0)
-        _selectedIndex = State(initialValue: min(max(stored, 0), upperBound))
+    init(bookID: String, listID: String) {
+        self.bookID = bookID
+        self.listID = listID
+        _selectedIndex = State(
+            initialValue: UserDefaults.standard.integer(forKey: "cardIndex.\(listID)")
+        )
+    }
+
+    private var list: WordList? {
+        store.list(bookID: bookID, listID: listID)
+    }
+
+    private var book: WordBook? {
+        store.book(id: bookID)
     }
 
     private var mode: DisplayMode {
@@ -44,43 +59,137 @@ struct ListDetailView: View {
         ZStack {
             Theme.paper.ignoresSafeArea()
 
-            VStack(spacing: 0) {
-                modePicker
-
-                if list.words.isEmpty {
-                    emptyState
-                } else {
-                    Group {
-                        switch mode {
-                        case .list:
-                            WordListView(list: list)
-                        case .cards:
-                            FlashcardView(list: list, selectedIndex: $selectedIndex)
-                        }
-                    }
-                    .transition(.opacity)
-                }
+            if let list, let book {
+                detail(list, book: book)
+            } else {
+                missingState
             }
         }
-        .navigationTitle(list.title)
+        .navigationTitle(list?.title ?? "词表")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .principal) {
                 VStack(spacing: 1) {
-                    Text(list.title)
+                    Text(list?.title ?? "词表")
                         .font(.headline)
                         .foregroundStyle(Theme.ink)
-                    Text("\(list.words.count) 个单词")
+                        .lineLimit(1)
+                    Text("\(list?.words.count ?? 0) 个单词")
                         .font(.caption2)
                         .foregroundStyle(Theme.muted)
                 }
             }
+
+            if book?.isCustom == true {
+                ToolbarItemGroup(placement: .topBarTrailing) {
+                    Button {
+                        editorTarget = WordEditorTarget(word: nil)
+                    } label: {
+                        Image(systemName: "plus")
+                    }
+                    .accessibilityLabel("添加单词")
+
+                    Menu {
+                        Button {
+                            activeSheet = .rename
+                        } label: {
+                            Label("重命名词表", systemImage: "pencil")
+                        }
+
+                        Button(role: .destructive) {
+                            showsDeleteConfirm = true
+                        } label: {
+                            Label("删除词表", systemImage: "trash")
+                        }
+                    } label: {
+                        Image(systemName: "ellipsis.circle")
+                    }
+                }
+            }
+        }
+        .sheet(item: $activeSheet) { sheet in
+            switch sheet {
+            case .rename:
+                NameEntrySheet(
+                    title: "重命名词表",
+                    placeholder: "词表名称",
+                    initialValue: list?.title ?? ""
+                ) { title in
+                    store.renameList(inBook: bookID, listID: listID, title: title)
+                }
+            }
+        }
+        .sheet(item: $editorTarget) { target in
+            WordEditorSheet(word: target.word) { draft in
+                if let existing = target.word {
+                    store.updateWord(
+                        index: existing.index,
+                        inList: listID,
+                        inBook: bookID,
+                        with: draft
+                    )
+                } else {
+                    store.addWord(draft, toList: listID, inBook: bookID)
+                }
+            }
+        }
+        .confirmationDialog(
+            "删除这个词表？",
+            isPresented: $showsDeleteConfirm,
+            titleVisibility: .visible
+        ) {
+            Button("删除词表", role: .destructive) {
+                store.deleteList(inBook: bookID, listID: listID)
+                dismiss()
+            }
+            Button("取消", role: .cancel) {}
+        } message: {
+            Text("词表里的自定义单词和星标会一起删除。")
         }
         .onChange(of: selectedIndex) { _, newValue in
-            UserDefaults.standard.set(newValue, forKey: "cardIndex.\(list.id)")
+            UserDefaults.standard.set(newValue, forKey: "cardIndex.\(listID)")
         }
         .onDisappear {
             audio.stop()
+        }
+    }
+
+    private func detail(_ list: WordList, book: WordBook) -> some View {
+        VStack(spacing: 0) {
+            modePicker
+
+            if list.words.isEmpty {
+                emptyState(isCustom: book.isCustom)
+            } else {
+                Group {
+                    switch mode {
+                    case .list:
+                        WordListView(
+                            bookID: book.id,
+                            bookTitle: book.title,
+                            list: list,
+                            onEditWord: book.isCustom ? { word in
+                                editorTarget = WordEditorTarget(word: word)
+                            } : nil,
+                            onDeleteWord: book.isCustom ? { word in
+                                store.deleteWord(
+                                    index: word.index,
+                                    fromList: list.id,
+                                    inBook: book.id
+                                )
+                            } : nil
+                        )
+                    case .cards:
+                        FlashcardView(
+                            list: list,
+                            bookID: book.id,
+                            bookTitle: book.title,
+                            selectedIndex: $selectedIndex
+                        )
+                    }
+                }
+                .transition(.opacity)
+            }
         }
     }
 
@@ -118,15 +227,52 @@ struct ListDetailView: View {
         .padding(.bottom, 8)
     }
 
-    private var emptyState: some View {
-        VStack(spacing: 10) {
+    private func emptyState(isCustom: Bool) -> some View {
+        VStack(spacing: 12) {
             Image(systemName: "text.book.closed")
                 .font(.title)
                 .foregroundStyle(Theme.muted)
             Text("这个词表还没有单词")
                 .font(.headline)
                 .foregroundStyle(Theme.ink)
+
+            if isCustom {
+                Text("添加第一个单词，开始建立自己的词表。")
+                    .font(.footnote)
+                    .foregroundStyle(Theme.muted)
+
+                Button {
+                    editorTarget = WordEditorTarget(word: nil)
+                } label: {
+                    Label("添加单词", systemImage: "plus")
+                        .font(.subheadline.weight(.semibold))
+                }
+                .buttonStyle(.borderedProminent)
+                .padding(.top, 2)
+            }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
+
+    private var missingState: some View {
+        VStack(spacing: 10) {
+            Image(systemName: "text.book.closed")
+                .font(.title)
+                .foregroundStyle(Theme.muted)
+            Text("这个词表不存在")
+                .font(.headline)
+                .foregroundStyle(Theme.ink)
+        }
+    }
+}
+
+private enum ListSheet: String, Identifiable {
+    case rename
+
+    var id: String { rawValue }
+}
+
+private struct WordEditorTarget: Identifiable {
+    let id = UUID()
+    let word: Word?
 }

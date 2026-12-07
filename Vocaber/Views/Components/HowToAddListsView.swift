@@ -22,7 +22,7 @@ struct HowToAddListsView: View {
                     step(
                         number: "3",
                         title: "重新构建 App",
-                        detail: "App 启动时会扫描 data/ 下所有 List*.json，按编号排序后自动显示，不需要改代码。"
+                        detail: "App 启动时会扫描 data/ 下所有 List*.json，按编号排序后放进「托福进阶词3.0」词书，不需要改代码。"
                     )
 
                     VStack(alignment: .leading, spacing: 8) {
@@ -60,7 +60,7 @@ struct HowToAddListsView: View {
             Text("词表是自动发现的")
                 .font(.system(.title2, design: .serif, weight: .semibold))
                 .foregroundStyle(Theme.ink)
-            Text("新增内容不会被写死在代码里。放好文件并重新构建后，首页就会多出一张词表卡片。")
+            Text("新增内容不会被写死在代码里。放好文件并重新构建后，「托福进阶词3.0」里就会多出一个词表。")
                 .font(.subheadline)
                 .foregroundStyle(Theme.muted)
                 .lineSpacing(3)

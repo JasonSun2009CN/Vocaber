@@ -2,15 +2,20 @@ import SwiftUI
 
 struct FlashcardView: View {
     let list: WordList
+    let bookID: String
+    let bookTitle: String
     @Binding var selectedIndex: Int
 
     @EnvironmentObject private var audio: AudioPlayer
+    @EnvironmentObject private var store: VocabularyStore
     @State private var isRevealed: Bool
     @State private var dragOffset: CGFloat = 0
     @ScaledMetric(relativeTo: .largeTitle) private var wordFontSize: CGFloat = 44
 
-    init(list: WordList, selectedIndex: Binding<Int>) {
+    init(list: WordList, bookID: String, bookTitle: String, selectedIndex: Binding<Int>) {
         self.list = list
+        self.bookID = bookID
+        self.bookTitle = bookTitle
         self._selectedIndex = selectedIndex
         #if DEBUG
         let revealOnLaunch = ProcessInfo.processInfo.environment["VOCABER_DEBUG_REVEAL"] == "1"
@@ -30,6 +35,10 @@ struct FlashcardView: View {
 
     private var isLast: Bool {
         safeIndex >= list.words.count - 1
+    }
+
+    private var isStarred: Bool {
+        store.isStarred(listID: list.id, wordIndex: word.index)
     }
 
     private var progress: Double {
@@ -56,17 +65,42 @@ struct FlashcardView: View {
     }
 
     private var header: some View {
-        HStack {
+        HStack(spacing: 10) {
             Text("\(safeIndex + 1) / \(list.words.count)")
                 .font(.footnote.monospacedDigit().weight(.medium))
                 .foregroundStyle(Theme.muted)
             Spacer()
+            starButton
             Text("左右滑动切换")
                 .font(.caption2)
                 .foregroundStyle(Theme.muted.opacity(0.8))
         }
         .padding(.horizontal, 22)
         .padding(.top, 12)
+    }
+
+    private var starButton: some View {
+        Button {
+            store.toggleStar(
+                word: word,
+                listID: list.id,
+                listTitle: list.title,
+                bookID: bookID,
+                bookTitle: bookTitle
+            )
+        } label: {
+            Image(systemName: isStarred ? "star.fill" : "star")
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(isStarred ? Theme.gold : Theme.muted)
+                .frame(width: 44, height: 44)
+                .background(
+                    Circle()
+                        .fill(isStarred ? Theme.gold.opacity(0.14) : Theme.surfaceMuted)
+                )
+                .contentShape(Circle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(isStarred ? "取消星标" : "添加星标")
     }
 
     private var progressBar: some View {

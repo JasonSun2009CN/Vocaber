@@ -5,7 +5,7 @@
 - **列表**：一次看到整表，包含词性、中英文释义、例句和发音。
 - **卡片**：一次只出现一个单词，轻点翻面看释义，左右滑动切换。
 
-词表由 App 启动时自动扫描 `data/List*.json` 得到，所以以后新增 List 不需要改代码。
+词库按 **单词书 → 词表 → 单词** 三层组织。内置的 `List01–List30` 全部放在「托福进阶词3.0」这本词书里，也可以新建自己的单词书和词表，或者给任意单词加星标。
 
 ## 快速开始
 
@@ -25,11 +25,25 @@ xcodebuild -project Vocaber.xcodeproj -scheme Vocaber \
   -derivedDataPath .build build CODE_SIGNING_ALLOWED=NO
 ```
 
+## 单词书、自定义词表和星标
+
+- **单词书**：首页按词书展示。内置书「托福进阶词3.0」包含 `data/` 里的全部 List；点「新建单词书」可以创建自己的词书。
+- **自定义词表**：进入自定义词书，点右上角 `+` 新建词表，再点 `+` 添加单词（单词、词性、中英文释义、例句）。自定义单词没有音频。
+- **星标单词**：列表和卡片右上角都有星标按钮，点首页的「星标单词」可以集中复习所有收藏。
+- **重命名 / 删除**：自定义词书和词表都可以在对应页面的 `···` 菜单里重命名或删除。
+
+用户数据保存在 App 的 Application Support 目录，内置词库仍然只读：
+
+```
+Library/Application Support/Vocaber/custom_books.json   # 自定义词书、词表和单词
+Library/Application Support/Vocaber/starred_words.json  # 星标单词
+```
+
 ## 添加新词表
 
 1. 在 `data/` 放入新的词表文件，例如 `List06.json`，格式与 `List01.json` 一致（字段说明见文末）。
 2. 把对应音频放进 `audio/`，并让 JSON 的 `audio` 字段保持相对路径，例如 `audio/List06-01-word.mp3`。
-3. 在 Xcode 里重新编译运行。首页会自动出现 `List06`，并按编号排序。
+3. 在 Xcode 里重新编译运行。「托福进阶词3.0」词书里会自动出现 `List06`，并按编号排序。
 
 `data/` 和 `audio/` 在 Xcode 里是 **folder reference**，新增文件会被整个文件夹带进 App 资源，不需要往项目里拖文件。
 
@@ -39,7 +53,7 @@ UI 只依赖这个协议，不关心数据来自哪里：
 
 ```swift
 protocol WordListProviding {
-    func fetchLists() throws -> [WordList]
+    func fetchBooks() throws -> [WordBook]
 }
 ```
 
@@ -47,7 +61,7 @@ protocol WordListProviding {
 
 1. 扫描 App 资源里 `data/` 下的 `List*.json`，按文件名自然排序；
 2. 如果没有任何分表文件，则回退读取 `data/toefl_advanced.json`；
-3. 返回给 `VocabularyStore`，首页据此生成词表卡片。
+3. 返回给 `VocabularyStore`，首页据此生成「托福进阶词3.0」的词书卡片。
 
 要换数据源（例如以后从网络或 App 文档目录读取），实现一个新的 `WordListProviding` 即可。
 
@@ -59,10 +73,10 @@ Vocaber/
 ├── project.yml                 # XcodeGen 配置（可选，用于重新生成项目）
 ├── Vocaber/
 │   ├── App/                    # App 入口
-│   ├── Models/                 # Word / WordList
-│   ├── Services/               # 词表发现、状态、音频播放
+│   ├── Models/                 # Word / WordList / WordBook / StarredWord
+│   ├── Services/               # 词表发现、用户数据持久化、状态、音频播放
 │   ├── Theme/                  # 颜色与字体
-│   ├── Views/                  # 首页、列表模式、卡片模式
+│   ├── Views/                  # 首页、单词书、词表、星标、列表/卡片模式
 │   └── Assets.xcassets/        # App 图标与强调色
 ├── data/
 │   ├── toefl_advanced.json     # 总表：全部 List

@@ -6,6 +6,7 @@ enum Theme {
     static let indigo = Color(hex: 0x4F46E5)
     static let indigoDeep = Color(hex: 0x312E81)
     static let green = Color(hex: 0x22C55E)
+    static let gold = Color.adaptive(light: 0xB77900, dark: 0xF0C04A)
 
     static let paper = Color.adaptive(light: 0xF7F5F0, dark: 0x101012)
     static let surface = Color.adaptive(light: 0xFFFFFF, dark: 0x1B1B1F)
